@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-11-30T14:24:53.271017+00:00",
-  "checkedAt": "2026-11-30T14:24:53.271017+00:00",
+  "updatedAt": "2026-11-30T14:29:25.190515+00:00",
+  "checkedAt": "2026-11-30T14:29:25.190515+00:00",
   "newestPublishedAt": "2026-11-30T13:59:02.871000+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -612,6 +612,32 @@
       "searchAliases": "Amazon Cut self-hosted LLM cost and latency with the distributed KV caching agent skill"
     },
     {
+      "id": "8f00b8c387fcfad638dc",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "كيف تقوم مجموعة ستاندرد بنك بأتمتة تقييم مخاطر الذكاء الاصطناعي للذكاء الاصطناعي التوليدي",
+      "titleOriginal": "How Standard Bank Group automates AI risk assessment for generative AI",
+      "dateLabel": "20 نوفمبر 2026",
+      "dateISO": "2026-11-20",
+      "category": "tools",
+      "importance": 78,
+      "summary": "قامت مجموعة ستاندرد بنك بأتمتة الأدلة التي تقف وراء بوابات الموافقة على الذكاء الاصطناعي التوليدي. بالتعاون مع الخدمات الاحترافية من AWS، أنشأ البنك تقييمًا في حساب AWS الخاص به",
+      "summaryOriginal": "Standard Bank Group automated the evidence behind its generative AI approval gates. Working with AWS Professional Services, the bank built an assessment in its own AWS account that scores each use case against international AI standards and its own policies using LLM-as-a-judge on Amazon Bedrock, giving risk committees consistent, traceable evidence.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon How Standard Bank Group automates AI risk assessment for generative AI",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-11-20T20:37:31+00:00"
+    },
+    {
       "id": "e1b42ce11e69c887ea25",
       "company": "Amazon",
       "logoText": "AWS",
@@ -735,30 +761,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm"
-    },
-    {
-      "id": "0af1adc7430cb11d7b22",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "نقدم لكم Amazon SageMaker HyperPod Global Inference Gateway: نقطة نهاية واحدة عبر المناطق والمجموعات",
-      "titleOriginal": "Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters",
-      "dateLabel": "20 نوفمبر 2026",
-      "dateISO": "2026-11-20",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "Amazon SageMaker HyperPod introduces the Global Inference Gateway, one managed endpoint that routes inference requests across your HyperPod clusters in one Region or across Regions. It picks the best cluster, fails over automatically, and authenticates every request with SigV4 and IAM over AWS PrivateLink.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-11-30T10:38:16.270972+00:00",
-  "lastFastCheckAt": "2026-11-30T14:24:53.271017+00:00"
+  "lastFastCheckAt": "2026-11-30T14:29:25.190515+00:00"
 }
