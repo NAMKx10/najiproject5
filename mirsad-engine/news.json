@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-11-30T15:09:57.567502+00:00",
-  "checkedAt": "2026-11-30T15:09:57.567502+00:00",
-  "newestPublishedAt": "2026-11-30T15:00:45+00:00",
+  "updatedAt": "2026-11-30T15:15:01.006409+00:00",
+  "checkedAt": "2026-11-30T15:15:01.006409+00:00",
+  "newestPublishedAt": "2026-11-30T15:10:01+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "625d97439aad53ed68f3",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "إطلاق أو تحديث",
+      "title": "Granite Docling V2: نماذج الرؤية واللغة المدمجة لتحويل المستندات من البداية إلى النهاية",
+      "titleOriginal": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "dateLabel": "30 نوفمبر 2026",
+      "dateISO": "2026-11-30",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-11-30T15:10:01+00:00"
+    },
     {
       "id": "1146cff9a12273dca727",
       "company": "Hugging Face",
@@ -740,35 +766,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-11-20T20:22:00+00:00"
-    },
-    {
-      "id": "f052fbc54dcb7500e2ad",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "تقديم قابلية مراقبة البنية التحتية المحسنة في Amazon SageMaker HyperPod",
-      "titleOriginal": "Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod",
-      "dateLabel": "20 نوفمبر 2026",
-      "dateISO": "2026-11-20",
-      "category": "models",
-      "importance": 92,
-      "summary": "يوفر Amazon SageMaker HyperPod الآن قابلية مراقبة محسنة لمساعدتكم على تشخيص مشكلات تدريب وحدات معالجة الرسومات (GPU) بشكل أسرع. وهو يجمع بين قدرات التشخيص والتحليل الشخصي من أجل",
-      "summaryOriginal": "Amazon SageMaker HyperPod now offers enhanced observability to help you diagnose GPU training issues faster. It brings together diagnostic and profiling capabilities for training workloads on both Amazon EKS and Slurm orchestrators, pinpointing issues across GPU, network, and host layers.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-20T18:24:06+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-11-30T10:38:16.270972+00:00",
-  "lastFastCheckAt": "2026-11-30T15:09:57.567502+00:00"
+  "lastFastCheckAt": "2026-11-30T15:15:01.006409+00:00"
 }
