@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-11-30T23:52:40.872657+00:00",
-  "checkedAt": "2026-11-30T23:52:40.872657+00:00",
+  "updatedAt": "2026-11-30T23:57:47.110935+00:00",
+  "checkedAt": "2026-11-30T23:57:47.110935+00:00",
   "newestPublishedAt": "2026-11-30T22:15:02+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -660,6 +660,32 @@
       "searchAliases": "Amazon Cut self-hosted LLM cost and latency with the distributed KV caching agent skill"
     },
     {
+      "id": "5bd0f9e4a2c6d46ddf84",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "تقديم إضافات المجموعات المُدارة من أجل إمكانية المراقبة وإدارة المستخدمين في Amazon SageMaker HyperPod Slurm",
+      "titleOriginal": "Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm",
+      "dateLabel": "20 نوفمبر 2026",
+      "dateISO": "2026-11-20",
+      "category": "models",
+      "importance": 92,
+      "summary": "توفر Amazon SageMaker HyperPod الآن إضافات مجموعات مدارة للرصد وإدارة المستخدمين، مما يوفر تكوينًا إعلانيًا يعتمد على واجهة برمجة التطبيقات ووحدة التحكم إلى",
+      "summaryOriginal": "Amazon SageMaker HyperPod now offers managed cluster extensions for observability and user management, bringing declarative, API- and console-driven configuration to the software running on Slurm cluster nodes. This post explains how the extensions work and follows a platform team through a quarter of running a shared Slurm cluster with them.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-11-20T23:07:03+00:00"
+    },
+    {
       "id": "4cc7cb69db1d2e49affb",
       "company": "Amazon",
       "logoText": "AWS",
@@ -710,35 +736,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-11-20T20:37:31+00:00"
-    },
-    {
-      "id": "e1b42ce11e69c887ea25",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "الإعلان عن Amazon Textract Insights: الذكاء الاصطناعي التوليدي القابل للتحقق للمستندات",
-      "titleOriginal": "Announcing Amazon Textract Insights: Verifiable generative AI for documents",
-      "dateLabel": "20 نوفمبر 2026",
-      "dateISO": "2026-11-20",
-      "category": "models",
-      "importance": 92,
-      "summary": "نعلن عن الإتاحة العامة لـ Amazon Textract Insights، وهي ميزة جديدة للذكاء الاصطناعي التوليدي في Amazon Textract. صف الحقول التي تحتاجها بلغة طبيعية، وأرسلها",
-      "summaryOriginal": "Announcing the general availability of Amazon Textract Insights, a new generative AI feature of Amazon Textract. Describe the fields you need in natural language, submit a document or a mixed packet, and receive structured results with a confidence score and page-level grounding for each value, with no model training required.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Announcing Amazon Textract Insights: Verifiable generative AI for documents",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-20T20:22:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-11-30T23:43:13.501917+00:00",
-  "lastFastCheckAt": "2026-11-30T23:52:40.872657+00:00"
+  "lastFastCheckAt": "2026-11-30T23:57:47.110935+00:00"
 }
