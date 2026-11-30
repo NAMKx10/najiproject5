@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-11-30T19:33:50.460177+00:00",
-  "checkedAt": "2026-11-30T19:33:50.460177+00:00",
+  "updatedAt": "2026-11-30T19:38:51.455791+00:00",
+  "checkedAt": "2026-11-30T19:38:51.455791+00:00",
   "newestPublishedAt": "2026-11-30T18:55:54+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -752,28 +752,33 @@
       "searchAliases": "OpenAI Perplexity and Intelligence"
     },
     {
-      "id": "594463a5ad0f86cee82a",
+      "id": "19cab5f31d3ed2f6032e",
       "company": "Amazon",
       "logoText": "AWS",
-      "type": "أعمال وشراكات",
-      "title": "الجديد في AWS Quick: تدفقات أكثر قدرة، وتجربة ويب محدثة، ووُكلاء يعملون معًا",
-      "titleOriginal": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
+      "type": "مستجد تقني",
+      "title": "قلل تكلفة النموذج اللغوي الكبير (LLM) المستضاف ذاتيًا ووقت الاستجابة باستخدام مهارة وكيل التخزين المؤقت للمفاتيح والقيم (KV) الموزع",
+      "titleOriginal": "Cut self-hosted LLM cost and latency with the distributed KV caching agent skill",
       "dateLabel": "21 نوفمبر 2026",
       "dateISO": "2026-11-21",
-      "category": "business",
-      "importance": 82,
-      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "AWS Quick is the AI workspace built only for work. Today we're releasing updates that help your team get more done: build and run business-process flows in chat, triage your day in the updated web app, get more complete answers from multiple agents at once, and connect new data sources like Meta ads and Amplitude.",
-      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/",
+      "category": "tools",
+      "importance": 78,
+      "summary": "يعني الاستضافة الذاتية للنماذج اللغوية الكبيرة (LLMs) على وحدات معالجة الرسومات (GPUs) دفع مقابل إعادة حساب السياق نفسه في كل دور. يمكن أن يؤدي التخزين المؤقت الموزع للمفاتيح والقيم (KV) باستخدام Amazon ElastiCache إلى خفض تكلفة الاستدلال بنسبة تصل إلى 40% و",
+      "summaryOriginal": "Self-hosting LLMs on GPUs means paying to recompute the same context on every turn. Distributed KV caching with Amazon ElastiCache can cut inference cost by up to 40% and time to first token by up to 80%. This post walks through the distributed KV caching skill in the Agent Toolkit for AWS, which evaluates and sets up the cache from your coding agent.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon New in AWS Quick: More capable flows, an updated web experience, and agents that work together"
+      "searchAliases": "Amazon Cut self-hosted LLM cost and latency with the distributed KV caching agent skill",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-11-21T00:14:26+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-11-30T10:38:16.270972+00:00",
-  "lastFastCheckAt": "2026-11-30T19:33:50.460177+00:00"
+  "lastFastCheckAt": "2026-11-30T19:38:51.455791+00:00"
 }
