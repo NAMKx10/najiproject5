@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-11-30T14:14:04.301035+00:00",
-  "checkedAt": "2026-11-30T14:14:04.301035+00:00",
+  "updatedAt": "2026-11-30T14:19:09.433588+00:00",
+  "checkedAt": "2026-11-30T14:19:09.433588+00:00",
   "newestPublishedAt": "2026-11-30T13:59:02.871000+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -612,6 +612,32 @@
       "searchAliases": "Amazon Cut self-hosted LLM cost and latency with the distributed KV caching agent skill"
     },
     {
+      "id": "f052fbc54dcb7500e2ad",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "تقديم قابلية مراقبة البنية التحتية المحسنة في Amazon SageMaker HyperPod",
+      "titleOriginal": "Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod",
+      "dateLabel": "20 نوفمبر 2026",
+      "dateISO": "2026-11-20",
+      "category": "models",
+      "importance": 92,
+      "summary": "يوفر Amazon SageMaker HyperPod الآن قابلية مراقبة محسنة لمساعدتكم على تشخيص مشكلات تدريب وحدات معالجة الرسومات (GPU) بشكل أسرع. وهو يجمع بين قدرات التشخيص والتحليل الشخصي من أجل",
+      "summaryOriginal": "Amazon SageMaker HyperPod now offers enhanced observability to help you diagnose GPU training issues faster. It brings together diagnostic and profiling capabilities for training workloads on both Amazon EKS and Slurm orchestrators, pinpointing issues across GPU, network, and host layers.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-11-20T18:24:06+00:00"
+    },
+    {
       "id": "f927139d9de6de3804f6",
       "company": "OpenAI",
       "logoText": "AI",
@@ -725,30 +751,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon How Standard Bank Group automates AI risk assessment for generative AI"
-    },
-    {
-      "id": "6dc5e6ce57fedfdd78e5",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "الإعلان عن Amazon Textract Insights: الذكاء الاصطناعي التوليدي القابل للتحقق للمستندات",
-      "titleOriginal": "Announcing Amazon Textract Insights: Verifiable generative AI for documents",
-      "dateLabel": "20 نوفمبر 2026",
-      "dateISO": "2026-11-20",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "Announcing the general availability of Amazon Textract Insights, a new generative AI feature of Amazon Textract. Describe the fields you need in natural language, submit a document or a mixed packet, and receive structured results with a confidence score and page-level grounding for each value, with no model training required.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Announcing Amazon Textract Insights: Verifiable generative AI for documents"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-11-30T10:38:16.270972+00:00",
-  "lastFastCheckAt": "2026-11-30T14:14:04.301035+00:00"
+  "lastFastCheckAt": "2026-11-30T14:19:09.433588+00:00"
 }
