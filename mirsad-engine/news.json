@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-11-30T11:12:46.246092+00:00",
-  "checkedAt": "2026-11-30T11:12:46.246092+00:00",
-  "newestPublishedAt": "2026-11-27T00:00:00+00:00",
+  "updatedAt": "2026-11-30T11:18:09.935582+00:00",
+  "checkedAt": "2026-11-30T11:18:09.935582+00:00",
+  "newestPublishedAt": "2026-11-30T11:16:32+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "d8b97526253f541d7682",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "الذكاء الاصطناعي الطرفي في عالم الخيال",
+      "titleOriginal": "Edge AI in wonderland",
+      "dateLabel": "30 نوفمبر 2026",
+      "dateISO": "2026-11-30",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Edge AI in wonderland",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-11-30T11:16:32+00:00"
+    },
     {
       "id": "118dff371c4140a21c41",
       "company": "Hugging Face",
@@ -700,30 +726,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup"
-    },
-    {
-      "id": "8931ab124b04ddca1e26",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "إطلاق أو تحديث",
-      "title": "نقدم لكم محولات حزام الأمان: قوموا بتكييف طرازكم المفضل مع حزام الأمان الخاص بكم لتحسين الأداء والتكلفة",
-      "titleOriginal": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "dateLabel": "20 نوفمبر 2026",
-      "dateISO": "2026-11-20",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-11-30T10:38:16.270972+00:00",
-  "lastFastCheckAt": "2026-11-30T11:12:46.246092+00:00"
+  "lastFastCheckAt": "2026-11-30T11:18:09.935582+00:00"
 }
