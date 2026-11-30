@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-11-30T23:42:33.299472+00:00",
-  "checkedAt": "2026-11-30T23:42:33.299472+00:00",
+  "updatedAt": "2026-11-30T23:43:13.501917+00:00",
+  "checkedAt": "2026-11-30T23:43:13.501917+00:00",
   "newestPublishedAt": "2026-11-30T22:15:02+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 6,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 6,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
@@ -111,15 +111,10 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face State of Open Source on Hugging Face: Fall 2026",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-30T22:15:02+00:00"
+      "searchAliases": "Hugging Face State of Open Source on Hugging Face: Fall 2026"
     },
     {
-      "id": "6f1a41fd10e36aa568aa",
+      "id": "2b6b62492f5fcac5ea9f",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "مستجد تقني",
@@ -129,20 +124,15 @@
       "dateISO": "2026-11-30",
       "category": "tools",
       "importance": 78,
-      "summary": "في هذا المنشور، نعرض لك كيفية إعداد تتبع FLOPs أثناء الضبط الدقيق لـ LLM باستخدام مجموعة أدوات Fine-Tuning FLOPs Meter مفتوحة المصدر على Amazon SageMaker AI. ستتعلم كيفية",
+      "summary": "في هذا المنشور، نعرض لك كيفية إعداد تتبع عمليات FLOPs أثناء الضبط الدقيق لـ LLM باستخدام مجموعة أدوات Fine-Tuning FLOPs Meter مفتوحة المصدر على Amazon SageMaker AI. ستتعلم كيفية",
       "summaryOriginal": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
+      "source": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-30T18:55:54+00:00"
+      "searchAliases": "Amazon Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI"
     },
     {
       "id": "b05468ec3312ddfb7312",
@@ -163,12 +153,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-30T16:17:39+00:00"
+      "searchAliases": "Hugging Face Introducing Olmicro: Small, efficient hybrid models built in the open"
     },
     {
       "id": "625d97439aad53ed68f3",
@@ -189,41 +174,10 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-30T15:10:01+00:00"
+      "searchAliases": "Hugging Face Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
     },
     {
-      "id": "1146cff9a12273dca727",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "Granite Embedding Vision R2: بحث مرئي سريع ومرن عن المستندات",
-      "titleOriginal": "Granite Embedding Vision R2: Fast, Flexible Visual Document Search",
-      "dateLabel": "30 نوفمبر 2026",
-      "dateISO": "2026-11-30",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Granite Embedding Vision R2: Fast, Flexible Visual Document Search",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-30T15:00:45+00:00"
-    },
-    {
-      "id": "2b2acffcf5d787691ace",
+      "id": "352647c16b3cd4e41487",
       "company": "Apple",
       "logoText": "",
       "type": "أعمال وشراكات",
@@ -236,17 +190,12 @@
       "summary": "أعلنت شركة آبل اليوم عن شراكات تجارية مع مجموعة واسعة من ناشري الأخبار للمساعدة في تقديم محتوى الأخبار ضمن ردود الذكاء الاصطناعي من سيري.",
       "summaryOriginal": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
       "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
-      "source": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses",
+      "source": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
       "sourceLabel": "Apple Newsroom",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Apple Apple partnerships expand access to news content in Siri AI responses",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-30T13:59:02.871000+00:00"
+      "searchAliases": "Apple Apple partnerships expand access to news content in Siri AI responses"
     },
     {
       "id": "72a1a4bf63808d1c6fc6",
@@ -267,12 +216,28 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face AutoFA: Towards Targeted AI Improvement",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-30T13:56:10+00:00"
+      "searchAliases": "Hugging Face AutoFA: Towards Targeted AI Improvement"
+    },
+    {
+      "id": "2f619f3e988dcb7236ae",
+      "company": "Mistral AI",
+      "logoText": "MI",
+      "type": "إطلاق أو تحديث",
+      "title": "Mistral Multimodal Embed، المعروف أيضًا باسم Clipstral | Mistral",
+      "titleOriginal": "Mistral Multimodal Embed, aka Clipstral | Mistral",
+      "dateLabel": "30 نوفمبر 2026",
+      "dateISO": "2026-11-30",
+      "category": "models",
+      "importance": 92,
+      "summary": "Clipstral هو نموذج تضمين متعدد الوسائط مفتوح الوزن من Mistral بحجم 1.2 مليار، يوحّد الصور ومقاطع الفيديو والنصوص متعددة اللغات، مع نشر سريع ومرن.",
+      "summaryOriginal": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "sourceLabel": "Mistral News",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Mistral AI Mistral Multimodal Embed, aka Clipstral | Mistral"
     },
     {
       "id": "d8b97526253f541d7682",
@@ -293,12 +258,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Edge AI in wonderland",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-30T11:16:32+00:00"
+      "searchAliases": "Hugging Face Edge AI in wonderland"
     },
     {
       "id": "b73fc90e064bc845c111",
@@ -319,38 +279,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Netomi unlocks the agentic web for the enterprise",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-30T08:00:00+00:00"
-    },
-    {
-      "id": "4a3a0f7df596526bcdb6",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "أعمال وشراكات",
-      "title": "مستجد جديد من OpenAI",
-      "titleOriginal": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "dateLabel": "30 نوفمبر 2026",
-      "dateISO": "2026-11-30",
-      "category": "business",
-      "importance": 82,
-      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
-      "source": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Smart Biz iT builds a cyber coach for small businesses with dots",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-30T00:00:00+00:00"
+      "searchAliases": "OpenAI Netomi unlocks the agentic web for the enterprise"
     },
     {
       "id": "e4e6f3ba81746d53ebdd",
@@ -371,12 +300,28 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI People must remain in control of the future",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-30T00:00:00+00:00"
+      "searchAliases": "OpenAI People must remain in control of the future"
+    },
+    {
+      "id": "4a3a0f7df596526bcdb6",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "أعمال وشراكات",
+      "title": "مستجد جديد من OpenAI",
+      "titleOriginal": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "dateLabel": "30 نوفمبر 2026",
+      "dateISO": "2026-11-30",
+      "category": "business",
+      "importance": 82,
+      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
+      "source": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Smart Biz iT builds a cyber coach for small businesses with dots"
     },
     {
       "id": "118dff371c4140a21c41",
@@ -421,27 +366,6 @@
       "searchAliases": "Hugging Face Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon"
     },
     {
-      "id": "fe9e45b9ef43d790c89d",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "الاستفادة من Nemotron 3.5 Parse: البيانات المفتوحة والضبط الدقيق والاستدلال الأسرع",
-      "titleOriginal": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "dateLabel": "26 نوفمبر 2026",
-      "dateISO": "2026-11-26",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference"
-    },
-    {
       "id": "eecf88ab5db386e359b6",
       "company": "Hugging Face",
       "logoText": "HF",
@@ -461,27 +385,6 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems"
-    },
-    {
-      "id": "daf13e6e4a5b36e4533b",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "أين يضع العلماء الخط الفاصل لوكلاء الذكاء الاصطناعي",
-      "titleOriginal": "Where scientists draw the line on AI agents",
-      "dateLabel": "25 نوفمبر 2026",
-      "dateISO": "2026-11-25",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Where scientists draw the line on AI agents"
     },
     {
       "id": "b95c4fcb790677441355",
@@ -578,7 +481,7 @@
       "dateISO": "2026-11-24",
       "category": "models",
       "importance": 92,
-      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summary": "تقدم Amazon Bedrock الآن واجهة برمجة تطبيقات لبرنامج الوصول الموثوق: مكان واحد لاكتشاف برامج مزودي النماذج وطلبها والتسجيل فيها. العرضان الأولان، في المعاينة العامة،",
       "summaryOriginal": "Amazon Bedrock now offers a trusted access program API: one place to discover, request, and enroll in model provider programs. The first two offerings, in public preview, are Anthropic's Enterprise Frontier Safeguards (EFS) and Enterprise Data Controls (EDC), which give you control over your data when you use Claude Fable models.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
@@ -610,27 +513,6 @@
       "searchAliases": "OpenAI How Intentful uses dots to make more time for growth"
     },
     {
-      "id": "2fc41dccc4b6cdae1d42",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "كيف تقوم iFood بتوسيع نطاق وكلاء البرمجة عبر 15000 مستودع",
-      "titleOriginal": "How iFood scales coding agents across 15,000 repositories",
-      "dateLabel": "24 نوفمبر 2026",
-      "dateISO": "2026-11-24",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/business/customer-stories/ifood",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI How iFood scales coding agents across 15,000 repositories"
-    },
-    {
       "id": "d5d195b160a8ea552731",
       "company": "OpenAI",
       "logoText": "AI",
@@ -650,6 +532,27 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Clay helps sales teams win with Codex and ChatGPT"
+    },
+    {
+      "id": "2fc41dccc4b6cdae1d42",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "مستجد تقني",
+      "title": "كيف تقوم iFood بتوسيع نطاق وكلاء البرمجة عبر 15000 مستودع",
+      "titleOriginal": "How iFood scales coding agents across 15,000 repositories",
+      "dateLabel": "24 نوفمبر 2026",
+      "dateISO": "2026-11-24",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/business/customer-stories/ifood",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI How iFood scales coding agents across 15,000 repositories"
     },
     {
       "id": "abf95077897dd087cad1",
@@ -683,7 +586,7 @@
       "dateISO": "2026-11-23",
       "category": "business",
       "importance": 82,
-      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summary": "شاهد ستايسي وانغ وكريغ بروني من OpenAI، وماري أوكارول من LECG، وريتشارد سيغال من كولي يستكشفون كيف يمكن للذكاء الاصطناعي أن يساعد الفرق القانونية الداخلية على ربط سياق الأعمال،",
       "summaryOriginal": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
       "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
       "source": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
@@ -692,48 +595,6 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Connected intelligence for in-house legal"
-    },
-    {
-      "id": "e46317e06d98fbbea5e7",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "تساعد Richpanel الشركات على أتمتة 50% من الدعم في 30 يومًا",
-      "titleOriginal": "Richpanel helps companies automate 50% of support in 30 days",
-      "dateLabel": "23 نوفمبر 2026",
-      "dateISO": "2026-11-23",
-      "category": "models",
-      "importance": 92,
-      "summary": "تستخدم Richpanel GPT-6 Astra وGPT-6.1 Sol لتزويد وكلاء الدعم العاملين بالذكاء الاصطناعي بالأدوات والإجراءات، وGPT-6 Luna لمحادثاتهم.",
-      "summaryOriginal": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Richpanel helps companies automate 50% of support in 30 days"
-    },
-    {
-      "id": "400545bcdedfe7b9b764",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "كيفية بناء تقييم فعال والحفاظ عليه",
-      "titleOriginal": "How to build and maintain an agentic evaluation",
-      "dateLabel": "23 نوفمبر 2026",
-      "dateISO": "2026-11-23",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/agentic-evals",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face How to build and maintain an agentic evaluation"
     },
     {
       "id": "ea339376f13db4d000aa",
@@ -746,7 +607,7 @@
       "dateISO": "2026-11-22",
       "category": "tools",
       "importance": 78,
-      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summary": "يحتوي AWS Quick الآن على موصل ذكاء اصطناعي لإعلانات Meta. يمكن لمعلني Meta استخدام اللغة الطبيعية في Quick لإنشاء الحملات وإدارتها وتحليلها مع البقاء على اتصال بـ Meta",
       "summaryOriginal": "AWS Quick now has a Meta ads AI connector. Meta advertisers can use natural language in Quick to create, manage, and analyze campaigns while staying connected to the Meta ad management network, and combine Meta ad data with first- and third-party sources to build dashboards, documents, slide decks, and automated workflows.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/",
@@ -757,28 +618,111 @@
       "searchAliases": "Amazon Meta ads is now available in AWS Quick"
     },
     {
-      "id": "eab0ff871b65d3e96dd0",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "الغموض والذكاء",
-      "titleOriginal": "Perplexity and Intelligence",
-      "dateLabel": "22 نوفمبر 2026",
-      "dateISO": "2026-11-22",
-      "category": "models",
-      "importance": 92,
-      "summary": "كيف تقيس الحيرة التقدم في نماذج الذكاء الاصطناعي، ولماذا قد تساعد المطورين على وضع نهج مشترك لتقييم القدرات الناشئة.",
-      "summaryOriginal": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/perplexity-and-intelligence",
-      "sourceLabel": "OpenAI",
+      "id": "594463a5ad0f86cee82a",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "أعمال وشراكات",
+      "title": "الجديد في AWS Quick: تدفقات أكثر قدرة، وتجربة ويب محدثة، ووُكلاء يعملون معًا",
+      "titleOriginal": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
+      "dateLabel": "21 نوفمبر 2026",
+      "dateISO": "2026-11-21",
+      "category": "business",
+      "importance": 82,
+      "summary": "AWS Quick هي مساحة عمل الذكاء الاصطناعي المصممة للعمل فقط. نُصدر اليوم تحديثات تساعد فريقك على إنجاز المزيد: إنشاء وتشغيل تدفقات العمليات التجارية في الدردشة، وتصنيفها",
+      "summaryOriginal": "AWS Quick is the AI workspace built only for work. Today we're releasing updates that help your team get more done: build and run business-process flows in chat, triage your day in the updated web app, get more complete answers from multiple agents at once, and connect new data sources like Meta ads and Amplitude.",
+      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/",
+      "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Perplexity and Intelligence"
+      "searchAliases": "Amazon New in AWS Quick: More capable flows, an updated web experience, and agents that work together"
+    },
+    {
+      "id": "e5201082dd45bf9d5005",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "قلل تكلفة النموذج اللغوي الكبير (LLM) المستضاف ذاتيًا ووقت الاستجابة باستخدام مهارة وكيل التخزين المؤقت للمفاتيح والقيم (KV) الموزع",
+      "titleOriginal": "Cut self-hosted LLM cost and latency with the distributed KV caching agent skill",
+      "dateLabel": "21 نوفمبر 2026",
+      "dateISO": "2026-11-21",
+      "category": "tools",
+      "importance": 78,
+      "summary": "يعني الاستضافة الذاتية لنماذج اللغة الكبيرة (LLMs) على وحدات معالجة الرسومات (GPUs) دفع مقابل إعادة حساب السياق نفسه في كل دور. يمكن للتخزين المؤقت الموزع للمفاتيح والقيم (KV) باستخدام Amazon ElastiCache أن يقلل من تكلفة الاستدلال بنسبة تصل إلى 40% و",
+      "summaryOriginal": "Self-hosting LLMs on GPUs means paying to recompute the same context on every turn. Distributed KV caching with Amazon ElastiCache can cut inference cost by up to 40% and time to first token by up to 80%. This post walks through the distributed KV caching skill in the Agent Toolkit for AWS, which evaluates and sets up the cache from your coding agent.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Cut self-hosted LLM cost and latency with the distributed KV caching agent skill"
+    },
+    {
+      "id": "85f97504983d365d502e",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "تقديم إضافات المجموعات المُدارة من أجل إمكانية المراقبة وإدارة المستخدمين في Amazon SageMaker HyperPod Slurm",
+      "titleOriginal": "Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm",
+      "dateLabel": "20 نوفمبر 2026",
+      "dateISO": "2026-11-20",
+      "category": "models",
+      "importance": 92,
+      "summary": "توفر Amazon SageMaker HyperPod الآن إضافات مجموعات مدارة للرصد وإدارة المستخدمين، مما يوفر تكوينًا إعلانيًا يعتمد على واجهة برمجة التطبيقات ووحدة التحكم إلى",
+      "summaryOriginal": "Amazon SageMaker HyperPod now offers managed cluster extensions for observability and user management, bringing declarative, API- and console-driven configuration to the software running on Slurm cluster nodes. This post explains how the extensions work and follows a platform team through a quarter of running a shared Slurm cluster with them.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm/",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm"
+    },
+    {
+      "id": "0af1adc7430cb11d7b22",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "نقدم لكم Amazon SageMaker HyperPod Global Inference Gateway: نقطة نهاية واحدة عبر المناطق والمجموعات",
+      "titleOriginal": "Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters",
+      "dateLabel": "20 نوفمبر 2026",
+      "dateISO": "2026-11-20",
+      "category": "models",
+      "importance": 92,
+      "summary": "تقدم Amazon SageMaker HyperPod بوابة الاستدلال العالمية، وهي نقطة نهاية مدارة واحدة تقوم بتوجيه طلبات الاستدلال عبر مجموعات HyperPod الخاصة بك في منطقة واحدة أو عبر",
+      "summaryOriginal": "Amazon SageMaker HyperPod introduces the Global Inference Gateway, one managed endpoint that routes inference requests across your HyperPod clusters in one Region or across Regions. It picks the best cluster, fails over automatically, and authenticates every request with SigV4 and IAM over AWS PrivateLink.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters/",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters"
+    },
+    {
+      "id": "2b9838ceb5e10ca6b152",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "كيف تقوم مجموعة ستاندرد بنك بأتمتة تقييم مخاطر الذكاء الاصطناعي للذكاء الاصطناعي التوليدي",
+      "titleOriginal": "How Standard Bank Group automates AI risk assessment for generative AI",
+      "dateLabel": "20 نوفمبر 2026",
+      "dateISO": "2026-11-20",
+      "category": "tools",
+      "importance": 78,
+      "summary": "قامت مجموعة ستاندرد بنك بأتمتة الأدلة التي تقف وراء بوابات الموافقة على الذكاء الاصطناعي التوليدي. بالتعاون مع الخدمات الاحترافية من AWS، أنشأ البنك تقييمًا في حسابه الخاص على AWS",
+      "summaryOriginal": "Standard Bank Group automated the evidence behind its generative AI approval gates. Working with AWS Professional Services, the bank built an assessment in its own AWS account that scores each use case against international AI standards and its own policies using LLM-as-a-judge on Amazon Bedrock, giving risk committees consistent, traceable evidence.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon How Standard Bank Group automates AI risk assessment for generative AI"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-11-30T10:38:16.270972+00:00",
-  "lastFastCheckAt": "2026-11-30T23:42:33.299472+00:00"
+  "lastDeepCheckAt": "2026-11-30T23:43:13.501917+00:00"
 }
