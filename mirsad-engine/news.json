@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-11-30T18:32:56.815657+00:00",
-  "checkedAt": "2026-11-30T18:32:56.815657+00:00",
+  "updatedAt": "2026-11-30T18:38:10.200471+00:00",
+  "checkedAt": "2026-11-30T18:38:10.200471+00:00",
   "newestPublishedAt": "2026-11-30T16:17:39+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -247,6 +247,58 @@
         "github-fast"
       ],
       "publishedAt": "2026-11-30T11:16:32+00:00"
+    },
+    {
+      "id": "b73fc90e064bc845c111",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "أعمال وشراكات",
+      "title": "مستجد جديد من OpenAI",
+      "titleOriginal": "Netomi unlocks the agentic web for the enterprise",
+      "dateLabel": "30 نوفمبر 2026",
+      "dateISO": "2026-11-30",
+      "category": "business",
+      "importance": 82,
+      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
+      "source": "https://openai.com/business/customer-stories/netomi-2026",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Netomi unlocks the agentic web for the enterprise",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-11-30T08:00:00+00:00"
+    },
+    {
+      "id": "4a3a0f7df596526bcdb6",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "أعمال وشراكات",
+      "title": "مستجد جديد من OpenAI",
+      "titleOriginal": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "dateLabel": "30 نوفمبر 2026",
+      "dateISO": "2026-11-30",
+      "category": "business",
+      "importance": 82,
+      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
+      "source": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Smart Biz iT builds a cyber coach for small businesses with dots",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-11-30T00:00:00+00:00"
     },
     {
       "id": "118dff371c4140a21c41",
@@ -714,61 +766,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-11-20T23:07:03+00:00"
-    },
-    {
-      "id": "4cc7cb69db1d2e49affb",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "نقدم لكم Amazon SageMaker HyperPod Global Inference Gateway: نقطة نهاية واحدة عبر المناطق والمجموعات",
-      "titleOriginal": "Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters",
-      "dateLabel": "20 نوفمبر 2026",
-      "dateISO": "2026-11-20",
-      "category": "models",
-      "importance": 92,
-      "summary": "تقدم Amazon SageMaker HyperPod بوابة الاستدلال العالمية، وهي نقطة نهاية مُدارة واحدة تقوم بتوجيه طلبات الاستدلال عبر مجموعات HyperPod الخاصة بك في منطقة واحدة أو عبر",
-      "summaryOriginal": "Amazon SageMaker HyperPod introduces the Global Inference Gateway, one managed endpoint that routes inference requests across your HyperPod clusters in one Region or across Regions. It picks the best cluster, fails over automatically, and authenticates every request with SigV4 and IAM over AWS PrivateLink.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-20T22:35:24+00:00"
-    },
-    {
-      "id": "8f00b8c387fcfad638dc",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "مستجد تقني",
-      "title": "كيف تقوم مجموعة ستاندرد بنك بأتمتة تقييم مخاطر الذكاء الاصطناعي للذكاء الاصطناعي التوليدي",
-      "titleOriginal": "How Standard Bank Group automates AI risk assessment for generative AI",
-      "dateLabel": "20 نوفمبر 2026",
-      "dateISO": "2026-11-20",
-      "category": "tools",
-      "importance": 78,
-      "summary": "قامت مجموعة ستاندرد بنك بأتمتة الأدلة التي تقف وراء بوابات الموافقة على الذكاء الاصطناعي التوليدي. بالتعاون مع الخدمات الاحترافية من AWS، أنشأ البنك تقييمًا في حساب AWS الخاص به",
-      "summaryOriginal": "Standard Bank Group automated the evidence behind its generative AI approval gates. Working with AWS Professional Services, the bank built an assessment in its own AWS account that scores each use case against international AI standards and its own policies using LLM-as-a-judge on Amazon Bedrock, giving risk committees consistent, traceable evidence.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon How Standard Bank Group automates AI risk assessment for generative AI",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-20T20:37:31+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-11-30T10:38:16.270972+00:00",
-  "lastFastCheckAt": "2026-11-30T18:32:56.815657+00:00"
+  "lastFastCheckAt": "2026-11-30T18:38:10.200471+00:00"
 }
