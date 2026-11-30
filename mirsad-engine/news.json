@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-11-30T22:31:28.495561+00:00",
-  "checkedAt": "2026-11-30T22:31:28.495561+00:00",
-  "newestPublishedAt": "2026-11-30T18:55:54+00:00",
+  "updatedAt": "2026-11-30T22:36:27.669154+00:00",
+  "checkedAt": "2026-11-30T22:36:27.669154+00:00",
+  "newestPublishedAt": "2026-11-30T22:15:02+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "da2dd1f3f7b9dadafbf9",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "حالة المصدر المفتوح على Hugging Face: خريف 2026",
+      "titleOriginal": "State of Open Source on Hugging Face: Fall 2026",
+      "dateLabel": "30 نوفمبر 2026",
+      "dateISO": "2026-11-30",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face State of Open Source on Hugging Face: Fall 2026",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-11-30T22:15:02+00:00"
+    },
     {
       "id": "6f1a41fd10e36aa568aa",
       "company": "Amazon",
@@ -750,35 +776,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Perplexity and Intelligence"
-    },
-    {
-      "id": "50e76134cf8993dff8f7",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "أعمال وشراكات",
-      "title": "جديد في AWS Quick: تدفقات أكثر قدرة، وتجربة ويب محدثة، ووكلاء يعملون معًا",
-      "titleOriginal": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
-      "dateLabel": "21 نوفمبر 2026",
-      "dateISO": "2026-11-21",
-      "category": "business",
-      "importance": 82,
-      "summary": "AWS Quick هي مساحة عمل الذكاء الاصطناعي المصممة للعمل فقط. نُصدر اليوم تحديثات تساعد فريقك على إنجاز المزيد: إنشاء وتشغيل تدفقات العمليات التجارية في الدردشة، وتصنيفها",
-      "summaryOriginal": "AWS Quick is the AI workspace built only for work. Today we're releasing updates that help your team get more done: build and run business-process flows in chat, triage your day in the updated web app, get more complete answers from multiple agents at once, and connect new data sources like Meta ads and Amplitude.",
-      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-21T01:06:42+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-11-30T10:38:16.270972+00:00",
-  "lastFastCheckAt": "2026-11-30T22:31:28.495561+00:00"
+  "lastFastCheckAt": "2026-11-30T22:36:27.669154+00:00"
 }
