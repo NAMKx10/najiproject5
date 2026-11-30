@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-11-30T18:53:07.351362+00:00",
-  "checkedAt": "2026-11-30T18:53:07.351362+00:00",
-  "newestPublishedAt": "2026-11-30T16:17:39+00:00",
+  "updatedAt": "2026-11-30T18:58:10.127062+00:00",
+  "checkedAt": "2026-11-30T18:58:10.127062+00:00",
+  "newestPublishedAt": "2026-11-30T18:55:54+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "6f1a41fd10e36aa568aa",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "التعامل مع متطلبات قانون الذكاء الاصطناعي للاتحاد الأوروبي لضبط النماذج اللغوية الكبيرة على Amazon SageMaker AI",
+      "titleOriginal": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "dateLabel": "30 نوفمبر 2026",
+      "dateISO": "2026-11-30",
+      "category": "tools",
+      "importance": 78,
+      "summary": "في هذا المنشور، نعرض لك كيفية إعداد تتبع FLOPs أثناء الضبط الدقيق لـ LLM باستخدام مجموعة أدوات Fine-Tuning FLOPs Meter مفتوحة المصدر على Amazon SageMaker AI. ستتعلم كيفية",
+      "summaryOriginal": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-11-30T18:55:54+00:00"
+    },
     {
       "id": "b05468ec3312ddfb7312",
       "company": "Hugging Face",
@@ -740,35 +766,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon Cut self-hosted LLM cost and latency with the distributed KV caching agent skill"
-    },
-    {
-      "id": "5bd0f9e4a2c6d46ddf84",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "تقديم إضافات المجموعة المُدارة من أجل إمكانية المراقبة وإدارة المستخدمين في Amazon SageMaker HyperPod Slurm",
-      "titleOriginal": "Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm",
-      "dateLabel": "20 نوفمبر 2026",
-      "dateISO": "2026-11-20",
-      "category": "models",
-      "importance": 92,
-      "summary": "توفر Amazon SageMaker HyperPod الآن إضافات مجموعات مدارة للقدرة على الملاحظة وإدارة المستخدمين، مما يوفر تكوينًا إعلانيًا يعتمد على واجهة برمجة التطبيقات ووحدة التحكم إلى",
-      "summaryOriginal": "Amazon SageMaker HyperPod now offers managed cluster extensions for observability and user management, bringing declarative, API- and console-driven configuration to the software running on Slurm cluster nodes. This post explains how the extensions work and follows a platform team through a quarter of running a shared Slurm cluster with them.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-20T23:07:03+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-11-30T10:38:16.270972+00:00",
-  "lastFastCheckAt": "2026-11-30T18:53:07.351362+00:00"
+  "lastFastCheckAt": "2026-11-30T18:58:10.127062+00:00"
 }
