@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-11-30T14:03:56.199028+00:00",
-  "checkedAt": "2026-11-30T14:03:56.199028+00:00",
+  "updatedAt": "2026-11-30T14:09:00.683835+00:00",
+  "checkedAt": "2026-11-30T14:09:00.683835+00:00",
   "newestPublishedAt": "2026-11-30T13:59:02.871000+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -612,6 +612,32 @@
       "searchAliases": "Amazon Cut self-hosted LLM cost and latency with the distributed KV caching agent skill"
     },
     {
+      "id": "3376cada5cc63f575665",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "استنتاج Amazon SageMaker: مراجعة إطلاقات عام 2026، الجزء 2",
+      "titleOriginal": "Amazon SageMaker Inference: 2026 launches in review, part 2",
+      "dateLabel": "20 نوفمبر 2026",
+      "dateISO": "2026-11-20",
+      "category": "models",
+      "importance": 92,
+      "summary": "تستعرض هذه الدفعة الثانية 13 إطلاقًا آخر لاستدلال الذكاء الاصطناعي من Amazon SageMaker من عام 2026، والتي تشمل توصيات التكوين، وملاءمة المزيد من النماذج على كل وحدة معالجة رسومات، وتقديم",
+      "summaryOriginal": "This second installment reviews 13 more Amazon SageMaker AI inference launches from 2026, spanning configuration recommendations, fitting more models onto each GPU, serving models too large for one instance, cross-Region routing, and post-launch tuning, bringing the year's total to 26.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-inference-2026-launches-in-review-part-2",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Amazon SageMaker Inference: 2026 launches in review, part 2",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-11-20T00:34:07+00:00"
+    },
+    {
       "id": "85f97504983d365d502e",
       "company": "Amazon",
       "logoText": "AWS",
@@ -715,30 +741,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod"
-    },
-    {
-      "id": "f927139d9de6de3804f6",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "مستجد جديد من OpenAI",
-      "titleOriginal": "Combatting adversarial distillation",
-      "dateLabel": "20 نوفمبر 2026",
-      "dateISO": "2026-11-20",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/combatting-adversarial-distillation",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Combatting adversarial distillation"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-11-30T10:38:16.270972+00:00",
-  "lastFastCheckAt": "2026-11-30T14:03:56.199028+00:00"
+  "lastFastCheckAt": "2026-11-30T14:09:00.683835+00:00"
 }
