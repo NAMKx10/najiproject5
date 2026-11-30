@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-11-30T19:28:49.105769+00:00",
-  "checkedAt": "2026-11-30T19:28:49.105769+00:00",
+  "updatedAt": "2026-11-30T19:33:50.460177+00:00",
+  "checkedAt": "2026-11-30T19:33:50.460177+00:00",
   "newestPublishedAt": "2026-11-30T18:55:54+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -320,6 +320,32 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Smart Biz iT builds a cyber coach for small businesses with dots",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "id": "e4e6f3ba81746d53ebdd",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "أمان وسياسات",
+      "title": "يجب أن يحتفظ الناس بالسيطرة على المستقبل",
+      "titleOriginal": "People must remain in control of the future",
+      "dateLabel": "30 نوفمبر 2026",
+      "dateISO": "2026-11-30",
+      "category": "policy",
+      "importance": 88,
+      "summary": "تقترح OpenAI نقطة انطلاق لمعايير سلامة الذكاء الاصطناعي المشتركة للمساعدة في ضمان بقاء الأشخاص مسيطرين مع تزايد قدرات الذكاء الاصطناعي.",
+      "summaryOriginal": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI People must remain in control of the future",
       "collector": "github-fast",
       "collectors": [
         "github-fast"
@@ -745,30 +771,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon New in AWS Quick: More capable flows, an updated web experience, and agents that work together"
-    },
-    {
-      "id": "e5201082dd45bf9d5005",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "مستجد تقني",
-      "title": "قلل تكلفة النموذج اللغوي الكبير (LLM) المستضاف ذاتيًا وزمن الاستجابة باستخدام مهارة وكيل التخزين المؤقت للقيم والمفاتيح (KV) الموزع",
-      "titleOriginal": "Cut self-hosted LLM cost and latency with the distributed KV caching agent skill",
-      "dateLabel": "21 نوفمبر 2026",
-      "dateISO": "2026-11-21",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "Self-hosting LLMs on GPUs means paying to recompute the same context on every turn. Distributed KV caching with Amazon ElastiCache can cut inference cost by up to 40% and time to first token by up to 80%. This post walks through the distributed KV caching skill in the Agent Toolkit for AWS, which evaluates and sets up the cache from your coding agent.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Cut self-hosted LLM cost and latency with the distributed KV caching agent skill"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-11-30T10:38:16.270972+00:00",
-  "lastFastCheckAt": "2026-11-30T19:28:49.105769+00:00"
+  "lastFastCheckAt": "2026-11-30T19:33:50.460177+00:00"
 }
