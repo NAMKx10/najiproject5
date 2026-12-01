@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-01T16:45:30.345169+00:00",
-  "checkedAt": "2026-12-01T16:45:30.345169+00:00",
-  "newestPublishedAt": "2026-12-01T15:56:55+00:00",
+  "updatedAt": "2026-12-01T16:50:35.976297+00:00",
+  "checkedAt": "2026-12-01T16:50:35.976297+00:00",
+  "newestPublishedAt": "2026-12-01T16:30:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "3c00d54767308109773e",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "أعمال وشراكات",
+      "title": "OpenAI وAWS توسعان شراكتهما في مؤتمر re:Invent",
+      "titleOriginal": "OpenAI and AWS expand partnership at re:Invent",
+      "dateLabel": "1 ديسمبر 2026",
+      "dateISO": "2026-12-01",
+      "category": "business",
+      "importance": 82,
+      "summary": "تعمل OpenAI وAWS على توسيع شراكتهما لمساعدة الشركات على تعزيز الدفاعات السيبرانية وإدخال الذكاء الاصطناعي في الإنتاج.",
+      "summaryOriginal": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
+      "source": "https://openai.com/index/openai-aws-reinvent-2026",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI OpenAI and AWS expand partnership at re:Invent",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-01T16:30:00+00:00"
+    },
     {
       "id": "d498e5306de93c8ae90e",
       "company": "Hugging Face",
@@ -710,30 +736,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI How Intentful uses dots to make more time for growth"
-    },
-    {
-      "id": "d5d195b160a8ea552731",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "تساعد Clay فرق المبيعات على تحقيق النجاح باستخدام Codex وChatGPT",
-      "titleOriginal": "Clay helps sales teams win with Codex and ChatGPT",
-      "dateLabel": "24 نوفمبر 2026",
-      "dateISO": "2026-11-24",
-      "category": "models",
-      "importance": 92,
-      "summary": "تساعد عمليات تكامل ChatGPT وCodex مستخدمي Clay على البحث عن الصفقات وتحويل البيانات إلى استراتيجيات دخول السوق، مع تعامل نماذج GPT-6 مع الاستدلال.",
-      "summaryOriginal": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Clay helps sales teams win with Codex and ChatGPT"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-01T12:17:19.343236+00:00",
-  "lastFastCheckAt": "2026-12-01T16:45:30.345169+00:00"
+  "lastFastCheckAt": "2026-12-01T16:50:35.976297+00:00"
 }
