@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-01T15:49:38.725278+00:00",
-  "checkedAt": "2026-12-01T15:49:38.725278+00:00",
-  "newestPublishedAt": "2026-12-01T10:00:52+00:00",
+  "updatedAt": "2026-12-01T15:54:41.004063+00:00",
+  "checkedAt": "2026-12-01T15:54:41.004063+00:00",
+  "newestPublishedAt": "2026-12-01T15:50:26+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "fe6b6c641681b7ee17af",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "هندسة مجموعات الأسلاك من خلال التكوين: ما علمته VAKRA لشركة CUGA",
+      "titleOriginal": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "dateLabel": "1 ديسمبر 2026",
+      "dateISO": "2026-12-01",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-01T15:50:26+00:00"
+    },
     {
       "id": "f914e2137dcc98c87381",
       "company": "NVIDIA",
@@ -700,35 +726,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI How iFood scales coding agents across 15,000 repositories"
-    },
-    {
-      "id": "abf95077897dd087cad1",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "تقدم OpenAI وCisco منصة Shirudo",
-      "titleOriginal": "OpenAI and Cisco introduce Shirudo",
-      "dateLabel": "23 نوفمبر 2026",
-      "dateISO": "2026-11-23",
-      "category": "models",
-      "importance": 92,
-      "summary": "تقدم OpenAI وسيسكو Shirudo، وهي بيئة تشغيل مفتوحة المصدر لنظام التشغيل Linux. وهو يساعد الفرق على حماية الأنظمة العاملة أثناء طرح التصحيحات.",
-      "summaryOriginal": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/introducing-shirudo",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI OpenAI and Cisco introduce Shirudo",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-23T21:20:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-01T12:17:19.343236+00:00",
-  "lastFastCheckAt": "2026-12-01T15:49:38.725278+00:00"
+  "lastFastCheckAt": "2026-12-01T15:54:41.004063+00:00"
 }
