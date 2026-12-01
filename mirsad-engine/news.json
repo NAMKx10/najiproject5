@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-01T23:21:04.281510+00:00",
-  "checkedAt": "2026-12-01T23:21:04.281510+00:00",
-  "newestPublishedAt": "2026-12-01T22:23:50+00:00",
+  "updatedAt": "2026-12-01T23:26:05.801689+00:00",
+  "checkedAt": "2026-12-01T23:26:05.801689+00:00",
+  "newestPublishedAt": "2026-12-01T23:13:57+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "669ccd8217667d360887",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "إطلاق أو تحديث",
+      "title": "كاري بريسكي من NVIDIA: النماذج المفتوحة تقود \"تحولًا جوهريًا في تطوير البرامج وبنائها\"",
+      "titleOriginal": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "dateLabel": "1 ديسمبر 2026",
+      "dateISO": "2026-12-01",
+      "category": "models",
+      "importance": 92,
+      "summary": "قالت كاري بريسكي، نائبة رئيس النماذج والبرمجيات المفتوحة في NVIDIA، وهي تفتتح عرضها: \"نحن نمر بتحول جذري في تطوير البرمجيات وبنائها\".",
+      "summaryOriginal": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-01T23:13:57+00:00"
+    },
     {
       "id": "851ef567d60fd0d7ac50",
       "company": "NVIDIA",
@@ -730,35 +756,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-11-24T13:00:00+00:00"
-    },
-    {
-      "id": "e4e8d96b8d6f7c20acd0",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "البحث عن الكواكب البعيدة مع أسترا",
-      "titleOriginal": "Searching for distant planets with Astra",
-      "dateLabel": "24 نوفمبر 2026",
-      "dateISO": "2026-11-24",
-      "category": "tools",
-      "importance": 78,
-      "summary": "تعرّف على كيفية استخدام عالمي فلك هاويين لـ Codex وAstra للعثور على كواكب خارج المجموعة الشمسية محتملة في البيانات العامة من التلسكوبين الفضائيين \"كيبلر\" و\"تيس\" التابعين لناسا.",
-      "summaryOriginal": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Searching for distant planets with Astra",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-24T11:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-01T12:17:19.343236+00:00",
-  "lastFastCheckAt": "2026-12-01T23:21:04.281510+00:00"
+  "lastFastCheckAt": "2026-12-01T23:26:05.801689+00:00"
 }
