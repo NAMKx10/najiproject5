@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-01T22:30:19.650661+00:00",
-  "checkedAt": "2026-12-01T22:30:19.650661+00:00",
-  "newestPublishedAt": "2026-12-01T18:00:22+00:00",
+  "updatedAt": "2026-12-01T22:35:24.257204+00:00",
+  "checkedAt": "2026-12-01T22:35:24.257204+00:00",
+  "newestPublishedAt": "2026-12-01T22:23:50+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "851ef567d60fd0d7ac50",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "أعمال وشراكات",
+      "title": "جستن بويتانو من NVIDIA: بناء الأساس التكنولوجي للوكلاء الآمنين والمأمونين",
+      "titleOriginal": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "dateLabel": "1 ديسمبر 2026",
+      "dateISO": "2026-12-01",
+      "category": "business",
+      "importance": 82,
+      "summary": "يتطلب تشغيل الوكلاء بنية تحتية آمنة وموثوقة — وتتعاون NVIDIA وشركاؤها لبناء هذه الأنظمة لكل صناعة، كما قال جاستن بو",
+      "summaryOriginal": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
+      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
+      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-01T22:23:50+00:00"
+    },
     {
       "id": "21395796317d64c2f4a2",
       "company": "NVIDIA",
@@ -720,30 +746,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Searching for distant planets with Astra"
-    },
-    {
-      "id": "e9044505c4569986bce8",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "نقدم لكم واجهة برمجة التطبيقات (API) للوصول الموثوق به من Amazon Bedrock، مع إجراءات الحماية الخاصة بشركة Enterprise Frontier وعناصر التحكم في البيانات الخاصة بشركة Enterprise لنموذجات Claude",
-      "titleOriginal": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
-      "dateLabel": "24 نوفمبر 2026",
-      "dateISO": "2026-11-24",
-      "category": "models",
-      "importance": 92,
-      "summary": "تقدم Amazon Bedrock الآن واجهة برمجة تطبيقات لبرنامج الوصول الموثوق: مكان واحد لاكتشاف برامج مزودي النماذج وطلبها والتسجيل فيها. العرضان الأولان، في المعاينة العامة،",
-      "summaryOriginal": "Amazon Bedrock now offers a trusted access program API: one place to discover, request, and enroll in model provider programs. The first two offerings, in public preview, are Anthropic's Enterprise Frontier Safeguards (EFS) and Enterprise Data Controls (EDC), which give you control over your data when you use Claude Fable models.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-01T12:17:19.343236+00:00",
-  "lastFastCheckAt": "2026-12-01T22:30:19.650661+00:00"
+  "lastFastCheckAt": "2026-12-01T22:35:24.257204+00:00"
 }
