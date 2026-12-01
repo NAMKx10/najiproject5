@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-01T12:16:37.709552+00:00",
-  "checkedAt": "2026-12-01T12:16:37.709552+00:00",
+  "updatedAt": "2026-12-01T12:17:19.343236+00:00",
+  "checkedAt": "2026-12-01T12:17:19.343236+00:00",
   "newestPublishedAt": "2026-12-01T10:00:52+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 6,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 6,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
@@ -93,7 +93,7 @@
   ],
   "items": [
     {
-      "id": "c0b8a8d80dcaaa8c7657",
+      "id": "f914e2137dcc98c87381",
       "company": "NVIDIA",
       "logoText": "NV",
       "type": "مستجد تقني",
@@ -103,23 +103,18 @@
       "dateISO": "2026-12-01",
       "category": "tools",
       "importance": 78,
-      "summary": "صُممت الشبكات اللاسلكية لتوصيل الأجهزة، ولكن يمكن أن تساعدها الإشارات نفسها أيضًا على فهم العالم المادي. NVIDIA Aerial Sense، مجموعة جديدة مفتوحة المصدر",
+      "summary": "صُممت الشبكات اللاسلكية لربط الأجهزة، ولكن يمكن للإشارات نفسها أن تساعدها أيضًا على فهم العالم المادي. NVIDIA Aerial Sense، مجموعة برامج مفتوحة المصدر جديدة",
       "summaryOriginal": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
+      "source": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
       "sourceLabel": "NVIDIA Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T10:00:52+00:00"
+      "searchAliases": "NVIDIA NVIDIA Advances Wireless Networks as Platforms for Physical AI"
     },
     {
-      "id": "9fb43e8f3c3a8e848f7c",
+      "id": "ecd20ce3bc8d00de1517",
       "company": "NVIDIA",
       "logoText": "NV",
       "type": "إطلاق أو تحديث",
@@ -132,20 +127,15 @@
       "summary": "تساعد البيانات الساتلية المجتمعات على اكتشاف حرائق الغابات ومراقبة المحاصيل والاستجابة للكوارث، ولكن قد يستغرق تحويل الملاحظات إلى رؤى قابلة للتنفيذ ساعات أو أيام، مما يؤدي إلى التأخير",
       "summaryOriginal": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
+      "source": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
       "sourceLabel": "NVIDIA Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T10:00:47+00:00"
+      "searchAliases": "NVIDIA NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit"
     },
     {
-      "id": "f3e042f76574b17504b0",
+      "id": "3d48b4575fc5f75e319e",
       "company": "NVIDIA",
       "logoText": "NV",
       "type": "بحث",
@@ -158,20 +148,15 @@
       "summary": "تستخدم NVIDIA ورواد علوم الحياة في الولايات المتحدة الذكاء الاصطناعي للنهوض بالبحوث الطبية الحيوية، وتطوير العلاجات المحتملة، وتقريب الرعاية المتخصصة من المرضى.",
       "summaryOriginal": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]",
       "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research",
+      "source": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
       "sourceLabel": "NVIDIA Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "NVIDIA Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T10:00:26+00:00"
+      "searchAliases": "NVIDIA Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research"
     },
     {
-      "id": "11d7f3e16dbe40ba2419",
+      "id": "90097e6c474104a08157",
       "company": "NVIDIA",
       "logoText": "NV",
       "type": "أمان وسياسات",
@@ -181,23 +166,18 @@
       "dateISO": "2026-12-01",
       "category": "policy",
       "importance": 88,
-      "summary": "تعمل الروبوتات على توسيع نطاق ما يمكن للعمال الأمريكيين إنجازه، مع التقدم في الذكاء الاصطناعي المادي — والتركيز على السلامة المصممة في كل طبقة — مما يساعد هذه الآلات على",
+      "summary": "تعمل الروبوتات على توسيع نطاق ما يمكن للعمال الأمريكيين إنجازه، مع التقدم في الذكاء الاصطناعي المادي — والتركيز على السلامة المدرجة في كل طبقة — مما يساعد هذه الآلات على",
       "summaryOriginal": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
       "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
-      "source": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce",
+      "source": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
       "sourceLabel": "NVIDIA Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "NVIDIA From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T10:00:08+00:00"
+      "searchAliases": "NVIDIA From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies"
     },
     {
-      "id": "c2469b10611f8bd01af0",
+      "id": "aa2a959483425ca58ce3",
       "company": "NVIDIA",
       "logoText": "NV",
       "type": "إطلاق أو تحديث",
@@ -210,20 +190,15 @@
       "summary": "تقدم NVIDIA مجموعة Model Risk Bench، وهي مجموعة تعتمد على العمل المشترك لإدارة المخاطر وتقييمها مع Microsoft والمساهمات من النظام البيئي الأوسع، للمساعدة",
       "summaryOriginal": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/open-model-risk-management-framework",
+      "source": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
       "sourceLabel": "NVIDIA Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T10:00:04+00:00"
+      "searchAliases": "NVIDIA NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks"
     },
     {
-      "id": "cac5823d5fea08ce88c4",
+      "id": "86cafd64568fc99b364d",
       "company": "NVIDIA",
       "logoText": "NV",
       "type": "بحث",
@@ -233,23 +208,18 @@
       "dateISO": "2026-12-01",
       "category": "research",
       "importance": 86,
-      "summary": "يوفر النهج الأول من نوعه لتصحيح الأخطاء الكمومية باستخدام أنظمة NVIDIA Groq 3 LPX دقة أعلى بمقدار يصل إلى 5 أضعاف وأداءً أسرع بمقدار يصل إلى 14 ضعفًا تقريبًا عند تشغيل",
+      "summary": "يوفر النهج الأول من نوعه لتصحيح الأخطاء الكمومية باستخدام أنظمة NVIDIA Groq 3 LPX دقة أعلى بمقدار يصل إلى 5 أضعاف وأداءً أسرع بما يقرب من 14 ضعفًا عند تشغيل",
       "summaryOriginal": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has […]",
       "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction",
+      "source": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
       "sourceLabel": "NVIDIA Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T10:00:02+00:00"
+      "searchAliases": "NVIDIA NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction"
     },
     {
-      "id": "bb9fd5c657f1a98d5028",
+      "id": "f6b06579b4a84defe965",
       "company": "NVIDIA",
       "logoText": "NV",
       "type": "إطلاق أو تحديث",
@@ -262,17 +232,12 @@
       "summary": "مع بدء الوكلاء في التصرف نيابة عن المستخدم، تتيح التقنيات مفتوحة المصدر للمستخدمين التحكم في النماذج التي يشغّلونها، وكذلك أين وكيف يشغّلونها — بما في ذلك",
       "summaryOriginal": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, […]",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc",
+      "source": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
       "sourceLabel": "NVIDIA Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T10:00:02+00:00"
+      "searchAliases": "NVIDIA NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device"
     },
     {
       "id": "da2dd1f3f7b9dadafbf9",
@@ -306,7 +271,7 @@
       "dateISO": "2026-11-30",
       "category": "tools",
       "importance": 78,
-      "summary": "في هذا المنشور، نعرض لك كيفية إعداد تتبع عمليات FLOPs أثناء الضبط الدقيق لـ LLM باستخدام مجموعة أدوات Fine-Tuning FLOPs Meter مفتوحة المصدر على Amazon SageMaker AI. ستتعلم كيفية",
+      "summary": "في هذا المنشور، نعرض لك كيفية إعداد تتبع FLOPs أثناء الضبط الدقيق لـ LLM باستخدام مجموعة أدوات Fine-Tuning FLOPs Meter مفتوحة المصدر على Amazon SageMaker AI. ستتعلم كيفية",
       "summaryOriginal": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
@@ -755,15 +720,9 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI OpenAI and Cisco introduce Shirudo",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-23T21:20:00+00:00"
+      "searchAliases": "OpenAI OpenAI and Cisco introduce Shirudo"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-11-30T23:43:13.501917+00:00",
-  "lastFastCheckAt": "2026-12-01T12:16:37.709552+00:00"
+  "lastDeepCheckAt": "2026-12-01T12:17:19.343236+00:00"
 }
