@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-02T14:59:48.759526+00:00",
-  "checkedAt": "2026-12-02T14:59:48.759526+00:00",
+  "updatedAt": "2026-12-02T15:04:52.025466+00:00",
+  "checkedAt": "2026-12-02T15:04:52.025466+00:00",
   "newestPublishedAt": "2026-12-02T01:19:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -112,6 +112,32 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "NVIDIA NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines"
+    },
+    {
+      "id": "15fc16e9b67976873b80",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "جلب النقاط إلى المزيد من الأشخاص في ChatGPT",
+      "titleOriginal": "Bringing dots to more people in ChatGPT",
+      "dateLabel": "2 ديسمبر 2026",
+      "dateISO": "2026-12-02",
+      "category": "models",
+      "importance": 92,
+      "summary": "تتوفر النقاط الآن مع ChatGPT Plus في جميع أنحاء العالم. احصل على مساعد استباقي يتولى المهام اليومية، ويعمل عبر تطبيقاتك، ويساعدك في المنزل وفي العمل.",
+      "summaryOriginal": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Bringing dots to more people in ChatGPT",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-02T00:00:00+00:00"
     },
     {
       "id": "b1179494f82f24612465",
@@ -705,35 +731,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-11-24T13:00:00+00:00"
-    },
-    {
-      "id": "e4e8d96b8d6f7c20acd0",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "مستجد جديد من OpenAI",
-      "titleOriginal": "Searching for distant planets with Astra",
-      "dateLabel": "24 نوفمبر 2026",
-      "dateISO": "2026-11-24",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Searching for distant planets with Astra",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-24T11:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-02T10:58:53.426305+00:00",
-  "lastFastCheckAt": "2026-12-02T14:59:48.759526+00:00"
+  "lastFastCheckAt": "2026-12-02T15:04:52.025466+00:00"
 }
