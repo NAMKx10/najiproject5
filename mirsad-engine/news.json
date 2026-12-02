@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-02T10:58:53.426305+00:00",
-  "checkedAt": "2026-12-02T10:58:53.426305+00:00",
+  "updatedAt": "2026-12-02T11:00:59.267028+00:00",
+  "checkedAt": "2026-12-02T11:00:59.267028+00:00",
   "newestPublishedAt": "2026-12-02T01:19:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 6,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 6,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
@@ -681,6 +681,32 @@
       "searchAliases": "Hugging Face Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000"
     },
     {
+      "id": "79a94ae1043a718d442f",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "نقدم لكم واجهة برمجة التطبيقات (API) للوصول الموثوق به من Amazon Bedrock، مع إجراءات الحماية الخاصة بشركة Enterprise Frontier وعناصر التحكم في البيانات الخاصة بشركة Enterprise لنموذجات Claude",
+      "titleOriginal": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
+      "dateLabel": "24 نوفمبر 2026",
+      "dateISO": "2026-11-24",
+      "category": "models",
+      "importance": 92,
+      "summary": "تقدم Amazon Bedrock الآن واجهة برمجة تطبيقات لبرنامج الوصول الموثوق: مكان واحد لاكتشاف برامج مزودي النماذج وطلبها والتسجيل فيها. العرضان الأولان، في المعاينة العامة،",
+      "summaryOriginal": "Amazon Bedrock now offers a trusted access program API: one place to discover, request, and enroll in model provider programs. The first two offerings, in public preview, are Anthropic's Enterprise Frontier Safeguards (EFS) and Enterprise Data Controls (EDC), which give you control over your data when you use Claude Fable models.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-11-24T05:01:14+00:00"
+    },
+    {
       "id": "4e91a435392b0917c268",
       "company": "OpenAI",
       "logoText": "AI",
@@ -700,29 +726,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI GPT-6 models demonstrate intrinsic protein-design capabilities"
-    },
-    {
-      "id": "e4e8d96b8d6f7c20acd0",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "البحث عن الكواكب البعيدة مع أسترا",
-      "titleOriginal": "Searching for distant planets with Astra",
-      "dateLabel": "24 نوفمبر 2026",
-      "dateISO": "2026-11-24",
-      "category": "tools",
-      "importance": 78,
-      "summary": "تعرّف على كيفية استخدام عالمي فلك هاويين لـ Codex وAstra للعثور على كواكب خارج المجموعة الشمسية محتملة في البيانات العامة من التلسكوبين الفضائيين كيبلر وTESS التابعين لناسا.",
-      "summaryOriginal": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Searching for distant planets with Astra"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-02T10:58:53.426305+00:00"
+  "lastDeepCheckAt": "2026-12-02T10:58:53.426305+00:00",
+  "lastFastCheckAt": "2026-12-02T11:00:59.267028+00:00"
 }
