@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-02T21:40:49.374685+00:00",
-  "checkedAt": "2026-12-02T21:40:49.374685+00:00",
+  "updatedAt": "2026-12-02T21:46:14.065752+00:00",
+  "checkedAt": "2026-12-02T21:46:14.065752+00:00",
   "newestPublishedAt": "2026-12-02T20:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -16,9 +16,9 @@
     {
       "company": "Microsoft",
       "kind": "feed-fast",
-      "ok": false,
-      "items": 0,
-      "error": "ReadTimeout: HTTPSConnectionPool(host='blogs.microsoft.com', port=443): Read timed out. (read timeout=25)"
+      "ok": true,
+      "items": 6,
+      "error": null
     },
     {
       "company": "NVIDIA",
@@ -169,6 +169,32 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-02T15:06:47+00:00"
+    },
+    {
+      "id": "9052d31f738b838db43b",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "مستجد جديد من OpenAI",
+      "titleOriginal": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "dateLabel": "2 ديسمبر 2026",
+      "dateISO": "2026-12-02",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-02T01:05:00+00:00"
     },
     {
       "id": "0b9eb03030299274bbf2",
@@ -720,30 +746,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Taking Trainium3 to the Track: Generating Videos with LTX-2.5"
-    },
-    {
-      "id": "e88ea14466ef3b90f7dc",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "إطلاق أو تحديث",
-      "title": "نقدم لكم لوحة معلومات اختبار الأداء llama.cpp لمعالجات AMD Ryzen وبطاقات Radeon",
-      "titleOriginal": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "dateLabel": "26 نوفمبر 2026",
-      "dateISO": "2026-11-26",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-02T10:58:53.426305+00:00",
-  "lastFastCheckAt": "2026-12-02T21:40:49.374685+00:00"
+  "lastFastCheckAt": "2026-12-02T21:46:14.065752+00:00"
 }
