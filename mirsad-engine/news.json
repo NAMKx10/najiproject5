@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-02T15:04:52.025466+00:00",
-  "checkedAt": "2026-12-02T15:04:52.025466+00:00",
-  "newestPublishedAt": "2026-12-02T01:19:00+00:00",
+  "updatedAt": "2026-12-02T15:09:55.791330+00:00",
+  "checkedAt": "2026-12-02T15:09:55.791330+00:00",
+  "newestPublishedAt": "2026-12-02T15:06:47+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "59d3ffd9b1dc329eaf78",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "أصبح اختبار EVA-Bench متعدد اللغات: ما لا تخبرك به الدرجات التي تُحصَّل في اللغة الإنجليزية",
+      "titleOriginal": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "dateLabel": "2 ديسمبر 2026",
+      "dateISO": "2026-12-02",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-02T15:06:47+00:00"
+    },
     {
       "id": "0b9eb03030299274bbf2",
       "company": "NVIDIA",
@@ -705,35 +731,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000"
-    },
-    {
-      "id": "4e91a435392b0917c268",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "تُظهر نماذج GPT-6 قدرات تصميم البروتين الجوهرية",
-      "titleOriginal": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "dateLabel": "24 نوفمبر 2026",
-      "dateISO": "2026-11-24",
-      "category": "models",
-      "importance": 92,
-      "summary": "تصمم نماذج GPT-6 هياكل البروتين وتسلسلاته باستخدام المنطق والترميز. وجدت الاختبارات المعملية أدلة على الارتباط عبر خمسة أهداف.",
-      "summaryOriginal": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-24T13:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-02T10:58:53.426305+00:00",
-  "lastFastCheckAt": "2026-12-02T15:04:52.025466+00:00"
+  "lastFastCheckAt": "2026-12-02T15:09:55.791330+00:00"
 }
