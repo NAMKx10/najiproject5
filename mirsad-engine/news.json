@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-02T11:00:59.267028+00:00",
-  "checkedAt": "2026-12-02T11:00:59.267028+00:00",
+  "updatedAt": "2026-12-02T11:06:27.745601+00:00",
+  "checkedAt": "2026-12-02T11:06:27.745601+00:00",
   "newestPublishedAt": "2026-12-02T01:19:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -681,6 +681,32 @@
       "searchAliases": "Hugging Face Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000"
     },
     {
+      "id": "e4e8d96b8d6f7c20acd0",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "مستجد تقني",
+      "title": "مستجد جديد من OpenAI",
+      "titleOriginal": "Searching for distant planets with Astra",
+      "dateLabel": "24 نوفمبر 2026",
+      "dateISO": "2026-11-24",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Searching for distant planets with Astra",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-11-24T11:00:00+00:00"
+    },
+    {
       "id": "79a94ae1043a718d442f",
       "company": "Amazon",
       "logoText": "AWS",
@@ -705,30 +731,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-11-24T05:01:14+00:00"
-    },
-    {
-      "id": "4e91a435392b0917c268",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "تُظهر نماذج GPT-6 قدرات تصميم البروتين الجوهرية",
-      "titleOriginal": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "dateLabel": "24 نوفمبر 2026",
-      "dateISO": "2026-11-24",
-      "category": "models",
-      "importance": 92,
-      "summary": "تصمم نماذج GPT-6 هياكل البروتين وتسلسلاته باستخدام المنطق والترميز. وجدت الاختبارات المعملية أدلة على الارتباط عبر خمسة أهداف.",
-      "summaryOriginal": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI GPT-6 models demonstrate intrinsic protein-design capabilities"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-02T10:58:53.426305+00:00",
-  "lastFastCheckAt": "2026-12-02T11:00:59.267028+00:00"
+  "lastFastCheckAt": "2026-12-02T11:06:27.745601+00:00"
 }
