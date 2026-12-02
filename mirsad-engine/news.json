@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-02T15:55:47.203493+00:00",
-  "checkedAt": "2026-12-02T15:55:47.203493+00:00",
-  "newestPublishedAt": "2026-12-02T15:06:47+00:00",
+  "updatedAt": "2026-12-02T15:59:50.337305+00:00",
+  "checkedAt": "2026-12-02T15:59:50.337305+00:00",
+  "newestPublishedAt": "2026-12-02T15:59:23+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "90d973339ea4b0dee06c",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "إطلاق أو تحديث",
+      "title": "نقدم لكم MolmoWeb 2: تطوير وكلاء الويب المرئيين المفتوحين من خلال التعلم المعزز",
+      "titleOriginal": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "dateLabel": "2 ديسمبر 2026",
+      "dateISO": "2026-12-02",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://huggingface.co/blog/allenai/molmoweb2",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-02T15:59:23+00:00"
+    },
     {
       "id": "59d3ffd9b1dc329eaf78",
       "company": "Hugging Face",
@@ -710,30 +736,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems"
-    },
-    {
-      "id": "6616aa59349e00cea00c",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "استدلال Hill-climbing Inkling 2 Mini على بطاقة RTX PRO 6000 واحدة",
-      "titleOriginal": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "dateLabel": "25 نوفمبر 2026",
-      "dateISO": "2026-11-25",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-02T10:58:53.426305+00:00",
-  "lastFastCheckAt": "2026-12-02T15:55:47.203493+00:00"
+  "lastFastCheckAt": "2026-12-02T15:59:50.337305+00:00"
 }
