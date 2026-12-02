@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-02T20:04:23.262983+00:00",
-  "checkedAt": "2026-12-02T20:04:23.262983+00:00",
-  "newestPublishedAt": "2026-12-02T15:59:23+00:00",
+  "updatedAt": "2026-12-02T20:09:28.515962+00:00",
+  "checkedAt": "2026-12-02T20:09:28.515962+00:00",
+  "newestPublishedAt": "2026-12-02T20:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "8d7c5ce7577a5a2f2c73",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "الطلب على المعلومات الاستخباراتية الحدودية",
+      "titleOriginal": "The demand for frontier intelligence",
+      "dateLabel": "2 ديسمبر 2026",
+      "dateISO": "2026-12-02",
+      "category": "models",
+      "importance": 92,
+      "summary": "يبحث قسم الأبحاث الاقتصادية في OpenAI كيف يزداد استخدام الشركات لنماذج الاستدلال المتطورة وكيف يختلف الاستخدام عبر الأدوار والقدرات.",
+      "summaryOriginal": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI The demand for frontier intelligence",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-02T20:00:00+00:00"
+    },
     {
       "id": "90d973339ea4b0dee06c",
       "company": "Hugging Face",
@@ -715,30 +741,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon"
-    },
-    {
-      "id": "eecf88ab5db386e359b6",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "مستجد جديد من Hugging Face",
-      "titleOriginal": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "dateLabel": "26 نوفمبر 2026",
-      "dateISO": "2026-11-26",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/training-swarms",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-02T10:58:53.426305+00:00",
-  "lastFastCheckAt": "2026-12-02T20:04:23.262983+00:00"
+  "lastFastCheckAt": "2026-12-02T20:09:28.515962+00:00"
 }
