@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-03T19:09:17.528798+00:00",
-  "checkedAt": "2026-12-03T19:09:17.528798+00:00",
+  "updatedAt": "2026-12-03T19:14:20.056138+00:00",
+  "checkedAt": "2026-12-03T19:14:20.056138+00:00",
   "newestPublishedAt": "2026-12-03T16:00:33+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -195,6 +195,32 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-03T12:00:00+00:00"
+    },
+    {
+      "id": "f66a9f65da8c5d7fdbf0",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "مستجد تقني",
+      "title": "تعيد بيلسبري التفكير في الوصول إلى معرفتها القانونية الجماعية",
+      "titleOriginal": "Pillsbury is rethinking access to its collective legal knowledge",
+      "dateLabel": "3 ديسمبر 2026",
+      "dateISO": "2026-12-03",
+      "category": "tools",
+      "importance": 78,
+      "summary": "يشرح كبير مسؤولي الذكاء الاصطناعي أوز بنامرام كيف يمكن للذكاء الاصطناعي أن يساعد المحامين على الاستفادة من العمل السابق للشركة مع إبقاء الحكم القانوني في أيديهم.",
+      "summaryOriginal": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/business/customer-stories/pillsbury",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Pillsbury is rethinking access to its collective legal knowledge",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-03T08:00:00+00:00"
     },
     {
       "id": "d87b7fde07d6610219ab",
@@ -760,35 +786,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-01T10:00:26+00:00"
-    },
-    {
-      "id": "11d7f3e16dbe40ba2419",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "أمان وسياسات",
-      "title": "من أرضيات المصانع إلى حقول المزارع، تتولى الروبوتات مهام الرفع الثقيل باستخدام تقنيات NVIDIA",
-      "titleOriginal": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "policy",
-      "importance": 88,
-      "summary": "تعمل الروبوتات على توسيع نطاق ما يمكن للعمال الأمريكيين إنجازه، مع التقدم في الذكاء الاصطناعي المادي — والتركيز على السلامة المدرجة في كل طبقة — مما يساعد هذه الآلات على",
-      "summaryOriginal": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
-      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
-      "source": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T10:00:08+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-03T13:27:36.916852+00:00",
-  "lastFastCheckAt": "2026-12-03T19:09:17.528798+00:00"
+  "lastFastCheckAt": "2026-12-03T19:14:20.056138+00:00"
 }
