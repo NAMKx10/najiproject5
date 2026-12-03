@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-03T16:07:19.150155+00:00",
-  "checkedAt": "2026-12-03T16:07:19.150155+00:00",
-  "newestPublishedAt": "2026-12-03T15:55:32+00:00",
+  "updatedAt": "2026-12-03T16:12:22.287083+00:00",
+  "checkedAt": "2026-12-03T16:12:22.287083+00:00",
+  "newestPublishedAt": "2026-12-03T16:00:33+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "d27cb27ba6a0e8ff6b0d",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "أعمال وشراكات",
+      "title": "روري كيليهر من NVIDIA: في مجال الرعاية الصحية، تتجه وكالات الذكاء الاصطناعي إلى جانب السرير والمختبر",
+      "titleOriginal": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "dateLabel": "3 ديسمبر 2026",
+      "dateISO": "2026-12-03",
+      "category": "business",
+      "importance": 82,
+      "summary": "في وقت من المتوقع أن يواجه فيه العالم نقصًا في 11 مليون عامل في مجال الرعاية الصحية بحلول عام 2030، يمكن أن يساعد الذكاء الفائق في تقديم المزيد من الرعاية والمزيد من الاكتشافات",
+      "summaryOriginal": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, senior director and global head of business […]",
+      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
+      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-03T16:00:33+00:00"
+    },
     {
       "id": "b70443874aa8d4f763f5",
       "company": "Hugging Face",
@@ -502,6 +528,32 @@
       "searchAliases": "Anthropic Security"
     },
     {
+      "id": "11d7f3e16dbe40ba2419",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "أمان وسياسات",
+      "title": "من أرضيات المصانع إلى حقول المزارع، تتولى الروبوتات مهام الرفع الثقيل باستخدام تقنيات NVIDIA",
+      "titleOriginal": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "dateLabel": "1 ديسمبر 2026",
+      "dateISO": "2026-12-01",
+      "category": "policy",
+      "importance": 88,
+      "summary": "تعمل الروبوتات على توسيع نطاق ما يمكن للعمال الأمريكيين إنجازه، مع التقدم في الذكاء الاصطناعي المادي — والتركيز على السلامة المدرجة في كل طبقة — مما يساعد هذه الآلات على",
+      "summaryOriginal": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
+      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
+      "source": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-01T10:00:08+00:00"
+    },
+    {
       "id": "c2469b10611f8bd01af0",
       "company": "NVIDIA",
       "logoText": "NV",
@@ -699,51 +751,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "NVIDIA NVIDIA Advances Wireless Networks as Platforms for Physical AI"
-    },
-    {
-      "id": "ecd20ce3bc8d00de1517",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "إطلاق أو تحديث",
-      "title": "تساعد NVIDIA GeoNeMo المطورين على إنشاء وكلاء لتسريع الاستخبارات الجغرافية المكانية من الأرض إلى المدار",
-      "titleOriginal": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "models",
-      "importance": 92,
-      "summary": "تساعد البيانات الساتلية المجتمعات على اكتشاف حرائق الغابات ومراقبة المحاصيل والاستجابة للكوارث، ولكن قد يستغرق تحويل الملاحظات إلى رؤى قابلة للتنفيذ ساعات أو أيام، مما يؤدي إلى التأخير",
-      "summaryOriginal": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit"
-    },
-    {
-      "id": "3d48b4575fc5f75e319e",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "بحث",
-      "title": "يقترب المرضى من الحصول على علاجات أفضل مع تسريع NVIDIA والجهات الرائدة في مجال الرعاية الصحية للبحوث",
-      "titleOriginal": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "research",
-      "importance": 86,
-      "summary": "تستخدم NVIDIA ورواد علوم الحياة في الولايات المتحدة الذكاء الاصطناعي للنهوض بالبحوث الطبية الحيوية، وتطوير العلاجات المحتملة، وتقريب الرعاية المتخصصة من المرضى.",
-      "summaryOriginal": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-03T13:27:36.916852+00:00",
-  "lastFastCheckAt": "2026-12-03T16:07:19.150155+00:00"
+  "lastFastCheckAt": "2026-12-03T16:12:22.287083+00:00"
 }
