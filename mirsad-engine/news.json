@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-03T16:22:48.333077+00:00",
-  "checkedAt": "2026-12-03T16:22:48.333077+00:00",
+  "updatedAt": "2026-12-03T16:27:53.204918+00:00",
+  "checkedAt": "2026-12-03T16:27:53.204918+00:00",
   "newestPublishedAt": "2026-12-03T16:00:33+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -528,6 +528,32 @@
       "searchAliases": "Anthropic Security"
     },
     {
+      "id": "fe6b6c641681b7ee17af",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "هندسة الأطقم من خلال التكوين: ما علمته VAKRA لشركة CUGA",
+      "titleOriginal": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "dateLabel": "1 ديسمبر 2026",
+      "dateISO": "2026-12-01",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-01T15:50:26+00:00"
+    },
+    {
       "id": "c0b8a8d80dcaaa8c7657",
       "company": "NVIDIA",
       "logoText": "NV",
@@ -745,30 +771,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "NVIDIA NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI"
-    },
-    {
-      "id": "3c00d54767308109773e",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "أعمال وشراكات",
-      "title": "OpenAI وAWS توسعان شراكتهما في مؤتمر re:Invent",
-      "titleOriginal": "OpenAI and AWS expand partnership at re:Invent",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "business",
-      "importance": 82,
-      "summary": "تعمل OpenAI وAWS على توسيع شراكتهما لمساعدة الشركات على تعزيز الدفاعات السيبرانية وإدخال الذكاء الاصطناعي في الإنتاج.",
-      "summaryOriginal": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
-      "source": "https://openai.com/index/openai-aws-reinvent-2026",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI OpenAI and AWS expand partnership at re:Invent"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-03T13:27:36.916852+00:00",
-  "lastFastCheckAt": "2026-12-03T16:22:48.333077+00:00"
+  "lastFastCheckAt": "2026-12-03T16:27:53.204918+00:00"
 }
