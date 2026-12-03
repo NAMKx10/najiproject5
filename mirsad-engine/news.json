@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-03T04:26:46.500813+00:00",
-  "checkedAt": "2026-12-03T04:26:46.500813+00:00",
+  "updatedAt": "2026-12-03T04:31:54.318059+00:00",
+  "checkedAt": "2026-12-03T04:31:54.318059+00:00",
   "newestPublishedAt": "2026-12-02T20:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -195,6 +195,32 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-02T15:06:47+00:00"
+    },
+    {
+      "id": "1ac21666bad8bafec39d",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "مستجد تقني",
+      "title": "بيان مشترك بشأن الانتقال إلى التشفير ما بعد الكم",
+      "titleOriginal": "Joint statement on transition to post-quantum cryptography",
+      "dateLabel": "2 ديسمبر 2026",
+      "dateISO": "2026-12-02",
+      "category": "tools",
+      "importance": 78,
+      "summary": "تدعم أمازون وأنثروبيك وأبل وكلودفلير وغوغل ومايكروسوفت وأوبن إيه آي وأوراكل دعوة الولايات المتحدة إلى التسريع في اعتماد معايير التشفير ما بعد الكم من المعهد الوطني للمعايير والتكنولوجيا.",
+      "summaryOriginal": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Joint statement on transition to post-quantum cryptography",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-02T08:00:00+00:00"
     },
     {
       "id": "9052d31f738b838db43b",
@@ -755,30 +781,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Apple Apple partnerships expand access to news content in Siri AI responses"
-    },
-    {
-      "id": "72a1a4bf63808d1c6fc6",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "AutoFA: نحو تحسين الذكاء الاصطناعي المستهدف",
-      "titleOriginal": "AutoFA: Towards Targeted AI Improvement",
-      "dateLabel": "30 نوفمبر 2026",
-      "dateISO": "2026-11-30",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/nvidia/autofa",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face AutoFA: Towards Targeted AI Improvement"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-02T10:58:53.426305+00:00",
-  "lastFastCheckAt": "2026-12-03T04:26:46.500813+00:00"
+  "lastFastCheckAt": "2026-12-03T04:31:54.318059+00:00"
 }
