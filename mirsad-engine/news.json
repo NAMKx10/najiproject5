@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-03T16:17:23.712038+00:00",
-  "checkedAt": "2026-12-03T16:17:23.712038+00:00",
+  "updatedAt": "2026-12-03T16:22:48.333077+00:00",
+  "checkedAt": "2026-12-03T16:22:48.333077+00:00",
   "newestPublishedAt": "2026-12-03T16:00:33+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -528,6 +528,32 @@
       "searchAliases": "Anthropic Security"
     },
     {
+      "id": "c0b8a8d80dcaaa8c7657",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "مستجد تقني",
+      "title": "NVIDIA تتقدم بالشبكات اللاسلكية كمنصات للذكاء الاصطناعي المادي",
+      "titleOriginal": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "dateLabel": "1 ديسمبر 2026",
+      "dateISO": "2026-12-01",
+      "category": "tools",
+      "importance": 78,
+      "summary": "صُممت الشبكات اللاسلكية لربط الأجهزة، ولكن يمكن للإشارات نفسها أن تساعدها أيضًا على فهم العالم المادي. NVIDIA Aerial Sense، مجموعة برامج مفتوحة المصدر جديدة",
+      "summaryOriginal": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-01T10:00:52+00:00"
+    },
+    {
       "id": "9fb43e8f3c3a8e848f7c",
       "company": "NVIDIA",
       "logoText": "NV",
@@ -740,30 +766,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI OpenAI and AWS expand partnership at re:Invent"
-    },
-    {
-      "id": "fe6b6c641681b7ee17af",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "هندسة مجموعات الأسلاك من خلال التكوين: ما علمته VAKRA لشركة CUGA",
-      "titleOriginal": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Harness Engineering Through Configuration: What VAKRA Taught CUGA"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-03T13:27:36.916852+00:00",
-  "lastFastCheckAt": "2026-12-03T16:17:23.712038+00:00"
+  "lastFastCheckAt": "2026-12-03T16:22:48.333077+00:00"
 }
