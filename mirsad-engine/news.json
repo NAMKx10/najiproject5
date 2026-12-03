@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-03T16:38:01.885202+00:00",
-  "checkedAt": "2026-12-03T16:38:01.885202+00:00",
+  "updatedAt": "2026-12-03T16:42:59.236998+00:00",
+  "checkedAt": "2026-12-03T16:42:59.236998+00:00",
   "newestPublishedAt": "2026-12-03T16:00:33+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -528,6 +528,32 @@
       "searchAliases": "Anthropic Security"
     },
     {
+      "id": "851ef567d60fd0d7ac50",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "أعمال وشراكات",
+      "title": "جستن بويتانو من NVIDIA: بناء الأساس التكنولوجي للوكلاء الآمنين والمأمونين",
+      "titleOriginal": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "dateLabel": "1 ديسمبر 2026",
+      "dateISO": "2026-12-01",
+      "category": "business",
+      "importance": 82,
+      "summary": "يتطلب وضع الوكلاء في العمل بنية تحتية آمنة وموثوقة — ويتعاونت NVIDIA وشركاؤها لبناء هذه الأنظمة لكل صناعة، كما قال جاستن بو",
+      "summaryOriginal": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
+      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
+      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-01T22:23:50+00:00"
+    },
+    {
       "id": "21395796317d64c2f4a2",
       "company": "NVIDIA",
       "logoText": "NV",
@@ -760,30 +786,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-01T10:00:02+00:00"
-    },
-    {
-      "id": "b1179494f82f24612465",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "إطلاق أو تحديث",
-      "title": "كاري بريسكي من NVIDIA: النماذج المفتوحة تقود \"تحولًا جوهريًا في تطوير البرامج وبنائها\"",
-      "titleOriginal": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "models",
-      "importance": 92,
-      "summary": "قالت كاري بريسكي، نائبة الرئيس للأدوات والبرامج مفتوحة المصدر في NVIDIA، في افتتاح عرضها: \"نحن نمر بتحول جذري في تطوير البرمجيات وبنائها\".",
-      "summaryOriginal": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-03T13:27:36.916852+00:00",
-  "lastFastCheckAt": "2026-12-03T16:38:01.885202+00:00"
+  "lastFastCheckAt": "2026-12-03T16:42:59.236998+00:00"
 }
