@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-03T16:02:12.120125+00:00",
-  "checkedAt": "2026-12-03T16:02:12.120125+00:00",
+  "updatedAt": "2026-12-03T16:07:19.150155+00:00",
+  "checkedAt": "2026-12-03T16:07:19.150155+00:00",
   "newestPublishedAt": "2026-12-03T15:55:32+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -502,6 +502,32 @@
       "searchAliases": "Anthropic Security"
     },
     {
+      "id": "c2469b10611f8bd01af0",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "إطلاق أو تحديث",
+      "title": "تعلن NVIDIA عن Model Risk Bench للمساعدة في تحديد مخاطر السلامة والتخفيف من حدتها",
+      "titleOriginal": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "dateLabel": "1 ديسمبر 2026",
+      "dateISO": "2026-12-01",
+      "category": "models",
+      "importance": 92,
+      "summary": "تقدم NVIDIA مجموعة Model Risk Bench، وهي مجموعة تعتمد على العمل المشترك لإدارة المخاطر وتقييمها مع Microsoft والمساهمات من النظام البيئي الأوسع، للمساعدة",
+      "summaryOriginal": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://blogs.nvidia.com/blog/open-model-risk-management-framework",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-01T10:00:04+00:00"
+    },
+    {
       "id": "cac5823d5fea08ce88c4",
       "company": "NVIDIA",
       "logoText": "NV",
@@ -715,30 +741,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "NVIDIA Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research"
-    },
-    {
-      "id": "90097e6c474104a08157",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "أمان وسياسات",
-      "title": "من أرضيات المصانع إلى حقول المزارع، تتولى الروبوتات مهام الرفع الثقيل بفضل تقنيات NVIDIA",
-      "titleOriginal": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "policy",
-      "importance": 88,
-      "summary": "تعمل الروبوتات على توسيع نطاق ما يمكن للعمال الأمريكيين إنجازه، مع التقدم في الذكاء الاصطناعي المادي — والتركيز على السلامة المدرجة في كل طبقة — مما يساعد هذه الآلات على",
-      "summaryOriginal": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
-      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
-      "source": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-03T13:27:36.916852+00:00",
-  "lastFastCheckAt": "2026-12-03T16:02:12.120125+00:00"
+  "lastFastCheckAt": "2026-12-03T16:07:19.150155+00:00"
 }
