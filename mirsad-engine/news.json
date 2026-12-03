@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-03T18:08:24.092358+00:00",
-  "checkedAt": "2026-12-03T18:08:24.092358+00:00",
+  "updatedAt": "2026-12-03T18:13:26.441596+00:00",
+  "checkedAt": "2026-12-03T18:13:26.441596+00:00",
   "newestPublishedAt": "2026-12-03T16:00:33+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -169,6 +169,32 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-03T14:00:00+00:00"
+    },
+    {
+      "id": "2495585a052e51153b8d",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "مستجد تقني",
+      "title": "كيف نقيس التوافق",
+      "titleOriginal": "How we measure alignment",
+      "dateLabel": "3 ديسمبر 2026",
+      "dateISO": "2026-12-03",
+      "category": "tools",
+      "importance": 78,
+      "summary": "نقيس التوافق من خلال التقييمات الثابتة، والمراقبة أثناء التدريب والنشر، والتدقيق التنافسي. نشرح ما يمكن أن يكشفه كل نهج وأين يقع",
+      "summaryOriginal": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/how-we-measure-alignment",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI How we measure alignment",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-03T12:00:00+00:00"
     },
     {
       "id": "d87b7fde07d6610219ab",
@@ -760,35 +786,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-01T10:00:08+00:00"
-    },
-    {
-      "id": "c2469b10611f8bd01af0",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "إطلاق أو تحديث",
-      "title": "تعلن NVIDIA عن Model Risk Bench للمساعدة في تحديد مخاطر السلامة والتخفيف من حدتها",
-      "titleOriginal": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "models",
-      "importance": 92,
-      "summary": "تقدم NVIDIA مجموعة Model Risk Bench، وهي مجموعة تعتمد على العمل المشترك لإدارة المخاطر وتقييمها مع Microsoft والمساهمات من النظام البيئي الأوسع، للمساعدة",
-      "summaryOriginal": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/open-model-risk-management-framework",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T10:00:04+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-03T13:27:36.916852+00:00",
-  "lastFastCheckAt": "2026-12-03T18:08:24.092358+00:00"
+  "lastFastCheckAt": "2026-12-03T18:13:26.441596+00:00"
 }
