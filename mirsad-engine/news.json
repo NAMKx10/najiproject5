@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-03T04:52:02.972531+00:00",
-  "checkedAt": "2026-12-03T04:52:02.972531+00:00",
+  "updatedAt": "2026-12-03T04:57:04.139402+00:00",
+  "checkedAt": "2026-12-03T04:57:04.139402+00:00",
   "newestPublishedAt": "2026-12-02T20:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -647,6 +647,32 @@
       "searchAliases": "NVIDIA NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction"
     },
     {
+      "id": "da2dd1f3f7b9dadafbf9",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "حالة المصدر المفتوح على Hugging Face: خريف 2026",
+      "titleOriginal": "State of Open Source on Hugging Face: Fall 2026",
+      "dateLabel": "30 نوفمبر 2026",
+      "dateISO": "2026-11-30",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face State of Open Source on Hugging Face: Fall 2026",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-11-30T22:15:02+00:00"
+    },
+    {
       "id": "6f1a41fd10e36aa568aa",
       "company": "Amazon",
       "logoText": "AWS",
@@ -775,35 +801,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-11-30T11:16:32+00:00"
-    },
-    {
-      "id": "b73fc90e064bc845c111",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "أعمال وشراكات",
-      "title": "مستجد جديد من OpenAI",
-      "titleOriginal": "Netomi unlocks the agentic web for the enterprise",
-      "dateLabel": "30 نوفمبر 2026",
-      "dateISO": "2026-11-30",
-      "category": "business",
-      "importance": 82,
-      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
-      "source": "https://openai.com/business/customer-stories/netomi-2026",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Netomi unlocks the agentic web for the enterprise",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-30T08:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-02T10:58:53.426305+00:00",
-  "lastFastCheckAt": "2026-12-03T04:52:02.972531+00:00"
+  "lastFastCheckAt": "2026-12-03T04:57:04.139402+00:00"
 }
