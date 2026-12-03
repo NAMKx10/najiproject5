@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-03T01:34:34.356804+00:00",
-  "checkedAt": "2026-12-03T01:34:34.356804+00:00",
+  "updatedAt": "2026-12-03T01:39:39.909150+00:00",
+  "checkedAt": "2026-12-03T01:39:39.909150+00:00",
   "newestPublishedAt": "2026-12-02T20:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -621,6 +621,32 @@
       "searchAliases": "NVIDIA NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction"
     },
     {
+      "id": "d8b97526253f541d7682",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "مستجد جديد من Hugging Face",
+      "titleOriginal": "Edge AI in wonderland",
+      "dateLabel": "30 نوفمبر 2026",
+      "dateISO": "2026-11-30",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Edge AI in wonderland",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-11-30T11:16:32+00:00"
+    },
+    {
       "id": "b73fc90e064bc845c111",
       "company": "OpenAI",
       "logoText": "AI",
@@ -750,30 +776,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face AutoFA: Towards Targeted AI Improvement"
-    },
-    {
-      "id": "2f619f3e988dcb7236ae",
-      "company": "Mistral AI",
-      "logoText": "MI",
-      "type": "إطلاق أو تحديث",
-      "title": "Mistral Multimodal Embed، المعروف أيضًا باسم Clipstral | Mistral",
-      "titleOriginal": "Mistral Multimodal Embed, aka Clipstral | Mistral",
-      "dateLabel": "30 نوفمبر 2026",
-      "dateISO": "2026-11-30",
-      "category": "models",
-      "importance": 92,
-      "summary": "Clipstral هو نموذج تضمين متعدد الوسائط مفتوح الوزن من Mistral بحجم 1.2 مليار، يوحّد الصور ومقاطع الفيديو والنصوص متعددة اللغات، مع نشر سريع ومرن.",
-      "summaryOriginal": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://mistral.ai/news/mistral-multimodal-embed/",
-      "sourceLabel": "Mistral News",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Mistral AI Mistral Multimodal Embed, aka Clipstral | Mistral"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-02T10:58:53.426305+00:00",
-  "lastFastCheckAt": "2026-12-03T01:34:34.356804+00:00"
+  "lastFastCheckAt": "2026-12-03T01:39:39.909150+00:00"
 }
