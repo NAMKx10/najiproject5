@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-03T13:24:45.650280+00:00",
-  "checkedAt": "2026-12-03T13:24:45.650280+00:00",
+  "updatedAt": "2026-12-03T13:27:36.916852+00:00",
+  "checkedAt": "2026-12-03T13:27:36.916852+00:00",
   "newestPublishedAt": "2026-12-03T05:01:31+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 6,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 6,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
@@ -111,12 +111,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-03T05:01:31+00:00"
+      "searchAliases": "Hugging Face VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs"
     },
     {
       "id": "8d7c5ce7577a5a2f2c73",
@@ -137,12 +132,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI The demand for frontier intelligence",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-02T20:00:00+00:00"
+      "searchAliases": "OpenAI The demand for frontier intelligence"
     },
     {
       "id": "4e50b2a15f34a32d251b",
@@ -163,12 +153,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-02T20:00:00+00:00"
+      "searchAliases": "OpenAI How Leave a Nest’s CIO caught an outdated slide with his dot"
     },
     {
       "id": "90d973339ea4b0dee06c",
@@ -189,12 +174,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-02T15:59:23+00:00"
+      "searchAliases": "Hugging Face Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
     },
     {
       "id": "59d3ffd9b1dc329eaf78",
@@ -215,12 +195,49 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-02T15:06:47+00:00"
+      "searchAliases": "Hugging Face EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
+    },
+    {
+      "id": "4e41e4e38fcc8ba33f32",
+      "company": "Mistral AI",
+      "logoText": "MI",
+      "type": "إطلاق أو تحديث",
+      "title": "Keyrings وTextOrca: علامة مائية تحافظ على التنوع وخالية من التشويش وأداة كشف أقوى، يتم تقديمها في إطار فك الترميز التخميني | Mistral",
+      "titleOriginal": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding | Mistral",
+      "dateLabel": "2 ديسمبر 2026",
+      "dateISO": "2026-12-02",
+      "category": "models",
+      "importance": 92,
+      "summary": "أقوى منصة للذكاء الاصطناعي للمؤسسات. تخصيص مساعدي الذكاء الاصطناعي والوكلاء المستقلين والذكاء الاصطناعي متعدد الوسائط وضبطها بدقة ونشرها باستخدام نماذج مفتوحة.",
+      "summaryOriginal": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://mistral.ai/news/keyrings-textorca-watermark/",
+      "sourceLabel": "Mistral News",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Mistral AI Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding | Mistral"
+    },
+    {
+      "id": "b599606964c70679cd58",
+      "company": "Mistral AI",
+      "logoText": "MI",
+      "type": "إطلاق أو تحديث",
+      "title": "أدوات التحقق من صحة المحتوى والكشف عنه من أجل شفافية الذكاء الاصطناعي التوليدي | Mistral",
+      "titleOriginal": "Content authenticity and detection tools for generative AI transparency | Mistral",
+      "dateLabel": "2 ديسمبر 2026",
+      "dateISO": "2026-12-02",
+      "category": "models",
+      "importance": 92,
+      "summary": "أقوى منصة للذكاء الاصطناعي للمؤسسات. تخصيص مساعدي الذكاء الاصطناعي والوكلاء المستقلين والذكاء الاصطناعي متعدد الوسائط وضبطها بدقة ونشرها باستخدام نماذج مفتوحة.",
+      "summaryOriginal": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://mistral.ai/news/content-authenticity/",
+      "sourceLabel": "Mistral News",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Mistral AI Content authenticity and detection tools for generative AI transparency | Mistral"
     },
     {
       "id": "1ac21666bad8bafec39d",
@@ -241,38 +258,28 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Joint statement on transition to post-quantum cryptography",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-02T08:00:00+00:00"
+      "searchAliases": "OpenAI Joint statement on transition to post-quantum cryptography"
     },
     {
-      "id": "9052d31f738b838db43b",
-      "company": "OpenAI",
-      "logoText": "AI",
+      "id": "f19e58fb4790a44e3c23",
+      "company": "Mistral AI",
+      "logoText": "MI",
       "type": "إطلاق أو تحديث",
-      "title": "مستجد جديد من OpenAI",
-      "titleOriginal": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "title": "GLM 5.4 متاح الآن على Mistral Cloud | Mistral",
+      "titleOriginal": "GLM 5.4 is now available on Mistral Cloud | Mistral",
       "dateLabel": "2 ديسمبر 2026",
       "dateISO": "2026-12-02",
       "category": "models",
       "importance": 92,
-      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "summary": "تقدم Mistral Cloud الآن GLM-5.4 الذي يتميز بالاستدلال المتقدم ودعم إدخال الصور ونافذة سياق بحجم مليون رمز.",
+      "summaryOriginal": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "sourceLabel": "OpenAI",
+      "source": "https://mistral.ai/news/glm-5-4/",
+      "sourceLabel": "Mistral News",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-02T01:05:00+00:00"
+      "searchAliases": "Mistral AI GLM 5.4 is now available on Mistral Cloud | Mistral"
     },
     {
       "id": "0b9eb03030299274bbf2",
@@ -296,56 +303,25 @@
       "searchAliases": "NVIDIA NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines"
     },
     {
-      "id": "15fc16e9b67976873b80",
+      "id": "9052d31f738b838db43b",
       "company": "OpenAI",
       "logoText": "AI",
       "type": "إطلاق أو تحديث",
-      "title": "جلب النقاط إلى المزيد من الأشخاص في ChatGPT",
-      "titleOriginal": "Bringing dots to more people in ChatGPT",
+      "title": "مستجد جديد من OpenAI",
+      "titleOriginal": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
       "dateLabel": "2 ديسمبر 2026",
       "dateISO": "2026-12-02",
       "category": "models",
       "importance": 92,
-      "summary": "تتوفر النقاط الآن مع ChatGPT Plus في جميع أنحاء العالم. احصل على مساعد استباقي يتولى المهام اليومية، ويعمل عبر تطبيقاتك، ويساعدك في المنزل وفي العمل.",
-      "summaryOriginal": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "https://openai.com/index/expanding-our-salesforce-partnership",
       "sourceLabel": "OpenAI",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Bringing dots to more people in ChatGPT",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-02T00:00:00+00:00"
-    },
-    {
-      "id": "92439b1fc8106d4856b5",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "Voice Code Bench تنضم إلى Open ASR Leaderboard",
-      "titleOriginal": "Voice Code Bench joins the Open ASR Leaderboard",
-      "dateLabel": "2 ديسمبر 2026",
-      "dateISO": "2026-12-02",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/voice-code-bench",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Voice Code Bench joins the Open ASR Leaderboard",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-02T00:00:00+00:00"
+      "searchAliases": "OpenAI OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots"
     },
     {
       "id": "80e6a3829e62dd99d3a2",
@@ -366,12 +342,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-02T00:00:00+00:00"
+      "searchAliases": "OpenAI How GoDaddy brings OpenAI Daybreak into everyday security work"
     },
     {
       "id": "9b6cb8b0913015e830d3",
@@ -392,12 +363,91 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Momentic builds software tests that adapt as products change",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-02T00:00:00+00:00"
+      "searchAliases": "OpenAI Momentic builds software tests that adapt as products change"
+    },
+    {
+      "id": "15fc16e9b67976873b80",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "جلب النقاط إلى المزيد من الأشخاص في ChatGPT",
+      "titleOriginal": "Bringing dots to more people in ChatGPT",
+      "dateLabel": "2 ديسمبر 2026",
+      "dateISO": "2026-12-02",
+      "category": "models",
+      "importance": 92,
+      "summary": "تتوفر النقاط الآن مع ChatGPT Plus في جميع أنحاء العالم. احصل على مساعد استباقي يتولى المهام اليومية، ويعمل عبر تطبيقاتك، ويساعدك في المنزل وفي العمل.",
+      "summaryOriginal": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Bringing dots to more people in ChatGPT"
+    },
+    {
+      "id": "92439b1fc8106d4856b5",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "Voice Code Bench تنضم إلى Open ASR Leaderboard",
+      "titleOriginal": "Voice Code Bench joins the Open ASR Leaderboard",
+      "dateLabel": "2 ديسمبر 2026",
+      "dateISO": "2026-12-02",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/voice-code-bench",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Voice Code Bench joins the Open ASR Leaderboard"
+    },
+    {
+      "id": "c343ba427f57a0226d9e",
+      "company": "Anthropic",
+      "logoText": "A",
+      "type": "بحث",
+      "title": "بيان مشترك بشأن الانتقال إلى التشفير ما بعد الكم",
+      "titleOriginal": "Joint statement on transition to post-quantum cryptography",
+      "dateLabel": "2 ديسمبر 2026",
+      "dateISO": "2026-12-02",
+      "category": "research",
+      "importance": 86,
+      "summary": "Anthropic هي شركة للبحث في مجال الذكاء الاصطناعي والسلامة تعمل على إنشاء أنظمة ذكاء اصطناعي موثوقة وقابلة للتفسير وقابلة للتوجيه.",
+      "summaryOriginal": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
+      "source": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "sourceLabel": "Anthropic Newsroom",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Anthropic Joint statement on transition to post-quantum cryptography"
+    },
+    {
+      "id": "27f95254a2070f221a9f",
+      "company": "Anthropic",
+      "logoText": "A",
+      "type": "بحث",
+      "title": "السند المالي",
+      "titleOriginal": "Security",
+      "dateLabel": "2 ديسمبر 2026",
+      "dateISO": "2026-12-02",
+      "category": "research",
+      "importance": 86,
+      "summary": "Anthropic هي شركة للبحث في مجال الذكاء الاصطناعي والسلامة تعمل على إنشاء أنظمة ذكاء اصطناعي موثوقة وقابلة للتفسير وقابلة للتوجيه.",
+      "summaryOriginal": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
+      "source": "https://www.anthropic.com/news/security",
+      "sourceLabel": "Anthropic Newsroom",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Anthropic Security"
     },
     {
       "id": "b1179494f82f24612465",
@@ -410,7 +460,7 @@
       "dateISO": "2026-12-01",
       "category": "models",
       "importance": 92,
-      "summary": "قالت كاري بريسكي، نائبة الرئيس للأجهزة والنماذج المفتوحة في NVIDIA، في افتتاح كلمتها الرئيسية: \"نحن نمر بتحول جذري في تطوير وبناء البرمجيات\".",
+      "summary": "قالت كاري بريسكي، نائبة الرئيس للأدوات والبرامج مفتوحة المصدر في NVIDIA، في افتتاح عرضها: \"نحن نمر بتحول جذري في تطوير البرمجيات وبنائها\".",
       "summaryOriginal": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
@@ -431,7 +481,7 @@
       "dateISO": "2026-12-01",
       "category": "business",
       "importance": 82,
-      "summary": "يتطلب وضع الوكلاء في العمل بنية تحتية آمنة وموثوقة — ويتعاونت NVIDIA وشركاؤها لبناء هذه الأنظمة لكل صناعة، كما أوضح جاستن بو",
+      "summary": "يتطلب تشغيل الوكلاء بنية تحتية آمنة وموثوقة — وتتعاون NVIDIA وشركاؤها لبناء هذه الأنظمة لكل صناعة، كما قال جاستن بو",
       "summaryOriginal": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
       "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
       "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
@@ -452,7 +502,7 @@
       "dateISO": "2026-12-01",
       "category": "models",
       "importance": 92,
-      "summary": "أصبحت خوادم P7 UltraServers ومثيلات Amazon EC2 التي تعمل بمنصة NVIDIA Vera Rubin، بما في ذلك أنظمة Vera Rubin NVL72، متاحة الآن على نطاق واسع، مما يوسع نطاق خيارات عملاء AWS",
+      "summary": "أصبحت خوادم Amazon EC2 P7 UltraServers والحالات التي تعمل بمنصة NVIDIA Vera Rubin، بما في ذلك أنظمة Vera Rubin NVL72، متاحة الآن بشكل عام، مما يوسع نطاق خيارات عملاء AWS",
       "summaryOriginal": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
@@ -482,27 +532,6 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI OpenAI and AWS expand partnership at re:Invent"
-    },
-    {
-      "id": "d498e5306de93c8ae90e",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "إطلاق أو تحديث",
-      "title": "نقدم لكم DR Tulu 2: وكيل بحث عميق مفتوح تم تدريبه في بيئات محاكاة متنوعة",
-      "titleOriginal": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments"
     },
     {
       "id": "fe6b6c641681b7ee17af",
@@ -536,7 +565,7 @@
       "dateISO": "2026-12-01",
       "category": "models",
       "importance": 92,
-      "summary": "يحقق Voxtral Transcribe 3 أحدث مستويات النسخ والتمييز مع دعم لأكثر من 50 لغة. يوفر نسخًا سريعًا ودقيقًا وفي الوقت الفعلي",
+      "summary": "يحقق Voxtral Transcribe 3 أحدث مستويات النسخ والتمييز الزمني مع دعم لأكثر من 50 لغة. يوفر نسخًا سريعًا ودقيقًا وفي الوقت الفعلي",
       "summaryOriginal": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
@@ -641,7 +670,7 @@
       "dateISO": "2026-12-01",
       "category": "models",
       "importance": 92,
-      "summary": "تقدم NVIDIA حزمة Model Risk Bench، وهي حزمة تعتمد على العمل المشترك لإدارة المخاطر وتقييمها مع Microsoft والمساهمات من النظام البيئي الأوسع، للمساعدة",
+      "summary": "تقدم NVIDIA حزمة Model Risk Bench، وهي حزمة تستند إلى العمل المشترك لإدارة المخاطر وتقييمها مع Microsoft والمساهمات من النظام البيئي الأوسع، للمساعدة",
       "summaryOriginal": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
@@ -691,119 +720,9 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face State of Open Source on Hugging Face: Fall 2026",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-30T22:15:02+00:00"
-    },
-    {
-      "id": "6f1a41fd10e36aa568aa",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "مستجد تقني",
-      "title": "التعامل مع متطلبات قانون الذكاء الاصطناعي للاتحاد الأوروبي لضبط النماذج اللغوية الكبيرة على Amazon SageMaker AI",
-      "titleOriginal": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-      "dateLabel": "30 نوفمبر 2026",
-      "dateISO": "2026-11-30",
-      "category": "tools",
-      "importance": 78,
-      "summary": "في هذا المنشور، نعرض لك كيفية إعداد تتبع FLOPs أثناء الضبط الدقيق لـ LLM باستخدام مجموعة أدوات Fine-Tuning FLOPs Meter مفتوحة المصدر على Amazon SageMaker AI. ستتعلم كيفية",
-      "summaryOriginal": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-30T18:55:54+00:00"
-    },
-    {
-      "id": "625d97439aad53ed68f3",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "إطلاق أو تحديث",
-      "title": "Granite Docling V2: نماذج الرؤية-اللغة المدمجة لتحويل المستندات من البداية إلى النهاية",
-      "titleOriginal": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "dateLabel": "30 نوفمبر 2026",
-      "dateISO": "2026-11-30",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-30T15:10:01+00:00"
-    },
-    {
-      "id": "2b2acffcf5d787691ace",
-      "company": "Apple",
-      "logoText": "",
-      "type": "أعمال وشراكات",
-      "title": "توسّع شراكات آبل نطاق الوصول إلى محتوى الأخبار في ردود الذكاء الاصطناعي من سيري",
-      "titleOriginal": "Apple partnerships expand access to news content in Siri AI responses",
-      "dateLabel": "30 نوفمبر 2026",
-      "dateISO": "2026-11-30",
-      "category": "business",
-      "importance": 82,
-      "summary": "أعلنت شركة آبل اليوم عن شراكات تجارية مع مجموعة واسعة من ناشري الأخبار للمساعدة في تقديم المحتوى الإخباري ضمن ردود الذكاء الاصطناعي من سيري.",
-      "summaryOriginal": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
-      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
-      "source": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses",
-      "sourceLabel": "Apple Newsroom",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Apple Apple partnerships expand access to news content in Siri AI responses",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-30T13:59:02.871000+00:00"
-    },
-    {
-      "id": "72a1a4bf63808d1c6fc6",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "AutoFA: نحو تحسين الذكاء الاصطناعي المستهدف",
-      "titleOriginal": "AutoFA: Towards Targeted AI Improvement",
-      "dateLabel": "30 نوفمبر 2026",
-      "dateISO": "2026-11-30",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/nvidia/autofa",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face AutoFA: Towards Targeted AI Improvement",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-30T13:56:10+00:00"
+      "searchAliases": "Hugging Face State of Open Source on Hugging Face: Fall 2026"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-02T10:58:53.426305+00:00",
-  "lastFastCheckAt": "2026-12-03T13:24:45.650280+00:00"
+  "lastDeepCheckAt": "2026-12-03T13:27:36.916852+00:00"
 }
