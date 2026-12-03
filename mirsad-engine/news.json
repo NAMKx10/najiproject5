@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-03T15:57:09.705112+00:00",
-  "checkedAt": "2026-12-03T15:57:09.705112+00:00",
+  "updatedAt": "2026-12-03T16:02:12.120125+00:00",
+  "checkedAt": "2026-12-03T16:02:12.120125+00:00",
   "newestPublishedAt": "2026-12-03T15:55:32+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -502,6 +502,32 @@
       "searchAliases": "Anthropic Security"
     },
     {
+      "id": "cac5823d5fea08ce88c4",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "بحث",
+      "title": "تعزز NVIDIA ريادة الولايات المتحدة في مجال الكم مع اختراق Groq 3 LPX في تصحيح أخطاء الكم",
+      "titleOriginal": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+      "dateLabel": "1 ديسمبر 2026",
+      "dateISO": "2026-12-01",
+      "category": "research",
+      "importance": 86,
+      "summary": "يوفر النهج الأول من نوعه لتصحيح الأخطاء الكمومية باستخدام أنظمة NVIDIA Groq 3 LPX دقة أعلى بما يصل إلى 5 أضعاف وأداءً أسرع بما يقرب من 14 ضعفًا عند تشغيل",
+      "summaryOriginal": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has […]",
+      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
+      "source": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-01T10:00:02+00:00"
+    },
+    {
       "id": "b1179494f82f24612465",
       "company": "NVIDIA",
       "logoText": "NV",
@@ -710,30 +736,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "NVIDIA From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies"
-    },
-    {
-      "id": "aa2a959483425ca58ce3",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "إطلاق أو تحديث",
-      "title": "تعلن NVIDIA عن Model Risk Bench للمساعدة في تحديد مخاطر السلامة والتخفيف من حدتها",
-      "titleOriginal": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "models",
-      "importance": 92,
-      "summary": "تقدم NVIDIA حزمة Model Risk Bench، وهي حزمة تستند إلى العمل المشترك لإدارة المخاطر وتقييمها مع Microsoft والمساهمات من النظام البيئي الأوسع، للمساعدة",
-      "summaryOriginal": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-03T13:27:36.916852+00:00",
-  "lastFastCheckAt": "2026-12-03T15:57:09.705112+00:00"
+  "lastFastCheckAt": "2026-12-03T16:02:12.120125+00:00"
 }
