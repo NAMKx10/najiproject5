@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-03T13:27:36.916852+00:00",
-  "checkedAt": "2026-12-03T13:27:36.916852+00:00",
+  "updatedAt": "2026-12-03T13:29:49.304089+00:00",
+  "checkedAt": "2026-12-03T13:29:49.304089+00:00",
   "newestPublishedAt": "2026-12-03T05:01:31+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 6,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 6,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
@@ -702,27 +702,33 @@
       "searchAliases": "NVIDIA NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction"
     },
     {
-      "id": "da2dd1f3f7b9dadafbf9",
-      "company": "Hugging Face",
-      "logoText": "HF",
+      "id": "6f1a41fd10e36aa568aa",
+      "company": "Amazon",
+      "logoText": "AWS",
       "type": "مستجد تقني",
-      "title": "حالة المصدر المفتوح على Hugging Face: خريف 2026",
-      "titleOriginal": "State of Open Source on Hugging Face: Fall 2026",
+      "title": "التنقل بين متطلبات قانون الذكاء الاصطناعي للاتحاد الأوروبي من أجل الضبط الدقيق للنماذج اللغوية الكبيرة على Amazon SageMaker AI",
+      "titleOriginal": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
       "dateLabel": "30 نوفمبر 2026",
       "dateISO": "2026-11-30",
       "category": "tools",
       "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
+      "summary": "في هذا المنشور، نعرض لك كيفية إعداد تتبع FLOPs أثناء الضبط الدقيق لـ LLM باستخدام مجموعة أدوات Fine-Tuning FLOPs Meter مفتوحة المصدر على Amazon SageMaker AI. ستتعلم كيفية",
+      "summaryOriginal": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "sourceLabel": "Hugging Face Blog",
+      "source": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
+      "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face State of Open Source on Hugging Face: Fall 2026"
+      "searchAliases": "Amazon Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-11-30T18:55:54+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-03T13:27:36.916852+00:00"
+  "lastDeepCheckAt": "2026-12-03T13:27:36.916852+00:00",
+  "lastFastCheckAt": "2026-12-03T13:29:49.304089+00:00"
 }
