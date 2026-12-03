@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-03T14:25:40.741856+00:00",
-  "checkedAt": "2026-12-03T14:25:40.741856+00:00",
-  "newestPublishedAt": "2026-12-03T05:01:31+00:00",
+  "updatedAt": "2026-12-03T14:30:57.334520+00:00",
+  "checkedAt": "2026-12-03T14:30:57.334520+00:00",
+  "newestPublishedAt": "2026-12-03T14:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "28342d42dded82ad0e13",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "أعمال وشراكات",
+      "title": "تقوم Intuit وOpenAI ببناء NightFalcon لتأمين سير العمل المعقد",
+      "titleOriginal": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "dateLabel": "3 ديسمبر 2026",
+      "dateISO": "2026-12-03",
+      "category": "business",
+      "importance": 82,
+      "summary": "يجمع NightFalcon بين سياق أعمال Intuit والقدرات السيبرانية لشركة OpenAI لأتمتة التحقيقات وتوجيه الإصلاح.",
+      "summaryOriginal": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
+      "source": "https://openai.com/business/customer-stories/intuit",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-03T14:00:00+00:00"
+    },
     {
       "id": "d87b7fde07d6610219ab",
       "company": "Hugging Face",
@@ -700,35 +726,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "NVIDIA NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction"
-    },
-    {
-      "id": "da2dd1f3f7b9dadafbf9",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "مستجد جديد من Hugging Face",
-      "titleOriginal": "State of Open Source on Hugging Face: Fall 2026",
-      "dateLabel": "30 نوفمبر 2026",
-      "dateISO": "2026-11-30",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face State of Open Source on Hugging Face: Fall 2026",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-11-30T22:15:02+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-03T13:27:36.916852+00:00",
-  "lastFastCheckAt": "2026-12-03T14:25:40.741856+00:00"
+  "lastFastCheckAt": "2026-12-03T14:30:57.334520+00:00"
 }
