@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-03T16:32:50.099339+00:00",
-  "checkedAt": "2026-12-03T16:32:50.099339+00:00",
+  "updatedAt": "2026-12-03T16:38:01.885202+00:00",
+  "checkedAt": "2026-12-03T16:38:01.885202+00:00",
   "newestPublishedAt": "2026-12-03T16:00:33+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -528,6 +528,32 @@
       "searchAliases": "Anthropic Security"
     },
     {
+      "id": "21395796317d64c2f4a2",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "إطلاق أو تحديث",
+      "title": "تقدم NVIDIA وAWS تقنية Vera Rubin إلى الإتاحة العامة على Amazon EC2، مما يعزز الذكاء الاصطناعي الوكيل والمادي",
+      "titleOriginal": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "dateLabel": "1 ديسمبر 2026",
+      "dateISO": "2026-12-01",
+      "category": "models",
+      "importance": 92,
+      "summary": "أصبحت خوادم Amazon EC2 P7 UltraServers والمثيلات التي تعمل بمنصة NVIDIA Vera Rubin، بما في ذلك أنظمة Vera Rubin NVL72، متاحة الآن على نطاق واسع، مما يوسع نطاق خيارات عملاء AWS",
+      "summaryOriginal": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-01T18:00:22+00:00"
+    },
+    {
       "id": "3c00d54767308109773e",
       "company": "OpenAI",
       "logoText": "AI",
@@ -755,30 +781,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "NVIDIA NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’"
-    },
-    {
-      "id": "7a665a47d752a8f903b2",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "أعمال وشراكات",
-      "title": "جستن بويتانو من NVIDIA: بناء الأساس التكنولوجي للوكلاء الآمنين والمأمونين",
-      "titleOriginal": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "business",
-      "importance": 82,
-      "summary": "يتطلب تشغيل الوكلاء بنية تحتية آمنة وموثوقة — وتتعاون NVIDIA وشركاؤها لبناء هذه الأنظمة لكل صناعة، كما قال جاستن بو",
-      "summaryOriginal": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
-      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
-      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-03T13:27:36.916852+00:00",
-  "lastFastCheckAt": "2026-12-03T16:32:50.099339+00:00"
+  "lastFastCheckAt": "2026-12-03T16:38:01.885202+00:00"
 }
