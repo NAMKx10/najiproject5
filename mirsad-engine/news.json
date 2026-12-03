@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-03T04:36:53.001055+00:00",
-  "checkedAt": "2026-12-03T04:36:53.001055+00:00",
+  "updatedAt": "2026-12-03T04:41:57.481798+00:00",
+  "checkedAt": "2026-12-03T04:41:57.481798+00:00",
   "newestPublishedAt": "2026-12-02T20:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -647,6 +647,32 @@
       "searchAliases": "NVIDIA NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction"
     },
     {
+      "id": "2b2acffcf5d787691ace",
+      "company": "Apple",
+      "logoText": "",
+      "type": "أعمال وشراكات",
+      "title": "توسّع شراكات آبل نطاق الوصول إلى محتوى الأخبار في ردود الذكاء الاصطناعي من سيري",
+      "titleOriginal": "Apple partnerships expand access to news content in Siri AI responses",
+      "dateLabel": "30 نوفمبر 2026",
+      "dateISO": "2026-11-30",
+      "category": "business",
+      "importance": 82,
+      "summary": "أعلنت شركة آبل اليوم عن شراكات تجارية مع مجموعة واسعة من ناشري الأخبار للمساعدة في تقديم المحتوى الإخباري ضمن ردود الذكاء الاصطناعي من سيري.",
+      "summaryOriginal": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
+      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
+      "source": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses",
+      "sourceLabel": "Apple Newsroom",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Apple Apple partnerships expand access to news content in Siri AI responses",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-11-30T13:59:02.871000+00:00"
+    },
+    {
       "id": "72a1a4bf63808d1c6fc6",
       "company": "Hugging Face",
       "logoText": "HF",
@@ -765,30 +791,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI"
-    },
-    {
-      "id": "625d97439aad53ed68f3",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "إطلاق أو تحديث",
-      "title": "Granite Docling V2: نماذج الرؤية واللغة المدمجة لتحويل المستندات من البداية إلى النهاية",
-      "titleOriginal": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "dateLabel": "30 نوفمبر 2026",
-      "dateISO": "2026-11-30",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-02T10:58:53.426305+00:00",
-  "lastFastCheckAt": "2026-12-03T04:36:53.001055+00:00"
+  "lastFastCheckAt": "2026-12-03T04:41:57.481798+00:00"
 }
