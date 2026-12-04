@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-04T15:26:15.059379+00:00",
-  "checkedAt": "2026-12-04T15:26:15.059379+00:00",
-  "newestPublishedAt": "2026-12-04T00:00:00+00:00",
+  "updatedAt": "2026-12-04T15:31:20.442589+00:00",
+  "checkedAt": "2026-12-04T15:31:20.442589+00:00",
+  "newestPublishedAt": "2026-12-04T15:30:06+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "1537365fa124e06d703f",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "إطلاق أو تحديث",
+      "title": "Ash: نموذج رائد للذكاء الاصطناعي المادي مصمم للحافة",
+      "titleOriginal": "Ash: a leading Physical AI model built for the edge",
+      "dateLabel": "4 ديسمبر 2026",
+      "dateISO": "2026-12-04",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Ash: a leading Physical AI model built for the edge",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-04T15:30:06+00:00"
+    },
     {
       "id": "a36fc921f2bae658e5ad",
       "company": "Hugging Face",
@@ -735,35 +761,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-01T10:00:26+00:00"
-    },
-    {
-      "id": "11d7f3e16dbe40ba2419",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "أمان وسياسات",
-      "title": "مستجد جديد من NVIDIA",
-      "titleOriginal": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "policy",
-      "importance": 88,
-      "summary": "أعلنت NVIDIA عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
-      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
-      "source": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T10:00:08+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-04T08:24:02.412700+00:00",
-  "lastFastCheckAt": "2026-12-04T15:26:15.059379+00:00"
+  "lastFastCheckAt": "2026-12-04T15:31:20.442589+00:00"
 }
