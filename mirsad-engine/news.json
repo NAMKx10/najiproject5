@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-04T02:10:19.582000+00:00",
-  "checkedAt": "2026-12-04T02:10:19.582000+00:00",
-  "newestPublishedAt": "2026-12-03T16:00:33+00:00",
+  "updatedAt": "2026-12-04T02:15:21.936561+00:00",
+  "checkedAt": "2026-12-04T02:15:21.936561+00:00",
+  "newestPublishedAt": "2026-12-04T00:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "a36fc921f2bae658e5ad",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "مرحبًا بكم في Qwen 4: الذكاء المتطور على الجهاز",
+      "titleOriginal": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "dateLabel": "4 ديسمبر 2026",
+      "dateISO": "2026-12-04",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/qwen4",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-04T00:00:00+00:00"
+    },
     {
       "id": "d27cb27ba6a0e8ff6b0d",
       "company": "NVIDIA",
@@ -760,35 +786,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-01T10:00:47+00:00"
-    },
-    {
-      "id": "f3e042f76574b17504b0",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "بحث",
-      "title": "يقترب المرضى من الحصول على علاجات أفضل مع تسريع NVIDIA والرواد في مجال الرعاية الصحية للبحوث",
-      "titleOriginal": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "research",
-      "importance": 86,
-      "summary": "تستخدم NVIDIA ورواد علوم الحياة في الولايات المتحدة الذكاء الاصطناعي للنهوض بالبحوث الطبية الحيوية، وتطوير العلاجات المحتملة، وتقريب الرعاية المتخصصة من المرضى.",
-      "summaryOriginal": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T10:00:26+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-03T13:27:36.916852+00:00",
-  "lastFastCheckAt": "2026-12-04T02:10:19.582000+00:00"
+  "lastFastCheckAt": "2026-12-04T02:15:21.936561+00:00"
 }
