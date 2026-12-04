@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-04T15:46:30.078435+00:00",
-  "checkedAt": "2026-12-04T15:46:30.078435+00:00",
-  "newestPublishedAt": "2026-12-04T15:30:06+00:00",
+  "updatedAt": "2026-12-04T15:51:34.085008+00:00",
+  "checkedAt": "2026-12-04T15:51:34.085008+00:00",
+  "newestPublishedAt": "2026-12-04T15:47:36+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "57edd1b0aff0727e758b",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "مراقبة استخدام AWS Quick وKiro واعتمادهما في جميع أنحاء مؤسستك",
+      "titleOriginal": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "dateLabel": "4 ديسمبر 2026",
+      "dateISO": "2026-12-04",
+      "category": "tools",
+      "importance": 78,
+      "summary": "يوفر AWS Quick مجموعات بيانات الاستخدام الأصلية التي تسجل من يستخدم Quick وKiro، والمقدار، وأين تذهب ساعات عمل ممثل خدمة العملاء. يوضح هذا المنشور كيفية إعداد مجموعات بيانات الاستخدام الأربعة، و",
+      "summaryOriginal": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-04T15:47:36+00:00"
+    },
     {
       "id": "1537365fa124e06d703f",
       "company": "Hugging Face",
@@ -735,35 +761,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-01T10:00:47+00:00"
-    },
-    {
-      "id": "f3e042f76574b17504b0",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "بحث",
-      "title": "يقترب المرضى من الحصول على علاجات أفضل مع تسريع NVIDIA وقادة الرعاية الصحية للبحوث",
-      "titleOriginal": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "research",
-      "importance": 86,
-      "summary": "تستخدم NVIDIA ورواد علوم الحياة في الولايات المتحدة الذكاء الاصطناعي للنهوض بالبحوث الطبية الحيوية، وتطوير العلاجات المحتملة، وتقريب الرعاية المتخصصة من المرضى.",
-      "summaryOriginal": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T10:00:26+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-04T08:24:02.412700+00:00",
-  "lastFastCheckAt": "2026-12-04T15:46:30.078435+00:00"
+  "lastFastCheckAt": "2026-12-04T15:51:34.085008+00:00"
 }
