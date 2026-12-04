@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-04T19:52:41.865355+00:00",
-  "checkedAt": "2026-12-04T19:52:41.865355+00:00",
+  "updatedAt": "2026-12-04T19:57:38.095974+00:00",
+  "checkedAt": "2026-12-04T19:57:38.095974+00:00",
   "newestPublishedAt": "2026-12-04T16:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -597,6 +597,32 @@
       "searchAliases": "Anthropic Security"
     },
     {
+      "id": "9b6cb8b0913015e830d3",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "تبني Momentic اختبارات برمجية تتكيف مع تغير المنتجات",
+      "titleOriginal": "Momentic builds software tests that adapt as products change",
+      "dateLabel": "2 ديسمبر 2026",
+      "dateISO": "2026-12-02",
+      "category": "models",
+      "importance": 92,
+      "summary": "باستخدام GPT-6.2 Sol وGPT-6 Luna، يختبر موظفو الدعم في Momentic سير العمل ويقومون باكتشاف الأخطاء في التطبيقات وتشخيص الأعطال والمزيد، مما يتيح للمهندسين التركيز على التطوير.",
+      "summaryOriginal": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/business/customer-stories/momentic",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Momentic builds software tests that adapt as products change",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-02T00:00:00+00:00"
+    },
+    {
       "id": "669ccd8217667d360887",
       "company": "NVIDIA",
       "logoText": "NV",
@@ -725,35 +751,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-01T10:00:52+00:00"
-    },
-    {
-      "id": "9fb43e8f3c3a8e848f7c",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "إطلاق أو تحديث",
-      "title": "تساعد NVIDIA GeoNeMo المطورين على إنشاء وكلاء لتسريع الاستخبارات الجيومكانية من الأرض إلى المدار",
-      "titleOriginal": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "models",
-      "importance": 92,
-      "summary": "تساعد البيانات الساتلية المجتمعات على اكتشاف حرائق الغابات ومراقبة المحاصيل والاستجابة للكوارث، ولكن قد يستغرق تحويل الملاحظات إلى رؤى قابلة للتنفيذ ساعات أو أيام، مما يؤدي إلى التأخير",
-      "summaryOriginal": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T10:00:47+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-04T17:27:01.473798+00:00",
-  "lastFastCheckAt": "2026-12-04T19:52:41.865355+00:00"
+  "lastFastCheckAt": "2026-12-04T19:57:38.095974+00:00"
 }
