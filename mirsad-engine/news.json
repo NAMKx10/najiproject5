@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-04T23:15:36.066406+00:00",
-  "checkedAt": "2026-12-04T23:15:36.066406+00:00",
+  "updatedAt": "2026-12-04T23:20:38.317853+00:00",
+  "checkedAt": "2026-12-04T23:20:38.317853+00:00",
   "newestPublishedAt": "2026-12-04T16:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -175,6 +175,32 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Welcome Qwen 4: Cutting-edge intelligence on-device"
+    },
+    {
+      "id": "124f12be3a324d92d5e7",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "مستجد تقني",
+      "title": "تكمل سييرا 3 أشهر من العمل في يومين مع Codex",
+      "titleOriginal": "Sierra completes 3 months of work in 2 days with Codex",
+      "dateLabel": "4 ديسمبر 2026",
+      "dateISO": "2026-12-04",
+      "category": "tools",
+      "importance": 78,
+      "summary": "تستخدم Sierra منصة Codex لبناء وتوسيع نطاق منصة ذكاء اصطناعي داخلية تساعد الموظفين على العثور على الإجابات والتحضير للاجتماعات وإرسال الأكواد وغير ذلك الكثير.",
+      "summaryOriginal": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Sierra completes 3 months of work in 2 days with Codex",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-04T00:00:00+00:00"
     },
     {
       "id": "0e3231ee81f4431a1f53",
@@ -725,35 +751,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-01T15:50:26+00:00"
-    },
-    {
-      "id": "c0b8a8d80dcaaa8c7657",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "مستجد تقني",
-      "title": "NVIDIA تتقدم بالشبكات اللاسلكية كمنصات للذكاء الاصطناعي المادي",
-      "titleOriginal": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "tools",
-      "importance": 78,
-      "summary": "تم إنشاء الشبكات اللاسلكية لربط الأجهزة، ولكن يمكن للإشارات نفسها أن تساعدها أيضًا على فهم العالم المادي. NVIDIA Aerial Sense، مجموعة برامج مفتوحة المصدر جديدة",
-      "summaryOriginal": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T10:00:52+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-04T17:27:01.473798+00:00",
-  "lastFastCheckAt": "2026-12-04T23:15:36.066406+00:00"
+  "lastFastCheckAt": "2026-12-04T23:20:38.317853+00:00"
 }
