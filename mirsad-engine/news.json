@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-04T08:35:30.612607+00:00",
-  "checkedAt": "2026-12-04T08:35:30.612607+00:00",
+  "updatedAt": "2026-12-04T08:40:32.296354+00:00",
+  "checkedAt": "2026-12-04T08:40:32.296354+00:00",
   "newestPublishedAt": "2026-12-04T00:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -555,6 +555,32 @@
       "searchAliases": "Anthropic Security"
     },
     {
+      "id": "fe6b6c641681b7ee17af",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "هندسة الأطقم من خلال التكوين: ما الذي علمته VAKRA لشركة CUGA",
+      "titleOriginal": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "dateLabel": "1 ديسمبر 2026",
+      "dateISO": "2026-12-01",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-01T15:50:26+00:00"
+    },
+    {
       "id": "c0b8a8d80dcaaa8c7657",
       "company": "NVIDIA",
       "logoText": "NV",
@@ -725,30 +751,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "NVIDIA NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents"
-    },
-    {
-      "id": "8ce7e8183b49d8ab5115",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "إطلاق أو تحديث",
-      "title": "تقدم NVIDIA وAWS تقنية Vera Rubin إلى الإتاحة العامة على Amazon EC2، مما يعزز الذكاء الاصطناعي الوكيل والمادي",
-      "titleOriginal": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "models",
-      "importance": 92,
-      "summary": "أصبحت خوادم P7 UltraServers ومثيلات Amazon EC2 التي تعمل بمنصة NVIDIA Vera Rubin، بما في ذلك أنظمة Vera Rubin NVL72، متاحة الآن على نطاق واسع، مما يوسع نطاق خيارات عملاء AWS",
-      "summaryOriginal": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-04T08:24:02.412700+00:00",
-  "lastFastCheckAt": "2026-12-04T08:35:30.612607+00:00"
+  "lastFastCheckAt": "2026-12-04T08:40:32.296354+00:00"
 }
