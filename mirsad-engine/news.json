@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-04T16:06:43.936524+00:00",
-  "checkedAt": "2026-12-04T16:06:43.936524+00:00",
-  "newestPublishedAt": "2026-12-04T15:47:36+00:00",
+  "updatedAt": "2026-12-04T16:12:01.687090+00:00",
+  "checkedAt": "2026-12-04T16:12:01.687090+00:00",
+  "newestPublishedAt": "2026-12-04T16:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "1d84e94e14eb49292d7f",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "توسيع نطاق الوصول إلى الذكاء الاصطناعي للموظفين العموميين في كاليفورنيا",
+      "titleOriginal": "Expanding AI access for California’s public servants",
+      "dateLabel": "4 ديسمبر 2026",
+      "dateISO": "2026-12-04",
+      "category": "models",
+      "importance": 92,
+      "summary": "يمكن للوكالات الحكومية والمحلية المؤهلة في ولاية كاليفورنيا الحصول على ChatGPT Enterprise دون رسوم منصة شهرية لكل مستخدم وخصم بنسبة 50% على الاستخدام. تعرّف على كيفية طلب عرض أسعار.",
+      "summaryOriginal": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/expanding-ai-access-california-government",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Expanding AI access for California’s public servants",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-04T16:00:00+00:00"
+    },
     {
       "id": "57edd1b0aff0727e758b",
       "company": "Amazon",
@@ -735,35 +761,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-01T10:00:52+00:00"
-    },
-    {
-      "id": "9fb43e8f3c3a8e848f7c",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "إطلاق أو تحديث",
-      "title": "تساعد NVIDIA GeoNeMo المطورين على إنشاء وكلاء لتسريع الاستخبارات الجيومكانية من الأرض إلى المدار",
-      "titleOriginal": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "models",
-      "importance": 92,
-      "summary": "تساعد البيانات الساتلية المجتمعات على اكتشاف حرائق الغابات ومراقبة المحاصيل والاستجابة للكوارث، ولكن قد يستغرق تحويل الملاحظات إلى رؤى قابلة للتنفيذ ساعات أو أيام، مما يؤدي إلى التأخير",
-      "summaryOriginal": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T10:00:47+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-04T08:24:02.412700+00:00",
-  "lastFastCheckAt": "2026-12-04T16:06:43.936524+00:00"
+  "lastFastCheckAt": "2026-12-04T16:12:01.687090+00:00"
 }
