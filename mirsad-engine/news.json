@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-04T08:50:50.857821+00:00",
-  "checkedAt": "2026-12-04T08:50:50.857821+00:00",
+  "updatedAt": "2026-12-04T08:55:40.519972+00:00",
+  "checkedAt": "2026-12-04T08:55:40.519972+00:00",
   "newestPublishedAt": "2026-12-04T00:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -555,6 +555,32 @@
       "searchAliases": "Anthropic Security"
     },
     {
+      "id": "669ccd8217667d360887",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "إطلاق أو تحديث",
+      "title": "كاري بريسكي من NVIDIA: النماذج المفتوحة تقود \"تحولًا جوهريًا في تطوير البرامج وبنائها\"",
+      "titleOriginal": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "dateLabel": "1 ديسمبر 2026",
+      "dateISO": "2026-12-01",
+      "category": "models",
+      "importance": 92,
+      "summary": "قالت كاري بريسكي، نائبة الرئيس للأجهزة والنماذج المفتوحة في NVIDIA، في افتتاح كلمتها الرئيسية: \"نحن نمر بتحول جذري في تطوير وبناء البرمجيات\".",
+      "summaryOriginal": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-01T23:13:57+00:00"
+    },
+    {
       "id": "851ef567d60fd0d7ac50",
       "company": "NVIDIA",
       "logoText": "NV",
@@ -735,35 +761,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-01T10:00:08+00:00"
-    },
-    {
-      "id": "c2469b10611f8bd01af0",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "إطلاق أو تحديث",
-      "title": "مستجد جديد من NVIDIA",
-      "titleOriginal": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت NVIDIA عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/open-model-risk-management-framework",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T10:00:04+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-04T08:24:02.412700+00:00",
-  "lastFastCheckAt": "2026-12-04T08:50:50.857821+00:00"
+  "lastFastCheckAt": "2026-12-04T08:55:40.519972+00:00"
 }
