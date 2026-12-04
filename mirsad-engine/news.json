@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-04T08:24:02.412700+00:00",
-  "checkedAt": "2026-12-04T08:24:02.412700+00:00",
+  "updatedAt": "2026-12-04T08:25:35.793781+00:00",
+  "checkedAt": "2026-12-04T08:25:35.793781+00:00",
   "newestPublishedAt": "2026-12-04T00:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 6,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 5,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
@@ -555,6 +555,58 @@
       "searchAliases": "Anthropic Security"
     },
     {
+      "id": "11d7f3e16dbe40ba2419",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "أمان وسياسات",
+      "title": "مستجد جديد من NVIDIA",
+      "titleOriginal": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "dateLabel": "1 ديسمبر 2026",
+      "dateISO": "2026-12-01",
+      "category": "policy",
+      "importance": 88,
+      "summary": "أعلنت NVIDIA عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
+      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
+      "source": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-01T10:00:08+00:00"
+    },
+    {
+      "id": "c2469b10611f8bd01af0",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "إطلاق أو تحديث",
+      "title": "مستجد جديد من NVIDIA",
+      "titleOriginal": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "dateLabel": "1 ديسمبر 2026",
+      "dateISO": "2026-12-01",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت NVIDIA عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://blogs.nvidia.com/blog/open-model-risk-management-framework",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-01T10:00:04+00:00"
+    },
+    {
       "id": "b1179494f82f24612465",
       "company": "NVIDIA",
       "logoText": "NV",
@@ -679,50 +731,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "NVIDIA NVIDIA Advances Wireless Networks as Platforms for Physical AI"
-    },
-    {
-      "id": "ecd20ce3bc8d00de1517",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "إطلاق أو تحديث",
-      "title": "تساعد NVIDIA GeoNeMo المطورين على إنشاء وكلاء لتسريع الاستخبارات الجيومكانية من الأرض إلى المدار",
-      "titleOriginal": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "models",
-      "importance": 92,
-      "summary": "تساعد البيانات الساتلية المجتمعات على اكتشاف حرائق الغابات ومراقبة المحاصيل والاستجابة للكوارث، ولكن قد يستغرق تحويل الملاحظات إلى رؤى قابلة للتنفيذ ساعات أو أيام، مما يؤدي إلى التأخير",
-      "summaryOriginal": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit"
-    },
-    {
-      "id": "3d48b4575fc5f75e319e",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "بحث",
-      "title": "يقترب المرضى من الحصول على علاجات أفضل مع تسريع NVIDIA وقادة الرعاية الصحية للبحوث",
-      "titleOriginal": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "research",
-      "importance": 86,
-      "summary": "تستخدم NVIDIA ورواد علوم الحياة في الولايات المتحدة الذكاء الاصطناعي للنهوض بالبحوث الطبية الحيوية، وتطوير العلاجات المحتملة، وتقريب الرعاية المتخصصة من المرضى.",
-      "summaryOriginal": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-04T08:24:02.412700+00:00"
+  "lastDeepCheckAt": "2026-12-04T08:24:02.412700+00:00",
+  "lastFastCheckAt": "2026-12-04T08:25:35.793781+00:00"
 }
