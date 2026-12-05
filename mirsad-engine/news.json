@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-05T08:01:48.110640+00:00",
-  "checkedAt": "2026-12-05T08:01:48.110640+00:00",
+  "updatedAt": "2026-12-05T08:06:50.036131+00:00",
+  "checkedAt": "2026-12-05T08:06:50.036131+00:00",
   "newestPublishedAt": "2026-12-04T16:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -597,6 +597,58 @@
       "searchAliases": "Anthropic Security"
     },
     {
+      "id": "669ccd8217667d360887",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "إطلاق أو تحديث",
+      "title": "كاري بريسكي من NVIDIA: النماذج المفتوحة تقود \"تحولًا جوهريًا في تطوير البرمجيات وبنائها\"",
+      "titleOriginal": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "dateLabel": "1 ديسمبر 2026",
+      "dateISO": "2026-12-01",
+      "category": "models",
+      "importance": 92,
+      "summary": "قالت كاري بريسكي، نائبة رئيس النماذج والبرامج المفتوحة في NVIDIA، وهي تفتتح عرضها: \"نحن نمر بتحول جذري في تطوير البرمجيات وبنائها\".",
+      "summaryOriginal": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-01T23:13:57+00:00"
+    },
+    {
+      "id": "851ef567d60fd0d7ac50",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "أعمال وشراكات",
+      "title": "جستن بويتانو من NVIDIA: بناء الأساس التكنولوجي للوكلاء الآمنين والمأمونين",
+      "titleOriginal": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "dateLabel": "1 ديسمبر 2026",
+      "dateISO": "2026-12-01",
+      "category": "business",
+      "importance": 82,
+      "summary": "يتطلب وضع الوكلاء في العمل بنية تحتية آمنة وموثوقة — ويتعاونت NVIDIA وشركاؤها لبناء هذه الأنظمة لكل صناعة، كما قال جاستن بو",
+      "summaryOriginal": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
+      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
+      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-01T22:23:50+00:00"
+    },
+    {
       "id": "21395796317d64c2f4a2",
       "company": "NVIDIA",
       "logoText": "NV",
@@ -699,61 +751,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-01T10:00:47+00:00"
-    },
-    {
-      "id": "f3e042f76574b17504b0",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "بحث",
-      "title": "يقترب المرضى من الحصول على علاجات أفضل مع تسريع NVIDIA وقادة الرعاية الصحية للبحوث",
-      "titleOriginal": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "research",
-      "importance": 86,
-      "summary": "تستخدم NVIDIA ورواد علوم الحياة في الولايات المتحدة الذكاء الاصطناعي للنهوض بالبحوث الطبية الحيوية، وتطوير العلاجات المحتملة، وتقريب الرعاية المتخصصة من المرضى.",
-      "summaryOriginal": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T10:00:26+00:00"
-    },
-    {
-      "id": "11d7f3e16dbe40ba2419",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "أمان وسياسات",
-      "title": "من أرضيات المصانع إلى حقول المزارع، تتولى الروبوتات مهام الرفع الثقيل باستخدام تقنيات NVIDIA",
-      "titleOriginal": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "policy",
-      "importance": 88,
-      "summary": "تعمل الروبوتات على توسيع نطاق ما يمكن للعمال الأمريكيين إنجازه، مع التقدم في الذكاء الاصطناعي المادي — والتركيز على السلامة المدرجة في كل طبقة — مما يساعد هذه الآلات على",
-      "summaryOriginal": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
-      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
-      "source": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T10:00:08+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-05T07:50:32.402418+00:00",
-  "lastFastCheckAt": "2026-12-05T08:01:48.110640+00:00"
+  "lastFastCheckAt": "2026-12-05T08:06:50.036131+00:00"
 }
