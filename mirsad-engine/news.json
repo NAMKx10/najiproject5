@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-05T17:09:51.314617+00:00",
-  "checkedAt": "2026-12-05T17:09:51.314617+00:00",
+  "updatedAt": "2026-12-05T17:14:21.110777+00:00",
+  "checkedAt": "2026-12-05T17:14:21.110777+00:00",
   "newestPublishedAt": "2026-12-04T16:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 6,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 5,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
@@ -124,7 +124,7 @@
       "dateISO": "2026-12-04",
       "category": "tools",
       "importance": 78,
-      "summary": "يوفر AWS Quick مجموعات بيانات الاستخدام الأصلية التي تسجل من يستخدم Quick وKiro، وكم يستخدمهما، وأين تذهب ساعات عمل ممثلي خدمة العملاء. يوضح هذا المنشور كيفية إعداد مجموعات بيانات الاستخدام الأربعة، و",
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
@@ -208,7 +208,7 @@
       "dateISO": "2026-12-03",
       "category": "research",
       "importance": 86,
-      "summary": "في وقت من المتوقع أن يواجه فيه العالم نقصًا في 11 مليون عامل في مجال الرعاية الصحية بحلول عام 2030، يمكن للذكاء الفائق أن يساعد في تقديم المزيد من الرعاية والمزيد من الاكتشافات",
+      "summary": "أعلنت NVIDIA عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences […]",
       "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
       "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
@@ -271,7 +271,7 @@
       "dateISO": "2026-12-03",
       "category": "tools",
       "importance": 78,
-      "summary": "نقيس التوافق من خلال التقييمات الثابتة، والمراقبة أثناء التدريب والنشر، والتدقيق التنافسي. نشرح ما يمكن أن يكشفه كل نهج وأين يقع",
+      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://openai.com/index/how-we-measure-alignment",
@@ -481,7 +481,7 @@
       "dateISO": "2026-12-02",
       "category": "models",
       "importance": 92,
-      "summary": "كانت الموجات التكنولوجية القليلة الماضية رقمية. قال ريف ليباريديان، نائب رئيس محاكاة الذكاء الاصطناعي المادية في NVIDIA، يوم الثلاثاء في مؤتمر GTC واشنطن، إن الموجة التالية ستكون مادية،",
+      "summary": "أعلنت NVIDIA عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
@@ -597,7 +597,7 @@
       "searchAliases": "Anthropic Security"
     },
     {
-      "id": "669ccd8217667d360887",
+      "id": "b1179494f82f24612465",
       "company": "NVIDIA",
       "logoText": "NV",
       "type": "إطلاق أو تحديث",
@@ -607,23 +607,18 @@
       "dateISO": "2026-12-01",
       "category": "models",
       "importance": 92,
-      "summary": "قالت كاري بريسكي، نائبة رئيس النماذج والبرامج المفتوحة في NVIDIA، وهي تفتتح عرضها: \"نحن نمر بتحول جذري في تطوير البرمجيات وبنائها\".",
+      "summary": "أعلنت NVIDIA عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
+      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
       "sourceLabel": "NVIDIA Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T23:13:57+00:00"
+      "searchAliases": "NVIDIA NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’"
     },
     {
-      "id": "851ef567d60fd0d7ac50",
+      "id": "7a665a47d752a8f903b2",
       "company": "NVIDIA",
       "logoText": "NV",
       "type": "أعمال وشراكات",
@@ -633,23 +628,18 @@
       "dateISO": "2026-12-01",
       "category": "business",
       "importance": 82,
-      "summary": "يتطلب وضع الوكلاء في العمل بنية تحتية آمنة وموثوقة — ويتعاونت NVIDIA وشركاؤها لبناء هذه الأنظمة لكل صناعة، كما قال جاستن بو",
+      "summary": "أعلنت NVIDIA عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
       "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
-      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
+      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
       "sourceLabel": "NVIDIA Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T22:23:50+00:00"
+      "searchAliases": "NVIDIA NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents"
     },
     {
-      "id": "21395796317d64c2f4a2",
+      "id": "8ce7e8183b49d8ab5115",
       "company": "NVIDIA",
       "logoText": "NV",
       "type": "إطلاق أو تحديث",
@@ -659,20 +649,15 @@
       "dateISO": "2026-12-01",
       "category": "models",
       "importance": 92,
-      "summary": "أصبحت خوادم P7 UltraServers ومثيلات Amazon EC2 التي تعمل بمنصة NVIDIA Vera Rubin، بما في ذلك أنظمة Vera Rubin NVL72، متاحة الآن على نطاق واسع، مما يوسع نطاق خيارات عملاء AWS",
+      "summary": "أعلنت NVIDIA عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+      "source": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
       "sourceLabel": "NVIDIA Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T18:00:22+00:00"
+      "searchAliases": "NVIDIA NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI"
     },
     {
       "id": "fe6b6c641681b7ee17af",
@@ -693,15 +678,31 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T15:50:26+00:00"
+      "searchAliases": "Hugging Face Harness Engineering Through Configuration: What VAKRA Taught CUGA"
     },
     {
-      "id": "c0b8a8d80dcaaa8c7657",
+      "id": "366138e946ed697f8015",
+      "company": "Mistral AI",
+      "logoText": "MI",
+      "type": "إطلاق أو تحديث",
+      "title": "مستجد جديد من Mistral AI",
+      "titleOriginal": "Voxtral Transcribe 3: Under the hood. | Mistral",
+      "dateLabel": "1 ديسمبر 2026",
+      "dateISO": "2026-12-01",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Mistral AI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "sourceLabel": "Mistral News",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Mistral AI Voxtral Transcribe 3: Under the hood. | Mistral"
+    },
+    {
+      "id": "f914e2137dcc98c87381",
       "company": "NVIDIA",
       "logoText": "NV",
       "type": "مستجد تقني",
@@ -711,49 +712,17 @@
       "dateISO": "2026-12-01",
       "category": "tools",
       "importance": 78,
-      "summary": "تم إنشاء الشبكات اللاسلكية لربط الأجهزة، ولكن يمكن للإشارات نفسها أن تساعدها أيضًا على فهم العالم المادي. NVIDIA Aerial Sense، مجموعة برامج مفتوحة المصدر جديدة",
+      "summary": "أعلنت NVIDIA عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
+      "source": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
       "sourceLabel": "NVIDIA Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T10:00:52+00:00"
-    },
-    {
-      "id": "9fb43e8f3c3a8e848f7c",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "إطلاق أو تحديث",
-      "title": "تساعد NVIDIA GeoNeMo المطورين على إنشاء وكلاء لتسريع الاستخبارات الجيومكانية من الأرض إلى المدار",
-      "titleOriginal": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "models",
-      "importance": 92,
-      "summary": "تساعد البيانات الساتلية المجتمعات على اكتشاف حرائق الغابات ومراقبة المحاصيل والاستجابة للكوارث، ولكن قد يستغرق تحويل الملاحظات إلى رؤى قابلة للتنفيذ ساعات أو أيام، مما يؤدي إلى التأخير",
-      "summaryOriginal": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T10:00:47+00:00"
+      "searchAliases": "NVIDIA NVIDIA Advances Wireless Networks as Platforms for Physical AI"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-05T07:50:32.402418+00:00",
-  "lastFastCheckAt": "2026-12-05T17:09:51.314617+00:00"
+  "lastDeepCheckAt": "2026-12-05T17:14:21.110777+00:00"
 }
