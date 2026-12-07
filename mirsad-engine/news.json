@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-07T16:44:49.422378+00:00",
-  "checkedAt": "2026-12-07T16:44:49.422378+00:00",
-  "newestPublishedAt": "2026-12-07T16:25:10+00:00",
+  "updatedAt": "2026-12-07T16:50:02.401174+00:00",
+  "checkedAt": "2026-12-07T16:50:02.401174+00:00",
+  "newestPublishedAt": "2026-12-07T16:45:13+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "317b3958f9864f49834d",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "مستجد جديد من Amazon",
+      "titleOriginal": "How Commonwealth Bank of Australia built agentic data lineage",
+      "dateLabel": "7 ديسمبر 2026",
+      "dateISO": "2026-12-07",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon How Commonwealth Bank of Australia built agentic data lineage",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-07T16:45:13+00:00"
+    },
     {
       "id": "b56f7f85a307f7726e36",
       "company": "Amazon",
@@ -805,35 +831,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-03T16:00:33+00:00"
-    },
-    {
-      "id": "b70443874aa8d4f763f5",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "إطلاق أو تحديث",
-      "title": "Molmo 3: تقديم الفهم ثلاثي الأبعاد والتأصيل لنموذج رؤية لغوية مفتوح",
-      "titleOriginal": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "dateLabel": "3 ديسمبر 2026",
-      "dateISO": "2026-12-03",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/allenai/molmo3",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-03T15:55:32+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-07T13:29:48.387073+00:00",
-  "lastFastCheckAt": "2026-12-07T16:44:49.422378+00:00"
+  "lastFastCheckAt": "2026-12-07T16:50:02.401174+00:00"
 }
