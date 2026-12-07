@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-07T21:19:00.280514+00:00",
-  "checkedAt": "2026-12-07T21:19:00.280514+00:00",
-  "newestPublishedAt": "2026-12-07T17:08:31+00:00",
+  "updatedAt": "2026-12-07T21:23:49.542315+00:00",
+  "checkedAt": "2026-12-07T21:23:49.542315+00:00",
+  "newestPublishedAt": "2026-12-07T21:20:42+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "4c36f96ebce6ed322bef",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "تقديم قدرات التدريب ونشر النماذج والقابلية للملاحظة لـ SageMaker HyperPod EKS في SageMaker Studio",
+      "titleOriginal": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "dateLabel": "7 ديسمبر 2026",
+      "dateISO": "2026-12-07",
+      "category": "models",
+      "importance": 92,
+      "summary": "يجلب Amazon SageMaker HyperPod الآن إرسال مهام التدريب ونشر النماذج وقابلية الملاحظة إلى Amazon SageMaker Studio. يستطيع علماء البيانات إرسال PyTorch وRay",
+      "summaryOriginal": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-07T21:20:42+00:00"
+    },
     {
       "id": "707cbf0cdda33e5a4367",
       "company": "Amazon",
@@ -815,30 +841,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Ash: a leading Physical AI model built for the edge"
-    },
-    {
-      "id": "124f12be3a324d92d5e7",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "تكمل سييرا 3 أشهر من العمل في يومين مع Codex",
-      "titleOriginal": "Sierra completes 3 months of work in 2 days with Codex",
-      "dateLabel": "4 ديسمبر 2026",
-      "dateISO": "2026-12-04",
-      "category": "tools",
-      "importance": 78,
-      "summary": "تستخدم Sierra منصة Codex لبناء وتوسيع نطاق منصة ذكاء اصطناعي داخلية تساعد الموظفين على العثور على الإجابات والتحضير للاجتماعات وإرسال الأكواد وغير ذلك الكثير.",
-      "summaryOriginal": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Sierra completes 3 months of work in 2 days with Codex"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-07T13:29:48.387073+00:00",
-  "lastFastCheckAt": "2026-12-07T21:19:00.280514+00:00"
+  "lastFastCheckAt": "2026-12-07T21:23:49.542315+00:00"
 }
