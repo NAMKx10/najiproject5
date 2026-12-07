@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-07T23:15:30.862738+00:00",
-  "checkedAt": "2026-12-07T23:15:30.862738+00:00",
-  "newestPublishedAt": "2026-12-07T22:09:17+00:00",
+  "updatedAt": "2026-12-07T23:20:37.870268+00:00",
+  "checkedAt": "2026-12-07T23:20:37.870268+00:00",
+  "newestPublishedAt": "2026-12-07T23:05:46+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "84d166d08b2327021021",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "مستجد تقني",
+      "title": "مستجد جديد من NVIDIA",
+      "titleOriginal": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "dateLabel": "7 ديسمبر 2026",
+      "dateISO": "2026-12-07",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت NVIDIA عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […]",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-07T23:05:46+00:00"
+    },
     {
       "id": "b8f89d41af37cb2c64e7",
       "company": "NVIDIA",
@@ -830,30 +856,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-04T15:30:06+00:00"
-    },
-    {
-      "id": "1d84e94e14eb49292d7f",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "توسيع نطاق الوصول إلى الذكاء الاصطناعي للموظفين العموميين في كاليفورنيا",
-      "titleOriginal": "Expanding AI access for California’s public servants",
-      "dateLabel": "4 ديسمبر 2026",
-      "dateISO": "2026-12-04",
-      "category": "models",
-      "importance": 92,
-      "summary": "يمكن للوكالات الحكومية والمحلية المؤهلة في ولاية كاليفورنيا الحصول على ChatGPT Enterprise دون رسوم منصة شهرية لكل مستخدم وخصم بنسبة 50% على الاستخدام. تعرّف على كيفية طلب عرض أسعار.",
-      "summaryOriginal": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/expanding-ai-access-california-government",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Expanding AI access for California’s public servants"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-07T13:29:48.387073+00:00",
-  "lastFastCheckAt": "2026-12-07T23:15:30.862738+00:00"
+  "lastFastCheckAt": "2026-12-07T23:20:37.870268+00:00"
 }
