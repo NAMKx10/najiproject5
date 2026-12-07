@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-07T22:14:34.984639+00:00",
-  "checkedAt": "2026-12-07T22:14:34.984639+00:00",
+  "updatedAt": "2026-12-07T22:19:35.232034+00:00",
+  "checkedAt": "2026-12-07T22:19:35.232034+00:00",
   "newestPublishedAt": "2026-12-07T22:09:17+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -806,6 +806,32 @@
       "searchAliases": "Anthropic Joint statement from Anthropic and OpenAI on recent advances in cryptography"
     },
     {
+      "id": "1537365fa124e06d703f",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "إطلاق أو تحديث",
+      "title": "Ash: نموذج رائد للذكاء الاصطناعي المادي مصمم للحافة",
+      "titleOriginal": "Ash: a leading Physical AI model built for the edge",
+      "dateLabel": "4 ديسمبر 2026",
+      "dateISO": "2026-12-04",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Ash: a leading Physical AI model built for the edge",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-04T15:30:06+00:00"
+    },
+    {
       "id": "1d84e94e14eb49292d7f",
       "company": "OpenAI",
       "logoText": "AI",
@@ -825,30 +851,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Expanding AI access for California’s public servants"
-    },
-    {
-      "id": "2be1174eeb866a8010cf",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "مستجد تقني",
-      "title": "مراقبة استخدام AWS Quick وKiro واعتمادهما في جميع أنحاء مؤسستك",
-      "titleOriginal": "Monitor AWS Quick and Kiro usage and adoption across your organization",
-      "dateLabel": "4 ديسمبر 2026",
-      "dateISO": "2026-12-04",
-      "category": "tools",
-      "importance": 78,
-      "summary": "توفر AWS Quick مجموعات بيانات استخدام أصلية تسجل من يستخدم Quick وKiro، والمقدار الذي يستخدمانه، وأين تذهب ساعات عمل ممثلي خدمة العملاء. يوضح هذا المنشور كيفية إعداد مجموعات بيانات الاستخدام الأربعة، و",
-      "summaryOriginal": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Monitor AWS Quick and Kiro usage and adoption across your organization"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-07T13:29:48.387073+00:00",
-  "lastFastCheckAt": "2026-12-07T22:14:34.984639+00:00"
+  "lastFastCheckAt": "2026-12-07T22:19:35.232034+00:00"
 }
