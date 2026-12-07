@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-07T15:39:04.491822+00:00",
-  "checkedAt": "2026-12-07T15:39:04.491822+00:00",
-  "newestPublishedAt": "2026-12-05T09:00:00+00:00",
+  "updatedAt": "2026-12-07T15:43:53.174918+00:00",
+  "checkedAt": "2026-12-07T15:43:53.174918+00:00",
+  "newestPublishedAt": "2026-12-07T00:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "19239cdfb57d9a785265",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "محولات حزام الأمان للجميع، الآن!",
+      "titleOriginal": "Harness Adapters for All, Now!",
+      "dateLabel": "7 ديسمبر 2026",
+      "dateISO": "2026-12-07",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/harness-adapters-for-all",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Harness Adapters for All, Now!",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-07T00:00:00+00:00"
+    },
     {
       "id": "14643acc2f7c189051db",
       "company": "OpenAI",
@@ -715,35 +741,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-01T18:00:22+00:00"
-    },
-    {
-      "id": "fe6b6c641681b7ee17af",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "هندسة الأطقم من خلال التكوين: ما علمته VAKRA لشركة CUGA",
-      "titleOriginal": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T15:50:26+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-07T13:29:48.387073+00:00",
-  "lastFastCheckAt": "2026-12-07T15:39:04.491822+00:00"
+  "lastFastCheckAt": "2026-12-07T15:43:53.174918+00:00"
 }
