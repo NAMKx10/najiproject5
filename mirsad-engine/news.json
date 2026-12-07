@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-07T15:59:09.110242+00:00",
-  "checkedAt": "2026-12-07T15:59:09.110242+00:00",
-  "newestPublishedAt": "2026-12-07T15:58:22+00:00",
+  "updatedAt": "2026-12-07T16:04:07.934518+00:00",
+  "checkedAt": "2026-12-07T16:04:07.934518+00:00",
+  "newestPublishedAt": "2026-12-07T16:01:53+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,58 @@
     }
   ],
   "items": [
+    {
+      "id": "54bd0ec6f32b6b662e0f",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "أمان وسياسات",
+      "title": "الذاكرة الدلالية عبر الوكلاء مع Amazon Bedrock AgentCore",
+      "titleOriginal": "Cross-agent semantic memory with Amazon Bedrock AgentCore",
+      "dateLabel": "7 ديسمبر 2026",
+      "dateISO": "2026-12-07",
+      "category": "policy",
+      "importance": 88,
+      "summary": "تعرّف على كيفية تصميم ذاكرة دلالية مشتركة بين الوكلاء باستخدام Amazon Bedrock AgentCore حتى يشارك وكلاء المبيعات والدعم والتوصيات ذاكرة واحدة تتعلم باستمرار",
+      "summaryOriginal": "Learn how to architect cross-agent semantic memory with Amazon Bedrock AgentCore so your Sales, Support, and Recommendations agents share one continuously learning memory store without custom sync code. This post covers creating shared memory, ingesting events, retrieving cross-agent context, namespace design patterns, and security.",
+      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Cross-agent semantic memory with Amazon Bedrock AgentCore",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-07T16:01:53+00:00"
+    },
+    {
+      "id": "d44cb17c6f81492d9e0f",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "كيف طور موظفو Capital One مهارات الذكاء الاصطناعي الفعال في AWS AI League",
+      "titleOriginal": "How Capital One associates built agentic AI skills in the AWS AI League",
+      "dateLabel": "7 ديسمبر 2026",
+      "dateISO": "2026-12-07",
+      "category": "tools",
+      "importance": 78,
+      "summary": "تعرّف على كيفية قيام أكثر من 330 من موظفي Capital One بإنشاء وكلاء ذكاء اصطناعي مستقلين على خدمات AWS للإنتاج (Amazon Bedrock AgentCore وAWS Lambda وAmazon Bedrock Guardrails وA",
+      "summaryOriginal": "See how more than 330 Capital One associates built autonomous AI agents on production AWS services (Amazon Bedrock AgentCore, AWS Lambda, Amazon Bedrock Guardrails, and Amazon SageMaker AI) through the AWS AI League, a gamified, competition-based upskilling program themed around fraud and anti-money-laundering detection.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon How Capital One associates built agentic AI skills in the AWS AI League",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-07T16:00:44+00:00"
+    },
     {
       "id": "b0344adc221a0bbbcaba",
       "company": "Amazon",
@@ -694,56 +746,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Anthropic Joint statement on transition to post-quantum cryptography"
-    },
-    {
-      "id": "27f95254a2070f221a9f",
-      "company": "Anthropic",
-      "logoText": "A",
-      "type": "بحث",
-      "title": "السند المالي",
-      "titleOriginal": "Security",
-      "dateLabel": "2 ديسمبر 2026",
-      "dateISO": "2026-12-02",
-      "category": "research",
-      "importance": 86,
-      "summary": "Anthropic هي شركة للبحث في مجال الذكاء الاصطناعي والسلامة تعمل على إنشاء أنظمة ذكاء اصطناعي موثوقة وقابلة للتفسير وقابلة للتوجيه.",
-      "summaryOriginal": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://www.anthropic.com/news/security",
-      "sourceLabel": "Anthropic Newsroom",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Anthropic Security"
-    },
-    {
-      "id": "669ccd8217667d360887",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "إطلاق أو تحديث",
-      "title": "كاري بريسكي من NVIDIA: النماذج المفتوحة تقود \"تحولًا جوهريًا في تطوير البرمجيات وبنائها\"",
-      "titleOriginal": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "models",
-      "importance": 92,
-      "summary": "قالت كاري بريسكي، نائبة رئيس قسم النماذج والبرمجيات المفتوحة في NVIDIA، وهي تفتتح عرضها: \"نحن نمر بتحول جذري في تطوير البرمجيات وبنائها\".",
-      "summaryOriginal": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T23:13:57+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-07T13:29:48.387073+00:00",
-  "lastFastCheckAt": "2026-12-07T15:59:09.110242+00:00"
+  "lastFastCheckAt": "2026-12-07T16:04:07.934518+00:00"
 }
