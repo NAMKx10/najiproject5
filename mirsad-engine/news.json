@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-07T22:09:43.242940+00:00",
-  "checkedAt": "2026-12-07T22:09:43.242940+00:00",
-  "newestPublishedAt": "2026-12-07T21:20:42+00:00",
+  "updatedAt": "2026-12-07T22:14:34.984639+00:00",
+  "checkedAt": "2026-12-07T22:14:34.984639+00:00",
+  "newestPublishedAt": "2026-12-07T22:09:17+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "b8f89d41af37cb2c64e7",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "إطلاق أو تحديث",
+      "title": "نماذج NVIDIA المفتوحة تدعو الباحثين إلى إحداث طفرة في مختلف المجالات",
+      "titleOriginal": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "dateLabel": "7 ديسمبر 2026",
+      "dateISO": "2026-12-07",
+      "category": "models",
+      "importance": 92,
+      "summary": "يتمتع الباحثون بأفضل تأهيل لحل المشكلات التي حيرت مجالاتهم لفترة طويلة. في NeurIPS، أحد أفضل مؤتمرات التعلم الآلي في العالم، تقوم NVIDIA بتجهيز",
+      "summaryOriginal": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://blogs.nvidia.com/blog/neurips-open-models-research",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-07T22:09:17+00:00"
+    },
     {
       "id": "4c36f96ebce6ed322bef",
       "company": "Amazon",
@@ -820,30 +846,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon Monitor AWS Quick and Kiro usage and adoption across your organization"
-    },
-    {
-      "id": "1537365fa124e06d703f",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "إطلاق أو تحديث",
-      "title": "Ash: نموذج رائد للذكاء الاصطناعي المادي مصمم للحافة",
-      "titleOriginal": "Ash: a leading Physical AI model built for the edge",
-      "dateLabel": "4 ديسمبر 2026",
-      "dateISO": "2026-12-04",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Ash: a leading Physical AI model built for the edge"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-07T13:29:48.387073+00:00",
-  "lastFastCheckAt": "2026-12-07T22:09:43.242940+00:00"
+  "lastFastCheckAt": "2026-12-07T22:14:34.984639+00:00"
 }
