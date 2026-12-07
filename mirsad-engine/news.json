@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-07T17:04:57.795391+00:00",
-  "checkedAt": "2026-12-07T17:04:57.795391+00:00",
-  "newestPublishedAt": "2026-12-07T16:54:18+00:00",
+  "updatedAt": "2026-12-07T17:10:13.492845+00:00",
+  "checkedAt": "2026-12-07T17:10:13.492845+00:00",
+  "newestPublishedAt": "2026-12-07T17:08:31+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "707cbf0cdda33e5a4367",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "البحث عالي الأداء عن المستندات والصور باستخدام ذاكرة تخزين مؤقت متعددة المستويات مع Amazon Bedrock AgentCore وAmazon ElastiCache",
+      "titleOriginal": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "dateLabel": "7 ديسمبر 2026",
+      "dateISO": "2026-12-07",
+      "category": "models",
+      "importance": 92,
+      "summary": "تعيد وكالات المستندات الحوارية تنزيل نماذج الرؤية وإعادة استخراجها وإعادة استدعائها عند كل سؤال متابعة، حتى عندما لا يكون المستند قد تغير. تبني هذه المقالة",
+      "summaryOriginal": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-up turn from cache at sub-millisecond latency.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-07T17:08:31+00:00"
+    },
     {
       "id": "6fbc86873d1f43146218",
       "company": "Amazon",
@@ -810,30 +836,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Sierra completes 3 months of work in 2 days with Codex"
-    },
-    {
-      "id": "a36fc921f2bae658e5ad",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "مرحبًا بكم في Qwen 4: الذكاء المتطور على الجهاز",
-      "titleOriginal": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "dateLabel": "4 ديسمبر 2026",
-      "dateISO": "2026-12-04",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/qwen4",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Welcome Qwen 4: Cutting-edge intelligence on-device"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-07T13:29:48.387073+00:00",
-  "lastFastCheckAt": "2026-12-07T17:04:57.795391+00:00"
+  "lastFastCheckAt": "2026-12-07T17:10:13.492845+00:00"
 }
