@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-07T15:53:59.904530+00:00",
-  "checkedAt": "2026-12-07T15:53:59.904530+00:00",
-  "newestPublishedAt": "2026-12-07T00:00:00+00:00",
+  "updatedAt": "2026-12-07T15:59:09.110242+00:00",
+  "checkedAt": "2026-12-07T15:59:09.110242+00:00",
+  "newestPublishedAt": "2026-12-07T15:58:22+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,58 @@
     }
   ],
   "items": [
+    {
+      "id": "b0344adc221a0bbbcaba",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "أعمال وشراكات",
+      "title": "بناء إطار تقييم قابل للتطوير لمعالجة المستندات الذكية باستخدام Amazon Bedrock AgentCore",
+      "titleOriginal": "Building a scalable evaluation framework for intelligent document processing with Amazon Bedrock AgentCore",
+      "dateLabel": "7 ديسمبر 2026",
+      "dateISO": "2026-12-07",
+      "category": "business",
+      "importance": 82,
+      "summary": "تعرّف على كيفية قيام NMDP وAWS ببناء إطار تقييم بدون خادم ويعتمد على الوكلاء على Amazon Bedrock AgentCore والذي يتحقق من صحة مخرجات معالجة المستندات الذكية (IDP) مقابل",
+      "summaryOriginal": "Learn how NMDP and AWS built a serverless, agentic evaluation framework on Amazon Bedrock AgentCore that validates intelligent document processing (IDP) output against configurable, natural-language business rules, onboarding new document types without code changes and using AgentCore Evaluations to continuously evaluate the agent itself.",
+      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Building a scalable evaluation framework for intelligent document processing with Amazon Bedrock AgentCore",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-07T15:58:22+00:00"
+    },
+    {
+      "id": "1f6d09c603d4424220c5",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "وثائق السياسة إلى منطق موثوق به من خلال فحوصات الاستدلال الآلي من Amazon Bedrock",
+      "titleOriginal": "Policy documents to reliable logic with Amazon Bedrock Automated Reasoning checks",
+      "dateLabel": "7 ديسمبر 2026",
+      "dateISO": "2026-12-07",
+      "category": "models",
+      "importance": 92,
+      "summary": "حوّلت Amazon Payroll وثائق سياسة الرواتب إلى قواعد تم التحقق منها وقابلة للنشر باستخدام فحوصات الاستدلال الآلي في Amazon Bedrock. يقترن نظام السياسة كتعليمات برمجية بـ",
+      "summaryOriginal": "Amazon Payroll turned payroll policy documents into verified, deployable rules using Automated Reasoning checks in Amazon Bedrock. Its Policy-as-Code system pairs the formal logic they generate with five domain-specific extensions, so a probabilistic model interprets each policy while the pay calculation stays fully deterministic.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/policy-documents-to-reliable-logic-with-amazon-bedrock-automated-reasoning-checks",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Policy documents to reliable logic with Amazon Bedrock Automated Reasoning checks",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-07T15:57:09+00:00"
+    },
     {
       "id": "19239cdfb57d9a785265",
       "company": "Hugging Face",
@@ -689,61 +741,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-01T23:13:57+00:00"
-    },
-    {
-      "id": "851ef567d60fd0d7ac50",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "أعمال وشراكات",
-      "title": "جستن بويتانو من NVIDIA: بناء الأساس التكنولوجي للوكلاء الآمنين والمأمونين",
-      "titleOriginal": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "business",
-      "importance": 82,
-      "summary": "يتطلب تشغيل الوكلاء بنية تحتية آمنة وموثوقة — وتتعاون NVIDIA وشركاؤها لبناء هذه الأنظمة لكل صناعة، كما أوضح جاستن بو",
-      "summaryOriginal": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
-      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
-      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T22:23:50+00:00"
-    },
-    {
-      "id": "21395796317d64c2f4a2",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "إطلاق أو تحديث",
-      "title": "تقدم NVIDIA وAWS تقنية Vera Rubin إلى الإتاحة العامة على Amazon EC2، مما يطور الذكاء الاصطناعي الوكيل والمادي",
-      "titleOriginal": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-      "dateLabel": "1 ديسمبر 2026",
-      "dateISO": "2026-12-01",
-      "category": "models",
-      "importance": 92,
-      "summary": "أصبحت خوادم P7 UltraServers ومثيلات Amazon EC2 التي تعمل بمنصة NVIDIA Vera Rubin، بما في ذلك أنظمة Vera Rubin NVL72، متاحة الآن على نطاق واسع، مما يوسع نطاق خيارات عملاء AWS",
-      "summaryOriginal": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-01T18:00:22+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-07T13:29:48.387073+00:00",
-  "lastFastCheckAt": "2026-12-07T15:53:59.904530+00:00"
+  "lastFastCheckAt": "2026-12-07T15:59:09.110242+00:00"
 }
