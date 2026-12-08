@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-08T16:39:04.831135+00:00",
-  "checkedAt": "2026-12-08T16:39:04.831135+00:00",
+  "updatedAt": "2026-12-08T16:44:07.793462+00:00",
+  "checkedAt": "2026-12-08T16:44:07.793462+00:00",
   "newestPublishedAt": "2026-12-08T16:12:03+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -623,6 +623,32 @@
       "searchAliases": "Hugging Face Welcome Qwen 4: Cutting-edge intelligence on-device"
     },
     {
+      "id": "b70443874aa8d4f763f5",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "إطلاق أو تحديث",
+      "title": "Molmo 3: تقديم الفهم ثلاثي الأبعاد والتأصيل لنموذج رؤية لغوية مفتوح",
+      "titleOriginal": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "dateLabel": "3 ديسمبر 2026",
+      "dateISO": "2026-12-03",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://huggingface.co/blog/allenai/molmo3",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-03T15:55:32+00:00"
+    },
+    {
       "id": "28342d42dded82ad0e13",
       "company": "OpenAI",
       "logoText": "AI",
@@ -725,30 +751,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-03T05:01:31+00:00"
-    },
-    {
-      "id": "0e3231ee81f4431a1f53",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "بحث",
-      "title": "روري كيليهر من NVIDIA: في مجال الرعاية الصحية، تتجه وكالات الذكاء الاصطناعي إلى جانب السرير والمختبر",
-      "titleOriginal": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "dateLabel": "3 ديسمبر 2026",
-      "dateISO": "2026-12-03",
-      "category": "research",
-      "importance": 86,
-      "summary": "في وقت من المتوقع أن يواجه فيه العالم نقصًا في 11 مليون عامل في مجال الرعاية الصحية بحلول عام 2030، يمكن للذكاء الفائق أن يساعد في تقديم المزيد من الرعاية والمزيد من الاكتشافات",
-      "summaryOriginal": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences […]",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-08T14:28:20.843542+00:00",
-  "lastFastCheckAt": "2026-12-08T16:39:04.831135+00:00"
+  "lastFastCheckAt": "2026-12-08T16:44:07.793462+00:00"
 }
