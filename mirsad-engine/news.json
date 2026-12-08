@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-08T16:18:52.385256+00:00",
-  "checkedAt": "2026-12-08T16:18:52.385256+00:00",
+  "updatedAt": "2026-12-08T16:23:55.385760+00:00",
+  "checkedAt": "2026-12-08T16:23:55.385760+00:00",
   "newestPublishedAt": "2026-12-08T16:12:03+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -623,6 +623,32 @@
       "searchAliases": "Hugging Face Welcome Qwen 4: Cutting-edge intelligence on-device"
     },
     {
+      "id": "d87b7fde07d6610219ab",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "VisionPsy2: تجاوز حاجز أقل من مليار لمعالجة اللغة المرئية على الجهاز",
+      "titleOriginal": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "dateLabel": "3 ديسمبر 2026",
+      "dateISO": "2026-12-03",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-03T05:01:31+00:00"
+    },
+    {
       "id": "0e3231ee81f4431a1f53",
       "company": "NVIDIA",
       "logoText": "NV",
@@ -705,30 +731,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI How we measure alignment"
-    },
-    {
-      "id": "f66a9f65da8c5d7fdbf0",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "تعيد بيلسبري التفكير في الوصول إلى معرفتها القانونية الجماعية",
-      "titleOriginal": "Pillsbury is rethinking access to its collective legal knowledge",
-      "dateLabel": "3 ديسمبر 2026",
-      "dateISO": "2026-12-03",
-      "category": "tools",
-      "importance": 78,
-      "summary": "يشرح كبير مسؤولي الذكاء الاصطناعي أوز بنامرام كيف يمكن للذكاء الاصطناعي أن يساعد المحامين على الاستفادة من العمل السابق للشركة مع إبقاء الحكم القانوني في أيديهم.",
-      "summaryOriginal": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/business/customer-stories/pillsbury",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Pillsbury is rethinking access to its collective legal knowledge"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-08T14:28:20.843542+00:00",
-  "lastFastCheckAt": "2026-12-08T16:18:52.385256+00:00"
+  "lastFastCheckAt": "2026-12-08T16:23:55.385760+00:00"
 }
