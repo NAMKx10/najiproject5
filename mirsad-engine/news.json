@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-08T19:16:28.381315+00:00",
-  "checkedAt": "2026-12-08T19:16:28.381315+00:00",
-  "newestPublishedAt": "2026-12-08T16:12:03+00:00",
+  "updatedAt": "2026-12-08T19:21:36.141069+00:00",
+  "checkedAt": "2026-12-08T19:21:36.141069+00:00",
+  "newestPublishedAt": "2026-12-08T19:17:05+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "72226c0da34ff32acd0a",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "أمان وسياسات",
+      "title": "نشر وكلاء الذكاء الاصطناعي مع عزل متعدد الطبقات يخضع للسياسات باستخدام Strands Box على وقت تشغيل AgentCore من Amazon Bedrock",
+      "titleOriginal": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+      "dateLabel": "8 ديسمبر 2026",
+      "dateISO": "2026-12-08",
+      "category": "policy",
+      "importance": 88,
+      "summary": "يعمل Strands Box الآن على Amazon Bedrock AgentCore، بحيث يمكنك تشغيل وكيلك في بيئة اختبار معزولة واحدة تخضع للسياسة نفسها محليًا وفي بيئة الإنتاج. يتناول هذا المنشور عملية الإنشاء",
+      "summaryOriginal": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore runtime - without the agent ever holding tool credentials.",
+      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-08T19:17:05+00:00"
+    },
     {
       "id": "47a9f5b5cce4733a6a10",
       "company": "NVIDIA",
@@ -725,35 +751,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-03T14:00:00+00:00"
-    },
-    {
-      "id": "2495585a052e51153b8d",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "كيف نقيس التوافق",
-      "titleOriginal": "How we measure alignment",
-      "dateLabel": "3 ديسمبر 2026",
-      "dateISO": "2026-12-03",
-      "category": "tools",
-      "importance": 78,
-      "summary": "نقيس التوافق من خلال التقييمات الثابتة، والمراقبة أثناء التدريب والنشر، والتدقيق التنافسي. نشرح ما يمكن أن يكشفه كل نهج وأين يقع",
-      "summaryOriginal": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/how-we-measure-alignment",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI How we measure alignment",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-03T12:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-08T14:28:20.843542+00:00",
-  "lastFastCheckAt": "2026-12-08T19:16:28.381315+00:00"
+  "lastFastCheckAt": "2026-12-08T19:21:36.141069+00:00"
 }
