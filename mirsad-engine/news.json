@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-08T21:03:17.143334+00:00",
-  "checkedAt": "2026-12-08T21:03:17.143334+00:00",
-  "newestPublishedAt": "2026-12-08T20:06:21+00:00",
+  "updatedAt": "2026-12-08T21:08:23.927477+00:00",
+  "checkedAt": "2026-12-08T21:08:23.927477+00:00",
+  "newestPublishedAt": "2026-12-08T21:02:36+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -93,6 +93,32 @@
   ],
   "items": [
     {
+      "id": "0d9297d8c951921e9b10",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "احصل على نصوص في ثوانٍ مع واجهة برمجة التطبيقات (API) المتزامنة الجديدة من Amazon Transcribe",
+      "titleOriginal": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+      "dateLabel": "8 ديسمبر 2026",
+      "dateISO": "2026-12-08",
+      "category": "tools",
+      "importance": 78,
+      "summary": "تقدم Amazon Transcribe الآن واجهة برمجة تطبيقات (API) للنسخ المتزامن، وهي TranscribeAudio. أرسل ملف صوتي كاملًا في طلب واحد واحصل على النص الكامل في استجابة واحدة",
+      "summaryOriginal": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-08T21:02:36+00:00"
+    },
+    {
       "id": "023c7463f4683279911d",
       "company": "Hugging Face",
       "logoText": "HF",
@@ -169,6 +195,32 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-08T19:17:05+00:00"
+    },
+    {
+      "id": "e6ff3b680adb99bafe30",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "مستجد تقني",
+      "title": "توسيع نطاق الاستجابة المنسقة للثغرات الأمنية الحرجة",
+      "titleOriginal": "Scaling a coordinated response to critical vulnerabilities",
+      "dateLabel": "8 ديسمبر 2026",
+      "dateISO": "2026-12-08",
+      "category": "tools",
+      "importance": 78,
+      "summary": "تعرّف على كيفية استخدام OpenAI لـ Codex لتنسيق الاستجابة للثغرات الأمنية وتقييم المخاطر عبر منتجات البرامج واختبار وسائل الحماية قبل توفر التصحيحات.",
+      "summaryOriginal": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/vulnerability-response-with-ai",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Scaling a coordinated response to critical vulnerabilities",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-08T18:00:00+00:00"
     },
     {
       "id": "47a9f5b5cce4733a6a10",
@@ -704,56 +756,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Sierra completes 3 months of work in 2 days with Codex"
-    },
-    {
-      "id": "a36fc921f2bae658e5ad",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "مرحبًا بكم في Qwen 4: الذكاء المتطور على الجهاز",
-      "titleOriginal": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "dateLabel": "4 ديسمبر 2026",
-      "dateISO": "2026-12-04",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/qwen4",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Welcome Qwen 4: Cutting-edge intelligence on-device"
-    },
-    {
-      "id": "d27cb27ba6a0e8ff6b0d",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "بحث",
-      "title": "روري كيليهر من NVIDIA: في مجال الرعاية الصحية، تتجه وكالات الذكاء الاصطناعي إلى جانب السرير والمختبر",
-      "titleOriginal": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "dateLabel": "3 ديسمبر 2026",
-      "dateISO": "2026-12-03",
-      "category": "research",
-      "importance": 86,
-      "summary": "في وقت من المتوقع أن يواجه فيه العالم نقصًا في 11 مليون عامل في مجال الرعاية الصحية بحلول عام 2030، يمكن أن يساعد الذكاء الفائق في تقديم المزيد من الرعاية والمزيد من الاكتشافات",
-      "summaryOriginal": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences […]",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-03T16:00:33+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-08T14:28:20.843542+00:00",
-  "lastFastCheckAt": "2026-12-08T21:03:17.143334+00:00"
+  "lastFastCheckAt": "2026-12-08T21:08:23.927477+00:00"
 }
