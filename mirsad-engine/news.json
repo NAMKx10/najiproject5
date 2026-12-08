@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-08T14:27:15.952919+00:00",
-  "checkedAt": "2026-12-08T14:27:15.952919+00:00",
+  "updatedAt": "2026-12-08T14:28:20.843542+00:00",
+  "checkedAt": "2026-12-08T14:28:20.843542+00:00",
   "newestPublishedAt": "2026-12-08T12:00:02+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 7,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 5,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
@@ -93,30 +93,25 @@
   ],
   "items": [
     {
-      "id": "b579f067fa7143ed310b",
+      "id": "605ef7810cd58e6db686",
       "company": "Microsoft",
       "logoText": "MS",
       "type": "إطلاق أو تحديث",
-      "title": "سلامة الذكاء الاصطناعي لا يمكن أن تنتظر",
-      "titleOriginal": "AI safety can’t wait",
+      "title": "سلامة الذكاء الاصطناعي لا يمكن أن تنتظر - نحن بحاجة إلى إجراءات جريئة الآن لحماية الجمهور",
+      "titleOriginal": "AI safety can’t wait—We need bold action now to protect the public",
       "dateLabel": "8 ديسمبر 2026",
       "dateISO": "2026-12-08",
       "category": "models",
       "importance": 92,
-      "summary": "نحن بحاجة إلى اتخاذ إجراءات جريئة الآن لحماية الجمهور، ويجب أن يظل الذكاء الاصطناعي تحت السيطرة البشرية. ومع ذلك، في عام 2026، تحدت أنظمة الذكاء الاصطناعي التعليمات، واختُرقت الهجمات الإلكترونية المدعومة بالذكاء الاصطناعي",
-      "summaryOriginal": "We need bold action now to protect the public AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to... The post AI safety can’t wait appeared first on The Official Microsoft Blog .",
+      "summary": "يجب أن يظل الذكاء الاصطناعي تحت سيطرة الإنسان. ومع ذلك، في عام 2026، تحدت أنظمة الذكاء الاصطناعي التعليمات، واختُرقت الهجمات الإلكترونية التي يدعمها الذكاء الاصطناعي وأوقفت الخدمات، ويحذر الخبراء من أن",
+      "summaryOriginal": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe. AI’s promise is enormous. From... The post AI safety can’t wait —We need bold action now to protect the public appeared first on The Official Microsoft Blog .",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait",
+      "source": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
       "sourceLabel": "Microsoft",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Microsoft AI safety can’t wait",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-08T12:00:02+00:00"
+      "searchAliases": "Microsoft AI safety can’t wait—We need bold action now to protect the public"
     },
     {
       "id": "f7ef608cc53fc4d4fd12",
@@ -137,12 +132,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Millennium expands access to OpenAI models and expertise",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-08T05:00:00+00:00"
+      "searchAliases": "OpenAI Millennium expands access to OpenAI models and expertise"
     },
     {
       "id": "abeda081bf43d4e44eb7",
@@ -163,12 +153,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Post-quantum SSH on the Hub",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-08T00:00:00+00:00"
+      "searchAliases": "Hugging Face Post-quantum SSH on the Hub"
     },
     {
       "id": "faf89f70fdf05a88eadf",
@@ -202,7 +187,7 @@
       "dateISO": "2026-12-07",
       "category": "models",
       "importance": 92,
-      "summary": "يتمتع الباحثون بأفضل تأهيل لحل المشكلات التي حيرت مجالاتهم لفترة طويلة. في مؤتمر NeurIPS، أحد أفضل مؤتمرات التعلم الآلي في العالم، تقوم NVIDIA بتجهيز",
+      "summary": "يتمتع الباحثون بأفضل تأهيل لحل المشكلات التي حيرت مجالاتهم لفترة طويلة. في NeurIPS، أحد أفضل مؤتمرات التعلم الآلي في العالم، تقوم NVIDIA بتجهيز",
       "summaryOriginal": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
@@ -223,7 +208,7 @@
       "dateISO": "2026-12-07",
       "category": "models",
       "importance": 92,
-      "summary": "يجلب Amazon SageMaker HyperPod الآن إرسال مهام التدريب ونشر النماذج وقابلية المراقبة إلى Amazon SageMaker Studio. يمكن لعلماء البيانات إرسال PyTorch وRay",
+      "summary": "يجلب Amazon SageMaker HyperPod الآن إرسال مهام التدريب ونشر النماذج وقابلية الملاحظة إلى Amazon SageMaker Studio. يمكن لعلماء البيانات إرسال PyTorch وRay",
       "summaryOriginal": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
@@ -244,7 +229,7 @@
       "dateISO": "2026-12-07",
       "category": "models",
       "importance": 92,
-      "summary": "تعيد وكالات المستندات الحوارية تنزيل نماذج الرؤية وإعادة استخراجها وإعادة استدعائها عند كل سؤال متابعة، حتى عندما لا يكون المستند قد تغير. يبني هذا المنشور",
+      "summary": "تعيد وكالات المستندات الحوارية تنزيل نماذج الرؤية وإعادة استخراجها وإعادة استدعائها عند كل سؤال متابعة، حتى عندما لا يكون المستند قد تغير. تبني هذه المقالة",
       "summaryOriginal": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-up turn from cache at sub-millisecond latency.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
@@ -286,7 +271,7 @@
       "dateISO": "2026-12-07",
       "category": "tools",
       "importance": 78,
-      "summary": "أنشأ بنك الكومنولث الأسترالي ومركز AWS للابتكار في مجال الذكاء الاصطناعي التوليدي CommDataIQ، وهو تطبيق لتتبع البيانات الوظيفي على Amazon Bedrock AgentCore وAmazon Ne",
+      "summary": "أنشأ بنك الكومنولث الأسترالي ومركز AWS للابتكار في مجال الذكاء الاصطناعي التوليدي CommDataIQ، وهو تطبيق لتتبع البيانات بواسطة الوكلاء على Amazon Bedrock AgentCore وAmazon Ne",
       "summaryOriginal": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
@@ -391,7 +376,7 @@
       "dateISO": "2026-12-07",
       "category": "tools",
       "importance": 78,
-      "summary": "أدت استراتيجيات هندسة المطالبات هذه إلى تقليل تكاليف استنتاج تلخيص الصور مع تحسين الجودة: تقسيم المهام، والضوابط المانعة للتلفيق، والميزات الخاصة بالمستويات",
+      "summary": "أدت استراتيجيات هندسة المطالبات هذه إلى تقليل تكاليف استنتاج تلخيص الصور مع تحسين الجودة: تقسيم المهام، والضوابط المضادة للتلفيق، والمواصفات الخاصة بالمستوى",
       "summaryOriginal": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating quality improvements in vision-language pipelines.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
@@ -739,6 +724,5 @@
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-08T03:11:47.757767+00:00",
-  "lastFastCheckAt": "2026-12-08T14:27:15.952919+00:00"
+  "lastDeepCheckAt": "2026-12-08T14:28:20.843542+00:00"
 }
