@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-08T20:02:18.023298+00:00",
-  "checkedAt": "2026-12-08T20:02:18.023298+00:00",
-  "newestPublishedAt": "2026-12-08T19:52:51+00:00",
+  "updatedAt": "2026-12-08T20:07:31.968815+00:00",
+  "checkedAt": "2026-12-08T20:07:31.968815+00:00",
+  "newestPublishedAt": "2026-12-08T20:06:21+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "023c7463f4683279911d",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "مستجد جديد من Hugging Face",
+      "titleOriginal": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "dateLabel": "8 ديسمبر 2026",
+      "dateISO": "2026-12-08",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/allenai/specter3",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face SPECTER3: Embeddings for scientific search and patent retrieval",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-08T20:06:21+00:00"
+    },
     {
       "id": "1765642f04da4641f37d",
       "company": "Amazon",
@@ -725,35 +751,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-03T16:00:33+00:00"
-    },
-    {
-      "id": "b70443874aa8d4f763f5",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "إطلاق أو تحديث",
-      "title": "Molmo 3: تقديم الفهم ثلاثي الأبعاد والتأصيل لنموذج رؤية لغوية مفتوح",
-      "titleOriginal": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "dateLabel": "3 ديسمبر 2026",
-      "dateISO": "2026-12-03",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/allenai/molmo3",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-03T15:55:32+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-08T14:28:20.843542+00:00",
-  "lastFastCheckAt": "2026-12-08T20:02:18.023298+00:00"
+  "lastFastCheckAt": "2026-12-08T20:07:31.968815+00:00"
 }
