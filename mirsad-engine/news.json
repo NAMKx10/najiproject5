@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-08T16:44:07.793462+00:00",
-  "checkedAt": "2026-12-08T16:44:07.793462+00:00",
+  "updatedAt": "2026-12-08T16:49:11.092619+00:00",
+  "checkedAt": "2026-12-08T16:49:11.092619+00:00",
   "newestPublishedAt": "2026-12-08T16:12:03+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -623,6 +623,32 @@
       "searchAliases": "Hugging Face Welcome Qwen 4: Cutting-edge intelligence on-device"
     },
     {
+      "id": "d27cb27ba6a0e8ff6b0d",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "بحث",
+      "title": "روري كيليهر من NVIDIA: في مجال الرعاية الصحية، تتجه وكالات الذكاء الاصطناعي إلى جانب السرير والمختبر",
+      "titleOriginal": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "dateLabel": "3 ديسمبر 2026",
+      "dateISO": "2026-12-03",
+      "category": "research",
+      "importance": 86,
+      "summary": "في وقت من المتوقع أن يواجه فيه العالم نقصًا في 11 مليون عامل في مجال الرعاية الصحية بحلول عام 2030، يمكن أن يساعد الذكاء الفائق في تقديم المزيد من الرعاية والمزيد من الاكتشافات",
+      "summaryOriginal": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences […]",
+      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
+      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-03T16:00:33+00:00"
+    },
+    {
       "id": "b70443874aa8d4f763f5",
       "company": "Hugging Face",
       "logoText": "HF",
@@ -725,35 +751,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-03T08:00:00+00:00"
-    },
-    {
-      "id": "d87b7fde07d6610219ab",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "VisionPsy2: تجاوز حاجز أقل من مليار لمعالجة اللغة المرئية على الجهاز",
-      "titleOriginal": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "dateLabel": "3 ديسمبر 2026",
-      "dateISO": "2026-12-03",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-03T05:01:31+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-08T14:28:20.843542+00:00",
-  "lastFastCheckAt": "2026-12-08T16:44:07.793462+00:00"
+  "lastFastCheckAt": "2026-12-08T16:49:11.092619+00:00"
 }
