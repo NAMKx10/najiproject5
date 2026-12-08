@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-08T03:11:47.757767+00:00",
-  "checkedAt": "2026-12-08T03:11:47.757767+00:00",
+  "updatedAt": "2026-12-08T03:13:32.683090+00:00",
+  "checkedAt": "2026-12-08T03:13:32.683090+00:00",
   "newestPublishedAt": "2026-12-07T23:05:46+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 6,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 5,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
@@ -660,69 +660,85 @@
       "searchAliases": "Hugging Face VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs"
     },
     {
-      "id": "8d7c5ce7577a5a2f2c73",
+      "id": "1ac21666bad8bafec39d",
       "company": "OpenAI",
       "logoText": "AI",
+      "type": "مستجد تقني",
+      "title": "بيان مشترك بشأن الانتقال إلى التشفير ما بعد الكم",
+      "titleOriginal": "Joint statement on transition to post-quantum cryptography",
+      "dateLabel": "2 ديسمبر 2026",
+      "dateISO": "2026-12-02",
+      "category": "tools",
+      "importance": 78,
+      "summary": "تدعم أمازون وأنتثروبيك وأبل وكلاودفلير وغوغل وميتا ومايكروسوفت وأوبن إيه آي وأوراكل الدعوة الأمريكية لتبني معايير التشفير ما بعد الكم من المعهد الوطني للمعايير والتكنولوجيا (NIST) بشكل أسرع.",
+      "summaryOriginal": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Joint statement on transition to post-quantum cryptography",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-02T08:00:00+00:00"
+    },
+    {
+      "id": "30ff131a0e244ecb24f4",
+      "company": "NVIDIA",
+      "logoText": "NV",
       "type": "إطلاق أو تحديث",
-      "title": "الطلب على المعلومات الاستخباراتية الحدودية",
-      "titleOriginal": "The demand for frontier intelligence",
+      "title": "ريف ليباريديان من NVIDIA: عودة المصانع الأمريكية تجمع بين البشر والآلات",
+      "titleOriginal": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
       "dateLabel": "2 ديسمبر 2026",
       "dateISO": "2026-12-02",
       "category": "models",
       "importance": 92,
-      "summary": "يبحث قسم الأبحاث الاقتصادية في OpenAI كيف يزداد استخدام الشركات لنماذج التفكير المتطورة وكيف يختلف الاستخدام عبر الأدوار والقدرات.",
-      "summaryOriginal": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "summary": "كانت الموجات التكنولوجية القليلة الماضية رقمية. قال ريف ليباريديان، نائب رئيس محاكاة الذكاء الاصطناعي المادية في NVIDIA، يوم الثلاثاء في مؤتمر GTC واشنطن، إن الموجة التالية ستكون مادية،",
+      "summaryOriginal": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "sourceLabel": "OpenAI",
+      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
+      "sourceLabel": "NVIDIA Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI The demand for frontier intelligence"
+      "searchAliases": "NVIDIA NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-02T01:19:00+00:00"
     },
     {
-      "id": "4e50b2a15f34a32d251b",
+      "id": "9052d31f738b838db43b",
       "company": "OpenAI",
       "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "كيف اكتشف مدير المعلومات في Leave a Nest شريحة عرض قديمة باستخدام دوت",
-      "titleOriginal": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "type": "إطلاق أو تحديث",
+      "title": "توسّع OpenAI وSalesforce شراكتهما لجلب سير عمل Salesforce إلى ChatGPT وdots",
+      "titleOriginal": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
       "dateLabel": "2 ديسمبر 2026",
       "dateISO": "2026-12-02",
-      "category": "tools",
-      "importance": 78,
-      "summary": "في اليوم السابق للندوة، رصدت نقطة جورج يوشيدا شريحة عرض قديمة. يشارك مدير نظم المعلومات في Leave a Nest كيف تساعده نقطته أيضًا في التعامل مع طلبات تكنولوجيا المعلومات في Slack.",
-      "summaryOriginal": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/business/customer-stories/leave-a-nest",
+      "category": "models",
+      "importance": 92,
+      "summary": "توسع OpenAI وSalesforce شراكتهما لجلب سير عمل عمليات المبيعات والتسويق والإيرادات إلى ChatGPT وdots من خلال المكون الإضافي المحدث.",
+      "summaryOriginal": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/expanding-our-salesforce-partnership",
       "sourceLabel": "OpenAI",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI How Leave a Nest’s CIO caught an outdated slide with his dot"
-    },
-    {
-      "id": "59d3ffd9b1dc329eaf78",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "EVA-Bench يصبح متعدد اللغات: ما لا تخبرك به الدرجات الإنجليزية",
-      "titleOriginal": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "dateLabel": "2 ديسمبر 2026",
-      "dateISO": "2026-12-02",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
+      "searchAliases": "OpenAI OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-02T01:05:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-08T03:11:47.757767+00:00"
+  "lastDeepCheckAt": "2026-12-08T03:11:47.757767+00:00",
+  "lastFastCheckAt": "2026-12-08T03:13:32.683090+00:00"
 }
