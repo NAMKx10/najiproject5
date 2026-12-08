@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-08T16:13:50.256582+00:00",
-  "checkedAt": "2026-12-08T16:13:50.256582+00:00",
-  "newestPublishedAt": "2026-12-08T12:00:02+00:00",
+  "updatedAt": "2026-12-08T16:18:52.385256+00:00",
+  "checkedAt": "2026-12-08T16:18:52.385256+00:00",
+  "newestPublishedAt": "2026-12-08T16:12:03+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "47a9f5b5cce4733a6a10",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "إطلاق أو تحديث",
+      "title": "يعمل Perplexity Computer على NVIDIA Accelerated Computing، مما يزيد من الإنتاجية في NVIDIA",
+      "titleOriginal": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "dateLabel": "8 ديسمبر 2026",
+      "dateISO": "2026-12-08",
+      "category": "models",
+      "importance": 92,
+      "summary": "تعمل Perplexity على توسيع نطاق الوكلاء من السحابة إلى الأجهزة المحلية للمستخدمين من خلال Perplexity Computer، الذي يعمل بالحوسبة المعززة من NVIDIA والنماذج المفتوحة من NVIDIA Nemotron.",
+      "summaryOriginal": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-08T16:12:03+00:00"
+    },
     {
       "id": "605ef7810cd58e6db686",
       "company": "Microsoft",
@@ -700,30 +726,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Pillsbury is rethinking access to its collective legal knowledge"
-    },
-    {
-      "id": "d87b7fde07d6610219ab",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "VisionPsy2: تجاوز حاجز أقل من مليار لمعالجة اللغة المرئية على الجهاز",
-      "titleOriginal": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "dateLabel": "3 ديسمبر 2026",
-      "dateISO": "2026-12-03",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-08T14:28:20.843542+00:00",
-  "lastFastCheckAt": "2026-12-08T16:13:50.256582+00:00"
+  "lastFastCheckAt": "2026-12-08T16:18:52.385256+00:00"
 }
