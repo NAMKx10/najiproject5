@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-08T12:01:19.366540+00:00",
-  "checkedAt": "2026-12-08T12:01:19.366540+00:00",
-  "newestPublishedAt": "2026-12-08T00:00:00+00:00",
+  "updatedAt": "2026-12-08T12:06:02.291492+00:00",
+  "checkedAt": "2026-12-08T12:06:02.291492+00:00",
+  "newestPublishedAt": "2026-12-08T12:00:02+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -17,7 +17,7 @@
       "company": "Microsoft",
       "kind": "feed-fast",
       "ok": true,
-      "items": 6,
+      "items": 7,
       "error": null
     },
     {
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "b579f067fa7143ed310b",
+      "company": "Microsoft",
+      "logoText": "MS",
+      "type": "إطلاق أو تحديث",
+      "title": "سلامة الذكاء الاصطناعي لا يمكن أن تنتظر",
+      "titleOriginal": "AI safety can’t wait",
+      "dateLabel": "8 ديسمبر 2026",
+      "dateISO": "2026-12-08",
+      "category": "models",
+      "importance": 92,
+      "summary": "نحن بحاجة إلى اتخاذ إجراءات جريئة الآن لحماية الجمهور، ويجب أن يظل الذكاء الاصطناعي تحت السيطرة البشرية. ومع ذلك، في عام 2026، تحدت أنظمة الذكاء الاصطناعي التعليمات، واختُرقت الهجمات الإلكترونية المدعومة بالذكاء الاصطناعي",
+      "summaryOriginal": "We need bold action now to protect the public AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to... The post AI safety can’t wait appeared first on The Official Microsoft Blog .",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait",
+      "sourceLabel": "Microsoft",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Microsoft AI safety can’t wait",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-08T12:00:02+00:00"
+    },
     {
       "id": "abeda081bf43d4e44eb7",
       "company": "Hugging Face",
@@ -710,35 +736,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-02T20:00:00+00:00"
-    },
-    {
-      "id": "4e50b2a15f34a32d251b",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "كيف اكتشف مدير المعلومات في Leave a Nest شريحة عرض قديمة باستخدام نقطته",
-      "titleOriginal": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "dateLabel": "2 ديسمبر 2026",
-      "dateISO": "2026-12-02",
-      "category": "tools",
-      "importance": 78,
-      "summary": "في اليوم السابق للندوة، رصدت نقطة جورج يوشيدا شريحة عرض قديمة. يشارك مدير نظم المعلومات في Leave a Nest كيف تساعده نقطته أيضًا في التعامل مع طلبات تكنولوجيا المعلومات في Slack.",
-      "summaryOriginal": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/business/customer-stories/leave-a-nest",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-02T20:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-08T03:11:47.757767+00:00",
-  "lastFastCheckAt": "2026-12-08T12:01:19.366540+00:00"
+  "lastFastCheckAt": "2026-12-08T12:06:02.291492+00:00"
 }
