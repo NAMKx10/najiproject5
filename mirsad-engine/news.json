@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-08T16:23:55.385760+00:00",
-  "checkedAt": "2026-12-08T16:23:55.385760+00:00",
+  "updatedAt": "2026-12-08T16:29:02.028896+00:00",
+  "checkedAt": "2026-12-08T16:29:02.028896+00:00",
   "newestPublishedAt": "2026-12-08T16:12:03+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -623,6 +623,32 @@
       "searchAliases": "Hugging Face Welcome Qwen 4: Cutting-edge intelligence on-device"
     },
     {
+      "id": "f66a9f65da8c5d7fdbf0",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "مستجد تقني",
+      "title": "مستجد جديد من OpenAI",
+      "titleOriginal": "Pillsbury is rethinking access to its collective legal knowledge",
+      "dateLabel": "3 ديسمبر 2026",
+      "dateISO": "2026-12-03",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/business/customer-stories/pillsbury",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Pillsbury is rethinking access to its collective legal knowledge",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-03T08:00:00+00:00"
+    },
+    {
       "id": "d87b7fde07d6610219ab",
       "company": "Hugging Face",
       "logoText": "HF",
@@ -710,30 +736,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Intuit and OpenAI build NightFalcon to secure complex workflows"
-    },
-    {
-      "id": "2495585a052e51153b8d",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "كيف نقيس التوافق",
-      "titleOriginal": "How we measure alignment",
-      "dateLabel": "3 ديسمبر 2026",
-      "dateISO": "2026-12-03",
-      "category": "tools",
-      "importance": 78,
-      "summary": "نقيس التوافق من خلال التقييمات الثابتة، والمراقبة أثناء التدريب والنشر، والتدقيق التنافسي. نشرح ما يمكن أن يكشفه كل نهج وأين يقع",
-      "summaryOriginal": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/how-we-measure-alignment",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI How we measure alignment"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-08T14:28:20.843542+00:00",
-  "lastFastCheckAt": "2026-12-08T16:23:55.385760+00:00"
+  "lastFastCheckAt": "2026-12-08T16:29:02.028896+00:00"
 }
