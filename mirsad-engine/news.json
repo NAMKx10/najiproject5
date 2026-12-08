@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-08T21:33:40.999566+00:00",
-  "checkedAt": "2026-12-08T21:33:40.999566+00:00",
-  "newestPublishedAt": "2026-12-08T21:02:36+00:00",
+  "updatedAt": "2026-12-08T21:38:55.292848+00:00",
+  "checkedAt": "2026-12-08T21:38:55.292848+00:00",
+  "newestPublishedAt": "2026-12-08T21:36:23+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "f266e43657c50a43c11e",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "مسار Odyssey نحو استنتاج نموذج العالم في الوقت الفعلي على Amazon EC2 P6-B200",
+      "titleOriginal": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "dateLabel": "8 ديسمبر 2026",
+      "dateISO": "2026-12-08",
+      "category": "models",
+      "importance": 92,
+      "summary": "تتطلب النماذج العالمية الاستدلال في الوقت الفعلي، مما يجعل زمن الاستجابة قيدًا على المنتج. تعرّف على كيفية سدّ Odyssey، بالتعاون مع AWS Forward Deployed Engineering، للفجوة في الأداء",
+      "summaryOriginal": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-08T21:36:23+00:00"
+    },
     {
       "id": "0d9297d8c951921e9b10",
       "company": "Amazon",
@@ -735,30 +761,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Ash: a leading Physical AI model built for the edge"
-    },
-    {
-      "id": "124f12be3a324d92d5e7",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "تكمل سييرا 3 أشهر من العمل في يومين مع Codex",
-      "titleOriginal": "Sierra completes 3 months of work in 2 days with Codex",
-      "dateLabel": "4 ديسمبر 2026",
-      "dateISO": "2026-12-04",
-      "category": "tools",
-      "importance": 78,
-      "summary": "تستخدم Sierra منصة Codex لبناء وتوسيع نطاق منصة ذكاء اصطناعي داخلية تساعد الموظفين على العثور على الإجابات والاستعداد للاجتماعات وإرسال التعليمات البرمجية والمزيد.",
-      "summaryOriginal": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Sierra completes 3 months of work in 2 days with Codex"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-08T14:28:20.843542+00:00",
-  "lastFastCheckAt": "2026-12-08T21:33:40.999566+00:00"
+  "lastFastCheckAt": "2026-12-08T21:38:55.292848+00:00"
 }
