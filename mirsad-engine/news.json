@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-08T13:26:21.369032+00:00",
-  "checkedAt": "2026-12-08T13:26:21.369032+00:00",
+  "updatedAt": "2026-12-08T13:31:23.861907+00:00",
+  "checkedAt": "2026-12-08T13:31:23.861907+00:00",
   "newestPublishedAt": "2026-12-08T12:00:02+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -117,6 +117,32 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-08T12:00:02+00:00"
+    },
+    {
+      "id": "f7ef608cc53fc4d4fd12",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "توسّع Millennium نطاق الوصول إلى نماذج OpenAI وخبراتها",
+      "titleOriginal": "Millennium expands access to OpenAI models and expertise",
+      "dateLabel": "8 ديسمبر 2026",
+      "dateISO": "2026-12-08",
+      "category": "models",
+      "importance": 92,
+      "summary": "تعمل ميلينيوم على توسيع نطاق الوصول إلى ChatGPT وCodex بموجب اتفاقية تمتد لعدة سنوات. سيواصل مهندسو OpenAI العمل مع فرق شركة الاستثمار.",
+      "summaryOriginal": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/millennium-expands-openai-access",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Millennium expands access to OpenAI models and expertise",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-08T05:00:00+00:00"
     },
     {
       "id": "abeda081bf43d4e44eb7",
@@ -710,35 +736,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs"
-    },
-    {
-      "id": "8d7c5ce7577a5a2f2c73",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "الطلب على المعلومات الاستخباراتية الحدودية",
-      "titleOriginal": "The demand for frontier intelligence",
-      "dateLabel": "2 ديسمبر 2026",
-      "dateISO": "2026-12-02",
-      "category": "models",
-      "importance": 92,
-      "summary": "يبحث قسم الأبحاث الاقتصادية في OpenAI كيف يزداد استخدام الشركات لنماذج التفكير المتطورة وكيف يختلف الاستخدام عبر الأدوار والقدرات.",
-      "summaryOriginal": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI The demand for frontier intelligence",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-02T20:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-08T03:11:47.757767+00:00",
-  "lastFastCheckAt": "2026-12-08T13:26:21.369032+00:00"
+  "lastFastCheckAt": "2026-12-08T13:31:23.861907+00:00"
 }
