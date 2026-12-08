@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-08T19:52:08.345135+00:00",
-  "checkedAt": "2026-12-08T19:52:08.345135+00:00",
-  "newestPublishedAt": "2026-12-08T19:17:05+00:00",
+  "updatedAt": "2026-12-08T19:57:12.990676+00:00",
+  "checkedAt": "2026-12-08T19:57:12.990676+00:00",
+  "newestPublishedAt": "2026-12-08T19:52:51+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "1765642f04da4641f37d",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "كيف تقوم CentralSquare ببناء البرامج واختبارها من خلال التطوير القائم على الذكاء الاصطناعي",
+      "titleOriginal": "How CentralSquare builds and tests software with AI-driven development",
+      "dateLabel": "8 ديسمبر 2026",
+      "dateISO": "2026-12-08",
+      "category": "models",
+      "importance": 92,
+      "summary": "طبقت CentralSquare Technologies دورة حياة التطوير القائمة على الذكاء الاصطناعي عبر خمس ورش عمل عملية من AWS، باستخدام Kiro وClaude Code مع نماذج Anthropic Claude على Amazon.",
+      "summaryOriginal": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon How CentralSquare builds and tests software with AI-driven development",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-08T19:52:51+00:00"
+    },
     {
       "id": "72226c0da34ff32acd0a",
       "company": "Amazon",
@@ -725,35 +751,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-03T15:55:32+00:00"
-    },
-    {
-      "id": "28342d42dded82ad0e13",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "أعمال وشراكات",
-      "title": "تقوم Intuit وOpenAI ببناء NightFalcon لتأمين سير العمل المعقد",
-      "titleOriginal": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "dateLabel": "3 ديسمبر 2026",
-      "dateISO": "2026-12-03",
-      "category": "business",
-      "importance": 82,
-      "summary": "يجمع NightFalcon بين سياق أعمال Intuit والقدرات السيبرانية لشركة OpenAI لأتمتة التحقيقات وتوجيه الإصلاح.",
-      "summaryOriginal": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
-      "source": "https://openai.com/business/customer-stories/intuit",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-03T14:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-08T14:28:20.843542+00:00",
-  "lastFastCheckAt": "2026-12-08T19:52:08.345135+00:00"
+  "lastFastCheckAt": "2026-12-08T19:57:12.990676+00:00"
 }
