@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-08T07:26:49.589036+00:00",
-  "checkedAt": "2026-12-08T07:26:49.589036+00:00",
-  "newestPublishedAt": "2026-12-07T23:05:46+00:00",
+  "updatedAt": "2026-12-08T07:31:55.257231+00:00",
+  "checkedAt": "2026-12-08T07:31:55.257231+00:00",
+  "newestPublishedAt": "2026-12-08T00:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "abeda081bf43d4e44eb7",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "بروتوكول SSH ما بعد الكم على المحور",
+      "titleOriginal": "Post-quantum SSH on the Hub",
+      "dateLabel": "8 ديسمبر 2026",
+      "dateISO": "2026-12-08",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/ssh-post-quantum",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Post-quantum SSH on the Hub",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-08T00:00:00+00:00"
+    },
     {
       "id": "faf89f70fdf05a88eadf",
       "company": "NVIDIA",
@@ -710,35 +736,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-02T20:00:00+00:00"
-    },
-    {
-      "id": "59d3ffd9b1dc329eaf78",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "أصبح اختبار EVA-Bench متعدد اللغات: ما لا تخبرك به درجات اللغة الإنجليزية",
-      "titleOriginal": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "dateLabel": "2 ديسمبر 2026",
-      "dateISO": "2026-12-02",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-02T15:06:47+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-08T03:11:47.757767+00:00",
-  "lastFastCheckAt": "2026-12-08T07:26:49.589036+00:00"
+  "lastFastCheckAt": "2026-12-08T07:31:55.257231+00:00"
 }
