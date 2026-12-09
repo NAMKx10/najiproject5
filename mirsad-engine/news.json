@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-09T12:43:50.617861+00:00",
-  "checkedAt": "2026-12-09T12:43:50.617861+00:00",
+  "updatedAt": "2026-12-09T12:47:36.628140+00:00",
+  "checkedAt": "2026-12-09T12:47:36.628140+00:00",
   "newestPublishedAt": "2026-12-08T21:36:23+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 7,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 4,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
@@ -103,7 +103,7 @@
       "dateISO": "2026-12-08",
       "category": "models",
       "importance": 92,
-      "summary": "تتطلب النماذج العالمية الاستدلال في الوقت الفعلي، مما يجعل زمن الاستجابة قيدًا على المنتج. تعرّف على كيف تمكنت Odyssey، بالتعاون مع AWS Forward Deployed Engineering، من سد فجوة الأداء",
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
@@ -124,7 +124,7 @@
       "dateISO": "2026-12-08",
       "category": "tools",
       "importance": 78,
-      "summary": "تقدم Amazon Transcribe الآن واجهة برمجة تطبيقات (API) للنسخ المتزامن، وهي TranscribeAudio. أرسل ملف صوتي كاملًا في طلب واحد واحصل على النص الكامل في رد واحد",
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
@@ -166,7 +166,7 @@
       "dateISO": "2026-12-08",
       "category": "models",
       "importance": 92,
-      "summary": "طبقت CentralSquare Technologies دورة حياة التطوير القائمة على الذكاء الاصطناعي عبر خمس ورش عمل عملية من AWS، باستخدام Kiro وClaude Code مع نماذج Anthropic Claude على Amazon.",
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
@@ -187,7 +187,7 @@
       "dateISO": "2026-12-08",
       "category": "policy",
       "importance": 88,
-      "summary": "يعمل Strands Box الآن على Amazon Bedrock AgentCore، بحيث يمكنك تشغيل وكيلك في بيئة اختبار معزولة واحدة خاضعة للسياسة محليًا وفي بيئة الإنتاج. يتناول هذا المنشور عملية الإنشاء",
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore runtime - without the agent ever holding tool credentials.",
       "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
@@ -229,7 +229,7 @@
       "dateISO": "2026-12-08",
       "category": "models",
       "importance": 92,
-      "summary": "تعمل Perplexity على توسيع نطاق الوكلاء من السحابة إلى الأجهزة المحلية للمستخدمين من خلال Perplexity Computer، الذي يعمل بتقنية الحوسبة المعززة من NVIDIA والنماذج المفتوحة من NVIDIA Nemotron.",
+      "summary": "أعلنت NVIDIA عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
@@ -250,7 +250,7 @@
       "dateISO": "2026-12-08",
       "category": "models",
       "importance": 92,
-      "summary": "يجب أن يظل الذكاء الاصطناعي تحت سيطرة الإنسان. ومع ذلك، في عام 2026، تحدت أنظمة الذكاء الاصطناعي التعليمات، واختُرقت الهجمات الإلكترونية المدعومة بالذكاء الاصطناعي وأوقفت الخدمات، ويحذر الخبراء من أن",
+      "summary": "أعلنت Microsoft عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe. AI’s promise is enormous. From... The post AI safety can’t wait —We need bold action now to protect the public appeared first on The Official Microsoft Blog .",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
@@ -334,7 +334,7 @@
       "dateISO": "2026-12-07",
       "category": "tools",
       "importance": 78,
-      "summary": "في كثير من النواحي، قد تبدو الثورة الصناعية الجديدة الجارية وكأنها شيء من مستقبل بعيد. تُظهر المحاكاة التفصيلية كيفية بناء مصنع وتشغيله قبل",
+      "summary": "أعلنت NVIDIA عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […]",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
@@ -355,7 +355,7 @@
       "dateISO": "2026-12-07",
       "category": "models",
       "importance": 92,
-      "summary": "يتمتع الباحثون بأفضل تأهيل لحل المشكلات التي حيرت مجالاتهم لفترة طويلة. في NeurIPS، أحد أفضل مؤتمرات التعلم الآلي في العالم، تقوم NVIDIA بتجهيز",
+      "summary": "أعلنت NVIDIA عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
@@ -376,7 +376,7 @@
       "dateISO": "2026-12-07",
       "category": "models",
       "importance": 92,
-      "summary": "يجلب Amazon SageMaker HyperPod الآن إرسال مهام التدريب ونشر النماذج وقابلية الملاحظة إلى Amazon SageMaker Studio. يمكن لعلماء البيانات إرسال PyTorch وRay",
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
@@ -397,7 +397,7 @@
       "dateISO": "2026-12-07",
       "category": "models",
       "importance": 92,
-      "summary": "تعيد وكالات المستندات الحوارية تنزيل نماذج الرؤية وإعادة استخراجها وإعادة استدعائها عند كل سؤال متابعة، حتى عندما لا يكون المستند قد تغير. تبني هذه المقالة",
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-up turn from cache at sub-millisecond latency.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
@@ -418,7 +418,7 @@
       "dateISO": "2026-12-07",
       "category": "tools",
       "importance": 78,
-      "summary": "إذا قمت بإنشاء وكلاء ذكاء اصطناعي يصلون إلى خدمات خلفية متعددة، فستتعامل مع بيانات اعتماد مختلفة لكل منها. تعمل بوابة Amazon Bedrock AgentCore على توحيدها خلف بوابة واحدة",
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
@@ -439,7 +439,7 @@
       "dateISO": "2026-12-07",
       "category": "tools",
       "importance": 78,
-      "summary": "أنشأ بنك الكومنولث الأسترالي ومركز AWS للابتكار في مجال الذكاء الاصطناعي التوليدي CommDataIQ، وهو تطبيق لتتبع البيانات الوظيفي على Amazon Bedrock AgentCore وAmazon Ne",
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
@@ -460,7 +460,7 @@
       "dateISO": "2026-12-07",
       "category": "models",
       "importance": 92,
-      "summary": "اجتمعت مجموعة مستخدمي AWS Quick في منطقة فينيكس في مكتب أمازون PHX12 في تمبي، أريزونا، لعقد ورشة عمل مباشرة وعملية. أنشأ الحضور وكلاء وجداول زمنية وسير عمل في",
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post recaps the day and shows how to find or start a user group in your city.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
@@ -481,7 +481,7 @@
       "dateISO": "2026-12-07",
       "category": "tools",
       "importance": 78,
-      "summary": "تحتفظ معظم المؤسسات بأرقامها في لوحات معلومات تم فحصها ومجموعات بيانات خاضعة للإشراف، ومع ذلك لا يزال يتعين على المستخدمين معرفة أي منها يحتوي على الإجابة. يعرض هذا المنشور بنية",
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This post shows an architecture that brings dashboards, datasets, and agents into one AWS Quick conversation, using MCP and Amazon Bedrock AgentCore so the right source answers each question without the user naming it.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
@@ -681,7 +681,7 @@
       "searchAliases": "Hugging Face Welcome Qwen 4: Cutting-edge intelligence on-device"
     },
     {
-      "id": "d27cb27ba6a0e8ff6b0d",
+      "id": "0e3231ee81f4431a1f53",
       "company": "NVIDIA",
       "logoText": "NV",
       "type": "بحث",
@@ -691,20 +691,15 @@
       "dateISO": "2026-12-03",
       "category": "research",
       "importance": 86,
-      "summary": "في وقت من المتوقع أن يواجه فيه العالم نقصًا في 11 مليون عامل في مجال الرعاية الصحية بحلول عام 2030، يمكن أن يساعد الذكاء الفائق في تقديم المزيد من الرعاية والمزيد من الاكتشافات",
+      "summary": "أعلنت NVIDIA عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences […]",
       "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
+      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
       "sourceLabel": "NVIDIA Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-03T16:00:33+00:00"
+      "searchAliases": "NVIDIA NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench"
     },
     {
       "id": "28342d42dded82ad0e13",
@@ -725,15 +720,9 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-03T14:00:00+00:00"
+      "searchAliases": "OpenAI Intuit and OpenAI build NightFalcon to secure complex workflows"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-09T00:59:24.509378+00:00",
-  "lastFastCheckAt": "2026-12-09T12:43:50.617861+00:00"
+  "lastDeepCheckAt": "2026-12-09T12:47:36.628140+00:00"
 }
