@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-09T17:02:55.502701+00:00",
-  "checkedAt": "2026-12-09T17:02:55.502701+00:00",
-  "newestPublishedAt": "2026-12-09T16:00:00+00:00",
+  "updatedAt": "2026-12-09T17:07:54.854763+00:00",
+  "checkedAt": "2026-12-09T17:07:54.854763+00:00",
+  "newestPublishedAt": "2026-12-09T17:04:49+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "211c544605f00a1420d7",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "الوكلاء الذين يستيقظون: كيف تستمع CUGA وتتصرف وترد",
+      "titleOriginal": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "dateLabel": "9 ديسمبر 2026",
+      "dateISO": "2026-12-09",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-09T17:04:49+00:00"
+    },
     {
       "id": "b7118c2e7da0c0fafc03",
       "company": "OpenAI",
@@ -710,30 +736,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Sierra completes 3 months of work in 2 days with Codex"
-    },
-    {
-      "id": "a36fc921f2bae658e5ad",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "مرحبًا بكم في Qwen 4: الذكاء المتطور على الجهاز",
-      "titleOriginal": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "dateLabel": "4 ديسمبر 2026",
-      "dateISO": "2026-12-04",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/qwen4",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Welcome Qwen 4: Cutting-edge intelligence on-device"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-09T12:47:36.628140+00:00",
-  "lastFastCheckAt": "2026-12-09T17:02:55.502701+00:00"
+  "lastFastCheckAt": "2026-12-09T17:07:54.854763+00:00"
 }
