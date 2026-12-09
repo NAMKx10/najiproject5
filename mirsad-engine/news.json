@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-09T12:47:36.628140+00:00",
-  "checkedAt": "2026-12-09T12:47:36.628140+00:00",
+  "updatedAt": "2026-12-09T12:48:49.063610+00:00",
+  "checkedAt": "2026-12-09T12:48:49.063610+00:00",
   "newestPublishedAt": "2026-12-08T21:36:23+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 7,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 4,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
@@ -681,48 +681,59 @@
       "searchAliases": "Hugging Face Welcome Qwen 4: Cutting-edge intelligence on-device"
     },
     {
-      "id": "0e3231ee81f4431a1f53",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "بحث",
-      "title": "روري كيليهر من NVIDIA: في مجال الرعاية الصحية، تتجه وكالات الذكاء الاصطناعي إلى جانب السرير والمختبر",
-      "titleOriginal": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "dateLabel": "3 ديسمبر 2026",
-      "dateISO": "2026-12-03",
-      "category": "research",
-      "importance": 86,
-      "summary": "أعلنت NVIDIA عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences […]",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench"
-    },
-    {
-      "id": "28342d42dded82ad0e13",
+      "id": "2495585a052e51153b8d",
       "company": "OpenAI",
       "logoText": "AI",
-      "type": "أعمال وشراكات",
-      "title": "تقوم Intuit وOpenAI ببناء NightFalcon لتأمين سير العمل المعقد",
-      "titleOriginal": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "type": "مستجد تقني",
+      "title": "كيف نقيس التوافق",
+      "titleOriginal": "How we measure alignment",
       "dateLabel": "3 ديسمبر 2026",
       "dateISO": "2026-12-03",
-      "category": "business",
-      "importance": 82,
-      "summary": "يجمع NightFalcon بين سياق أعمال Intuit والقدرات السيبرانية لشركة OpenAI لأتمتة التحقيقات وتوجيه الإصلاح.",
-      "summaryOriginal": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
-      "source": "https://openai.com/business/customer-stories/intuit",
+      "category": "tools",
+      "importance": 78,
+      "summary": "نقيس التوافق من خلال التقييمات الثابتة، والرصد أثناء التدريب والنشر، والتدقيق التنافسي. نشرح ما يمكن أن يكشفه كل نهج وأين يقع",
+      "summaryOriginal": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/how-we-measure-alignment",
       "sourceLabel": "OpenAI",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Intuit and OpenAI build NightFalcon to secure complex workflows"
+      "searchAliases": "OpenAI How we measure alignment",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-03T12:00:00+00:00"
+    },
+    {
+      "id": "f66a9f65da8c5d7fdbf0",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "مستجد تقني",
+      "title": "تعيد بيلسبري التفكير في الوصول إلى معرفتها القانونية الجماعية",
+      "titleOriginal": "Pillsbury is rethinking access to its collective legal knowledge",
+      "dateLabel": "3 ديسمبر 2026",
+      "dateISO": "2026-12-03",
+      "category": "tools",
+      "importance": 78,
+      "summary": "يشرح كبير مسؤولي الذكاء الاصطناعي أوز بنامرام كيف يمكن للذكاء الاصطناعي أن يساعد المحامين على الاستفادة من العمل السابق للشركة مع إبقاء الحكم القانوني في أيديهم.",
+      "summaryOriginal": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/business/customer-stories/pillsbury",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Pillsbury is rethinking access to its collective legal knowledge",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-03T08:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-09T12:47:36.628140+00:00"
+  "lastDeepCheckAt": "2026-12-09T12:47:36.628140+00:00",
+  "lastFastCheckAt": "2026-12-09T12:48:49.063610+00:00"
 }
