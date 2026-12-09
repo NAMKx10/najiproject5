@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-09T17:58:46.561334+00:00",
-  "checkedAt": "2026-12-09T17:58:46.561334+00:00",
-  "newestPublishedAt": "2026-12-09T17:04:49+00:00",
+  "updatedAt": "2026-12-09T18:03:42.112743+00:00",
+  "checkedAt": "2026-12-09T18:03:42.112743+00:00",
+  "newestPublishedAt": "2026-12-09T17:59:42+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,58 @@
     }
   ],
   "items": [
+    {
+      "id": "de760d1fa697c8ab13a9",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "تمكين المدفوعات الآمنة عبر الوكيل من خلال مدفوعات AgentCore",
+      "titleOriginal": "Enable safe agentic payments through your agent with AgentCore payments",
+      "dateLabel": "9 ديسمبر 2026",
+      "dateISO": "2026-12-09",
+      "category": "tools",
+      "importance": 78,
+      "summary": "توفر مدفوعات Amazon Bedrock AgentCore إمكانية الدفع من خلال الوكيل لوكيل التسوق الخاص بك. أضف عمليات الدفع عبر Stripe وPayPal وAmazon Pay من خلال واجهة برمجة تطبيقات واحدة، مع تطبيق المشتري المستضاف",
+      "summaryOriginal": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Enable safe agentic payments through your agent with AgentCore payments",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-09T17:59:42+00:00"
+    },
+    {
+      "id": "1fcc7a621dfb12c2117e",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "تدعم مدفوعات AgentCore الآن التجارة الوكيلة، مع Stripe وPayPal وAmazon Pay",
+      "titleOriginal": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+      "dateLabel": "9 ديسمبر 2026",
+      "dateISO": "2026-12-09",
+      "category": "models",
+      "importance": 92,
+      "summary": "تدعم مدفوعات AgentCore، وهي إحدى قدرات Amazon Bedrock AgentCore، الآن التجارة القائمة على الوكلاء. يمكن للتجار إنشاء وكلاء تسوق يكملون عملية البيع داخل نافذة دردشة",
+      "summaryOriginal": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-09T17:59:36+00:00"
+    },
     {
       "id": "211c544605f00a1420d7",
       "company": "Hugging Face",
@@ -694,51 +746,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Expanding AI access for California’s public servants"
-    },
-    {
-      "id": "1537365fa124e06d703f",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "إطلاق أو تحديث",
-      "title": "Ash: نموذج رائد للذكاء الاصطناعي المادي مصمم للحافة",
-      "titleOriginal": "Ash: a leading Physical AI model built for the edge",
-      "dateLabel": "4 ديسمبر 2026",
-      "dateISO": "2026-12-04",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Ash: a leading Physical AI model built for the edge"
-    },
-    {
-      "id": "124f12be3a324d92d5e7",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "تكمل سييرا 3 أشهر من العمل في يومين مع Codex",
-      "titleOriginal": "Sierra completes 3 months of work in 2 days with Codex",
-      "dateLabel": "4 ديسمبر 2026",
-      "dateISO": "2026-12-04",
-      "category": "tools",
-      "importance": 78,
-      "summary": "تستخدم Sierra منصة Codex لبناء وتوسيع نطاق منصة ذكاء اصطناعي داخلية تساعد الموظفين على العثور على الإجابات والاستعداد للاجتماعات وإرسال التعليمات البرمجية والمزيد.",
-      "summaryOriginal": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Sierra completes 3 months of work in 2 days with Codex"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-09T12:47:36.628140+00:00",
-  "lastFastCheckAt": "2026-12-09T17:58:46.561334+00:00"
+  "lastFastCheckAt": "2026-12-09T18:03:42.112743+00:00"
 }
