@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-09T18:09:02.413035+00:00",
-  "checkedAt": "2026-12-09T18:09:02.413035+00:00",
+  "updatedAt": "2026-12-09T18:13:51.363914+00:00",
+  "checkedAt": "2026-12-09T18:13:51.363914+00:00",
   "newestPublishedAt": "2026-12-09T17:59:42+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -727,33 +727,33 @@
       "searchAliases": "Anthropic Joint statement from Anthropic and OpenAI on recent advances in cryptography"
     },
     {
-      "id": "1537365fa124e06d703f",
-      "company": "Hugging Face",
-      "logoText": "HF",
+      "id": "1d84e94e14eb49292d7f",
+      "company": "OpenAI",
+      "logoText": "AI",
       "type": "إطلاق أو تحديث",
-      "title": "مستجد جديد من Hugging Face",
-      "titleOriginal": "Ash: a leading Physical AI model built for the edge",
+      "title": "توسيع نطاق الوصول إلى الذكاء الاصطناعي للموظفين العموميين في كاليفورنيا",
+      "titleOriginal": "Expanding AI access for California’s public servants",
       "dateLabel": "4 ديسمبر 2026",
       "dateISO": "2026-12-04",
       "category": "models",
       "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
+      "summary": "يمكن للوكالات الحكومية والمحلية المؤهلة في ولاية كاليفورنيا الحصول على ChatGPT Enterprise دون رسوم منصة شهرية لكل مستخدم وخصم بنسبة 50% على الاستخدام. تعرّف على كيفية طلب عرض أسعار.",
+      "summaryOriginal": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "sourceLabel": "Hugging Face Blog",
+      "source": "https://openai.com/index/expanding-ai-access-california-government",
+      "sourceLabel": "OpenAI",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Ash: a leading Physical AI model built for the edge",
+      "searchAliases": "OpenAI Expanding AI access for California’s public servants",
       "collector": "github-fast",
       "collectors": [
         "github-fast"
       ],
-      "publishedAt": "2026-12-04T15:30:06+00:00"
+      "publishedAt": "2026-12-04T16:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-09T12:47:36.628140+00:00",
-  "lastFastCheckAt": "2026-12-09T18:09:02.413035+00:00"
+  "lastFastCheckAt": "2026-12-09T18:13:51.363914+00:00"
 }
