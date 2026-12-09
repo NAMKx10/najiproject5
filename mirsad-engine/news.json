@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-09T14:15:15.936581+00:00",
-  "checkedAt": "2026-12-09T14:15:15.936581+00:00",
-  "newestPublishedAt": "2026-12-08T21:36:23+00:00",
+  "updatedAt": "2026-12-09T14:20:16.387859+00:00",
+  "checkedAt": "2026-12-09T14:20:16.387859+00:00",
+  "newestPublishedAt": "2026-12-09T00:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "ecf60f215af7e79eec0f",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "إطلاق أو تحديث",
+      "title": "هل يمكن لذاكرة وكيلك العثور على الإجابة؟ نقدم لكم recall-eval",
+      "titleOriginal": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "dateLabel": "9 ديسمبر 2026",
+      "dateISO": "2026-12-09",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://huggingface.co/blog/recall-eval",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-09T00:00:00+00:00"
+    },
     {
       "id": "9067040b50cfe5d5aaf2",
       "company": "Amazon",
@@ -705,35 +731,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-03T16:00:33+00:00"
-    },
-    {
-      "id": "28342d42dded82ad0e13",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "أعمال وشراكات",
-      "title": "تقوم Intuit وOpenAI ببناء NightFalcon لتأمين سير العمل المعقد",
-      "titleOriginal": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "dateLabel": "3 ديسمبر 2026",
-      "dateISO": "2026-12-03",
-      "category": "business",
-      "importance": 82,
-      "summary": "يجمع NightFalcon بين سياق أعمال Intuit والقدرات السيبرانية لشركة OpenAI لأتمتة التحقيقات وتوجيه الإصلاح.",
-      "summaryOriginal": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
-      "source": "https://openai.com/business/customer-stories/intuit",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-03T14:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-09T12:47:36.628140+00:00",
-  "lastFastCheckAt": "2026-12-09T14:15:15.936581+00:00"
+  "lastFastCheckAt": "2026-12-09T14:20:16.387859+00:00"
 }
