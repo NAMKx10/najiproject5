@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-09T16:06:58.485551+00:00",
-  "checkedAt": "2026-12-09T16:06:58.485551+00:00",
-  "newestPublishedAt": "2026-12-09T00:00:00+00:00",
+  "updatedAt": "2026-12-09T16:12:01.194788+00:00",
+  "checkedAt": "2026-12-09T16:12:01.194788+00:00",
+  "newestPublishedAt": "2026-12-09T16:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "b7118c2e7da0c0fafc03",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "بحث",
+      "title": "كيف تعيد مازدا وأوبن إيه آي التفكير في تصميم السيارات مع أسترا",
+      "titleOriginal": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "dateLabel": "9 ديسمبر 2026",
+      "dateISO": "2026-12-09",
+      "category": "research",
+      "importance": 86,
+      "summary": "تستكشف مازدا وأوبن إيه آي وكلاء الذكاء الاصطناعي لتصميم السيارات، باستخدام المحاكاة لاختبار مكونات التصادم وتحسين الديناميكا الهوائية وإثراء الأبحاث المستقبلية.",
+      "summaryOriginal": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI How Mazda and OpenAI are rethinking automotive design with Astra",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-09T16:00:00+00:00"
+    },
     {
       "id": "ecf60f215af7e79eec0f",
       "company": "Hugging Face",
@@ -705,35 +731,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Welcome Qwen 4: Cutting-edge intelligence on-device"
-    },
-    {
-      "id": "d27cb27ba6a0e8ff6b0d",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "بحث",
-      "title": "روري كيليهر من NVIDIA: في مجال الرعاية الصحية، تتجه وكالات الذكاء الاصطناعي إلى جانب السرير والمختبر",
-      "titleOriginal": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "dateLabel": "3 ديسمبر 2026",
-      "dateISO": "2026-12-03",
-      "category": "research",
-      "importance": 86,
-      "summary": "في وقت من المتوقع أن يواجه فيه العالم نقصًا في 11 مليون عامل في مجال الرعاية الصحية بحلول عام 2030، يمكن أن يساعد الذكاء الفائق في تقديم المزيد من الرعاية والمزيد من الاكتشافات",
-      "summaryOriginal": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences […]",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-03T16:00:33+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-09T12:47:36.628140+00:00",
-  "lastFastCheckAt": "2026-12-09T16:06:58.485551+00:00"
+  "lastFastCheckAt": "2026-12-09T16:12:01.194788+00:00"
 }
