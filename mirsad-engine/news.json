@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T21:27:15.011738+00:00",
-  "checkedAt": "2026-12-10T21:27:15.011738+00:00",
-  "newestPublishedAt": "2026-12-10T20:12:17+00:00",
+  "updatedAt": "2026-12-10T21:32:17.758723+00:00",
+  "checkedAt": "2026-12-10T21:32:17.758723+00:00",
+  "newestPublishedAt": "2026-12-10T21:29:28+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "c30b3fa54ed2ec3fbc98",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "بناء وكلاء صوتيين للمحادثة على WebRTC باستخدام Amazon IVS",
+      "titleOriginal": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "tools",
+      "importance": 78,
+      "summary": "تعرّف على كيفية إنشاء وكيل صوتي تفاعلي على WebRTC باستخدام Amazon IVS Real-Time Streaming وAmazon Nova 2.5 Sonic. تنضم خدمة Linux Go بدون واجهة إلى Amazon IVS s",
+      "summaryOriginal": "Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Amazon IVS stage, receives browser audio over WebRTC, and connects to Nova 2.5 Sonic through Amazon Bedrock to deliver low-latency, real-time conversations.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Build conversational voice agents on WebRTC with Amazon IVS",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T21:29:28+00:00"
+    },
     {
       "id": "719d0f855d6a9d519d31",
       "company": "Amazon",
@@ -735,35 +761,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-08T16:12:03+00:00"
-    },
-    {
-      "id": "d4e2bf141be3effd148a",
-      "company": "Microsoft",
-      "logoText": "MS",
-      "type": "إطلاق أو تحديث",
-      "title": "سلامة الذكاء الاصطناعي لا تحتمل الانتظار - نحن بحاجة إلى اتخاذ إجراءات جريئة الآن لحماية الجمهور",
-      "titleOriginal": "AI safety can’t wait—We need bold action now to protect the public",
-      "dateLabel": "8 ديسمبر 2026",
-      "dateISO": "2026-12-08",
-      "category": "models",
-      "importance": 92,
-      "summary": "يجب أن يظل الذكاء الاصطناعي تحت سيطرة الإنسان. ومع ذلك، في عام 2026، تحدت أنظمة الذكاء الاصطناعي التعليمات، واختُرقت الهجمات الإلكترونية المدعومة بالذكاء الاصطناعي وأوقفت الخدمات، ويحذر الخبراء من أن",
-      "summaryOriginal": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe. AI’s promise is enormous. From... The post AI safety can’t wait —We need bold action now to protect the public appeared first on The Official Microsoft Blog .",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait",
-      "sourceLabel": "Microsoft",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Microsoft AI safety can’t wait—We need bold action now to protect the public",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-08T12:00:02+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-10T19:43:23.069083+00:00",
-  "lastFastCheckAt": "2026-12-10T21:27:15.011738+00:00"
+  "lastFastCheckAt": "2026-12-10T21:32:17.758723+00:00"
 }
