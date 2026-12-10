@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T19:25:40.854289+00:00",
-  "checkedAt": "2026-12-10T19:25:40.854289+00:00",
+  "updatedAt": "2026-12-10T19:30:46.076397+00:00",
+  "checkedAt": "2026-12-10T19:30:46.076397+00:00",
   "newestPublishedAt": "2026-12-10T19:15:09+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -651,6 +651,32 @@
       "searchAliases": "Hugging Face Can Your Agent's Memory Find the Answer? Introducing recall-eval"
     },
     {
+      "id": "f266e43657c50a43c11e",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "مسار أوديسي نحو استنتاج نموذج العالم في الوقت الفعلي على Amazon EC2 P6-B200",
+      "titleOriginal": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "dateLabel": "8 ديسمبر 2026",
+      "dateISO": "2026-12-08",
+      "category": "models",
+      "importance": 92,
+      "summary": "تتطلب النماذج العالمية الاستدلال في الوقت الفعلي، مما يجعل زمن الاستجابة قيدًا على المنتج. تعرّف على كيفية سدّ Odyssey، بالتعاون مع AWS Forward Deployed Engineering، للفجوة في الأداء",
+      "summaryOriginal": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-08T21:36:23+00:00"
+    },
+    {
       "id": "0d9297d8c951921e9b10",
       "company": "Amazon",
       "logoText": "AWS",
@@ -805,35 +831,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-08T08:00:00+00:00"
-    },
-    {
-      "id": "f7ef608cc53fc4d4fd12",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "توسّع Millennium نطاق الوصول إلى نماذج OpenAI وخبراتها",
-      "titleOriginal": "Millennium expands access to OpenAI models and expertise",
-      "dateLabel": "8 ديسمبر 2026",
-      "dateISO": "2026-12-08",
-      "category": "models",
-      "importance": 92,
-      "summary": "تعمل ميلينيوم على توسيع نطاق الوصول إلى ChatGPT وCodex بموجب اتفاقية متعددة السنوات. سيواصل مهندسو OpenAI العمل مع فرق شركة الاستثمار.",
-      "summaryOriginal": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/millennium-expands-openai-access",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Millennium expands access to OpenAI models and expertise",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-08T05:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-10T04:09:59.713761+00:00",
-  "lastFastCheckAt": "2026-12-10T19:25:40.854289+00:00"
+  "lastFastCheckAt": "2026-12-10T19:30:46.076397+00:00"
 }
