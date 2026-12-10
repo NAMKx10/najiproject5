@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T15:13:51.399524+00:00",
-  "checkedAt": "2026-12-10T15:13:51.399524+00:00",
+  "updatedAt": "2026-12-10T15:18:39.164664+00:00",
+  "checkedAt": "2026-12-10T15:18:39.164664+00:00",
   "newestPublishedAt": "2026-12-10T15:05:52+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -117,6 +117,32 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-10T15:05:52+00:00"
+    },
+    {
+      "id": "1e4d5cda6063c23525a0",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "مستجد تقني",
+      "title": "الاستثمار في سان فرانسيسكو",
+      "titleOriginal": "Investing in San Francisco",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "tools",
+      "importance": 78,
+      "summary": "تلتزم OpenAI بتقديم ما يصل إلى 100 مليون دولار في شكل قروض لصندوق تسريع الإسكان. والهدف من ذلك هو المساعدة في بدء مشاريع الإسكان المتعثرة في سان فرانسيسكو.",
+      "summaryOriginal": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/investing-in-san-francisco-housing",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Investing in San Francisco",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T15:00:00+00:00"
     },
     {
       "id": "3896a73a7fb6ac848414",
@@ -720,30 +746,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon How Commonwealth Bank of Australia built agentic data lineage"
-    },
-    {
-      "id": "9a702ebeedfd96cf673e",
-      "company": "Cohere",
-      "logoText": "CO",
-      "type": "إطلاق أو تحديث",
-      "title": "Cohere Transcribe 2: التعرف على الكلام مفتوح المصدر | Cohere",
-      "titleOriginal": "Cohere Transcribe 2: Open-Weight Speech Recognition | Cohere",
-      "dateLabel": "7 ديسمبر 2026",
-      "dateISO": "2026-12-07",
-      "category": "models",
-      "importance": 92,
-      "summary": "يتمتع Cohere Transcribe 2 بأقل معدل خطأ في الكلمات الإنجليزية مقارنة بأي نموذج مفتوح الوزن اعتبارًا من ديسمبر 2026. ويأتي الآن مع نموذج Nano 450M وطوابع زمنية على مستوى الكلمات.",
-      "summaryOriginal": "Cohere Transcribe 2 has the lowest English word error rate of any open-weight model as of December 2026. It now comes with a 450M Nano model and word-level timestamps.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://cohere.com/blog/transcribe-2",
-      "sourceLabel": "Cohere Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Cohere Cohere Transcribe 2: Open-Weight Speech Recognition | Cohere"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-10T04:09:59.713761+00:00",
-  "lastFastCheckAt": "2026-12-10T15:13:51.399524+00:00"
+  "lastFastCheckAt": "2026-12-10T15:18:39.164664+00:00"
 }
