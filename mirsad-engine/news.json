@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T14:17:43.653896+00:00",
-  "checkedAt": "2026-12-10T14:17:43.653896+00:00",
-  "newestPublishedAt": "2026-12-10T09:18:08+00:00",
+  "updatedAt": "2026-12-10T14:22:49.364339+00:00",
+  "checkedAt": "2026-12-10T14:22:49.364339+00:00",
+  "newestPublishedAt": "2026-12-10T14:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "3896a73a7fb6ac848414",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "مستجد تقني",
+      "title": "المدافعون عن حقوق الإنسان",
+      "titleOriginal": "Honoring human rights defenders",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "tools",
+      "importance": 78,
+      "summary": "في يوم حقوق الإنسان، تشارك OpenAI الموارد للمدافعين عن حقوق الإنسان الذين يستخدمون الذكاء الاصطناعي. تعرّف على كيفية تأمين حسابك وإدارة البيانات والإبلاغ عن المخاوف.",
+      "summaryOriginal": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/honoring-human-rights-defenders",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Honoring human rights defenders",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T14:00:00+00:00"
+    },
     {
       "id": "d67fae76e27237bd87a3",
       "company": "Hugging Face",
@@ -710,30 +736,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Harness Adapters for All, Now!"
-    },
-    {
-      "id": "14643acc2f7c189051db",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "بيان مشترك من OpenAI وAnthropic حول التطورات الأخيرة في مجال التشفير",
-      "titleOriginal": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "dateLabel": "5 ديسمبر 2026",
-      "dateISO": "2026-12-05",
-      "category": "tools",
-      "importance": 78,
-      "summary": "تُبلغ OpenAI وAnthropic عن نقاط ضعف في بعض أساليب التشفير المستخدمة عبر الإنترنت وتدعمان الاعتماد الأسرع لمعايير ما بعد الكم من المعهد الوطني للمعايير والتكنولوجيا (NIST)، والتي لا تتأثر بهذه الثغرات.",
-      "summaryOriginal": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Joint statement from OpenAI and Anthropic on recent advances in cryptography"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-10T04:09:59.713761+00:00",
-  "lastFastCheckAt": "2026-12-10T14:17:43.653896+00:00"
+  "lastFastCheckAt": "2026-12-10T14:22:49.364339+00:00"
 }
