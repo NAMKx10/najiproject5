@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T19:20:33.063014+00:00",
-  "checkedAt": "2026-12-10T19:20:33.063014+00:00",
+  "updatedAt": "2026-12-10T19:25:40.854289+00:00",
+  "checkedAt": "2026-12-10T19:25:40.854289+00:00",
   "newestPublishedAt": "2026-12-10T19:15:09+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -651,6 +651,32 @@
       "searchAliases": "Hugging Face Can Your Agent's Memory Find the Answer? Introducing recall-eval"
     },
     {
+      "id": "0d9297d8c951921e9b10",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "احصل على نصوص في ثوانٍ مع واجهة برمجة التطبيقات (API) المتزامنة الجديدة من Amazon Transcribe",
+      "titleOriginal": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+      "dateLabel": "8 ديسمبر 2026",
+      "dateISO": "2026-12-08",
+      "category": "tools",
+      "importance": 78,
+      "summary": "تقدم Amazon Transcribe الآن واجهة برمجة تطبيقات (API) للنسخ المتزامن، وهي TranscribeAudio. أرسل ملف صوتي كاملًا في طلب واحد واحصل على النص الكامل في استجابة واحدة",
+      "summaryOriginal": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-08T21:31:51+00:00"
+    },
+    {
       "id": "1765642f04da4641f37d",
       "company": "Amazon",
       "logoText": "AWS",
@@ -805,30 +831,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-08T05:00:00+00:00"
-    },
-    {
-      "id": "9067040b50cfe5d5aaf2",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "مسار Odyssey نحو استنتاج نموذج العالم في الوقت الفعلي على Amazon EC2 P6-B200",
-      "titleOriginal": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
-      "dateLabel": "8 ديسمبر 2026",
-      "dateISO": "2026-12-08",
-      "category": "models",
-      "importance": 92,
-      "summary": "تتطلب النماذج العالمية الاستدلال في الوقت الفعلي، مما يجعل زمن الاستجابة قيدًا على المنتج. تعرّف على كيفية سدّ Odyssey، بالتعاون مع AWS Forward Deployed Engineering، للفجوة في الأداء",
-      "summaryOriginal": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-10T04:09:59.713761+00:00",
-  "lastFastCheckAt": "2026-12-10T19:20:33.063014+00:00"
+  "lastFastCheckAt": "2026-12-10T19:25:40.854289+00:00"
 }
