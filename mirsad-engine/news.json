@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T17:00:05.787468+00:00",
-  "checkedAt": "2026-12-10T17:00:05.787468+00:00",
-  "newestPublishedAt": "2026-12-10T16:52:43+00:00",
+  "updatedAt": "2026-12-10T17:05:33.470845+00:00",
+  "checkedAt": "2026-12-10T17:05:33.470845+00:00",
+  "newestPublishedAt": "2026-12-10T17:02:23+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "5ed815c0495f2450d907",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "من الموافقة إلى الإنفاذ: كيف أنشأت هايلاند وأمازون ويب سيرفسز حوكمة وكلاء الذكاء الاصطناعي باستخدام AgentCore",
+      "titleOriginal": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "tools",
+      "importance": 78,
+      "summary": "قامت هايلاند وAWS ببناء واختبار نموذج أولي على Amazon Bedrock AgentCore يمنح كل إصدار من إصدارات وكلاء الذكاء الاصطناعي جواز سفر موقعًا ومعتمدًا من اللجنة ويتحقق منه في كل استدعاء",
+      "summaryOriginal": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause or revoke one agent version without stopping the others.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T17:02:23+00:00"
+    },
     {
       "id": "5fd0dcfba5511cd754c7",
       "company": "Amazon",
@@ -750,35 +776,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-07T22:09:17+00:00"
-    },
-    {
-      "id": "4c36f96ebce6ed322bef",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "مستجد جديد من Amazon",
-      "titleOriginal": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
-      "dateLabel": "7 ديسمبر 2026",
-      "dateISO": "2026-12-07",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-07T21:20:42+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-10T04:09:59.713761+00:00",
-  "lastFastCheckAt": "2026-12-10T17:00:05.787468+00:00"
+  "lastFastCheckAt": "2026-12-10T17:05:33.470845+00:00"
 }
