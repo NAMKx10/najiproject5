@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T15:38:50.943991+00:00",
-  "checkedAt": "2026-12-10T15:38:50.943991+00:00",
+  "updatedAt": "2026-12-10T15:40:02.513361+00:00",
+  "checkedAt": "2026-12-10T15:40:02.513361+00:00",
   "newestPublishedAt": "2026-12-10T15:05:52+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -648,6 +648,32 @@
       "searchAliases": "Hugging Face Post-quantum SSH on the Hub"
     },
     {
+      "id": "6fbc86873d1f43146218",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "توحيد المصادقة متعددة الخدمات لوكلاء الذكاء الاصطناعي باستخدام AgentCore Gateway",
+      "titleOriginal": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "dateLabel": "7 ديسمبر 2026",
+      "dateISO": "2026-12-07",
+      "category": "tools",
+      "importance": 78,
+      "summary": "إذا قمت بإنشاء وكلاء ذكاء اصطناعي يصلون إلى خدمات خلفية متعددة، فستتعامل مع بيانات اعتماد مختلفة لكل منها. تعمل بوابة Amazon Bedrock AgentCore على توحيدها خلف بوابة واحدة",
+      "summaryOriginal": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-07T16:54:18+00:00"
+    },
+    {
       "id": "317b3958f9864f49834d",
       "company": "Amazon",
       "logoText": "AWS",
@@ -735,30 +761,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio"
-    },
-    {
-      "id": "ca28213ed4c7b5de2103",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "البحث عالي الأداء عن المستندات والصور باستخدام ذاكرة تخزين مؤقت متعددة المستويات مع Amazon Bedrock AgentCore وAmazon ElastiCache",
-      "titleOriginal": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
-      "dateLabel": "7 ديسمبر 2026",
-      "dateISO": "2026-12-07",
-      "category": "models",
-      "importance": 92,
-      "summary": "تعيد وكالات المستندات الحوارية تنزيل نماذج الرؤية وإعادة استخراجها وإعادة استدعائها عند كل سؤال متابعة، حتى عندما لا يكون المستند قد تغير. يبني هذا المنشور",
-      "summaryOriginal": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-up turn from cache at sub-millisecond latency.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-10T04:09:59.713761+00:00",
-  "lastFastCheckAt": "2026-12-10T15:38:50.943991+00:00"
+  "lastFastCheckAt": "2026-12-10T15:40:02.513361+00:00"
 }
