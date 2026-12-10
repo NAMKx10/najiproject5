@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T20:31:30.135954+00:00",
-  "checkedAt": "2026-12-10T20:31:30.135954+00:00",
+  "updatedAt": "2026-12-10T20:36:37.904764+00:00",
+  "checkedAt": "2026-12-10T20:36:37.904764+00:00",
   "newestPublishedAt": "2026-12-10T20:12:17+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -581,6 +581,32 @@
       "searchAliases": "Hugging Face Can Your Agent's Memory Find the Answer? Introducing recall-eval"
     },
     {
+      "id": "47a9f5b5cce4733a6a10",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "إطلاق أو تحديث",
+      "title": "مستجد جديد من NVIDIA",
+      "titleOriginal": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "dateLabel": "8 ديسمبر 2026",
+      "dateISO": "2026-12-08",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت NVIDIA عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-08T16:12:03+00:00"
+    },
+    {
       "id": "d4e2bf141be3effd148a",
       "company": "Microsoft",
       "logoText": "MS",
@@ -720,30 +746,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon How CentralSquare builds and tests software with AI-driven development"
-    },
-    {
-      "id": "e6ff3b680adb99bafe30",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "توسيع نطاق الاستجابة المنسقة للثغرات الأمنية الحرجة",
-      "titleOriginal": "Scaling a coordinated response to critical vulnerabilities",
-      "dateLabel": "8 ديسمبر 2026",
-      "dateISO": "2026-12-08",
-      "category": "tools",
-      "importance": 78,
-      "summary": "تعرّف على كيفية استخدام OpenAI لـ Codex لتنسيق الاستجابة للثغرات الأمنية وتقييم المخاطر عبر منتجات البرامج واختبار وسائل الحماية قبل توفر التصحيحات.",
-      "summaryOriginal": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/vulnerability-response-with-ai",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Scaling a coordinated response to critical vulnerabilities"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-10T19:43:23.069083+00:00",
-  "lastFastCheckAt": "2026-12-10T20:31:30.135954+00:00"
+  "lastFastCheckAt": "2026-12-10T20:36:37.904764+00:00"
 }
