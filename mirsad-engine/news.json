@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T16:24:29.058960+00:00",
-  "checkedAt": "2026-12-10T16:24:29.058960+00:00",
+  "updatedAt": "2026-12-10T16:29:32.598168+00:00",
+  "checkedAt": "2026-12-10T16:29:32.598168+00:00",
   "newestPublishedAt": "2026-12-10T15:05:52+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -242,6 +242,32 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Phonon TTS now speaks 15 languages",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "id": "9c45fb49b38e48b606ae",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "إطلاق أو تحديث",
+      "title": "تسريع تطوير الإصدار التجريبي من Color باستخدام النماذج المفتوحة",
+      "titleOriginal": "Accelerating Color’s beta development with open models",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://huggingface.co/blog/color-speech",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Accelerating Color’s beta development with open models",
       "collector": "github-fast",
       "collectors": [
         "github-fast"
@@ -750,35 +776,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-07T17:08:31+00:00"
-    },
-    {
-      "id": "6fbc86873d1f43146218",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "مستجد تقني",
-      "title": "توحيد المصادقة متعددة الخدمات لوكلاء الذكاء الاصطناعي باستخدام AgentCore Gateway",
-      "titleOriginal": "Unify multi-service authentication for AI agents with AgentCore Gateway",
-      "dateLabel": "7 ديسمبر 2026",
-      "dateISO": "2026-12-07",
-      "category": "tools",
-      "importance": 78,
-      "summary": "إذا قمت بإنشاء وكلاء ذكاء اصطناعي يصلون إلى خدمات خلفية متعددة، فستتعامل مع بيانات اعتماد مختلفة لكل منها. تعمل بوابة Amazon Bedrock AgentCore على توحيدها خلف بوابة واحدة",
-      "summaryOriginal": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Unify multi-service authentication for AI agents with AgentCore Gateway",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-07T16:54:18+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-10T04:09:59.713761+00:00",
-  "lastFastCheckAt": "2026-12-10T16:24:29.058960+00:00"
+  "lastFastCheckAt": "2026-12-10T16:29:32.598168+00:00"
 }
