@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T22:28:21.344227+00:00",
-  "checkedAt": "2026-12-10T22:28:21.344227+00:00",
-  "newestPublishedAt": "2026-12-10T21:29:28+00:00",
+  "updatedAt": "2026-12-10T22:33:15.477598+00:00",
+  "checkedAt": "2026-12-10T22:33:15.477598+00:00",
+  "newestPublishedAt": "2026-12-10T22:29:27+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "b15ca1f5056521d291e3",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "أمان وسياسات",
+      "title": "كيف طورت Jamf مساعدًا قائمًا على الذكاء الاصطناعي الفاعل باستخدام Amazon Bedrock AgentCore",
+      "titleOriginal": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "policy",
+      "importance": 88,
+      "summary": "أنشأت Jamf مساعدًا للذكاء الاصطناعي الوكيل للإنتاج على AWS يتيح لمسؤولي تكنولوجيا المعلومات الاستعلام عن أسطول أجهزة Apple الخاصة بهم بلغة طبيعية. يشرح هذا المنشور كيفية قيام Jamf بإنشاء",
+      "summaryOriginal": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the multi-tenant security and observability behind it.",
+      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T22:29:27+00:00"
+    },
     {
       "id": "c30b3fa54ed2ec3fbc98",
       "company": "Amazon",
@@ -735,35 +761,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-08T18:00:00+00:00"
-    },
-    {
-      "id": "47a9f5b5cce4733a6a10",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "إطلاق أو تحديث",
-      "title": "مستجد جديد من NVIDIA",
-      "titleOriginal": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-      "dateLabel": "8 ديسمبر 2026",
-      "dateISO": "2026-12-08",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت NVIDIA عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-08T16:12:03+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-10T19:43:23.069083+00:00",
-  "lastFastCheckAt": "2026-12-10T22:28:21.344227+00:00"
+  "lastFastCheckAt": "2026-12-10T22:33:15.477598+00:00"
 }
