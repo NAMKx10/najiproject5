@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T15:03:17.176121+00:00",
-  "checkedAt": "2026-12-10T15:03:17.176121+00:00",
-  "newestPublishedAt": "2026-12-10T14:00:00+00:00",
+  "updatedAt": "2026-12-10T15:08:29.535936+00:00",
+  "checkedAt": "2026-12-10T15:08:29.535936+00:00",
+  "newestPublishedAt": "2026-12-10T15:05:52+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "650a9095fdff209c5838",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "تدريب Olmo التالي باستخدام وحدات المعالجة الخاصة (TPUs) من Google Cloud",
+      "titleOriginal": "Training the next Olmo with Google Cloud TPUs",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Training the next Olmo with Google Cloud TPUs",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T15:05:52+00:00"
+    },
     {
       "id": "3896a73a7fb6ac848414",
       "company": "OpenAI",
@@ -715,30 +741,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Cohere Cohere Transcribe 2: Open-Weight Speech Recognition | Cohere"
-    },
-    {
-      "id": "19239cdfb57d9a785265",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "محولات حزام الأمان للجميع، الآن!",
-      "titleOriginal": "Harness Adapters for All, Now!",
-      "dateLabel": "7 ديسمبر 2026",
-      "dateISO": "2026-12-07",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/harness-adapters-for-all",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Harness Adapters for All, Now!"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-10T04:09:59.713761+00:00",
-  "lastFastCheckAt": "2026-12-10T15:03:17.176121+00:00"
+  "lastFastCheckAt": "2026-12-10T15:08:29.535936+00:00"
 }
