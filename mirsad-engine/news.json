@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T20:11:18.025435+00:00",
-  "checkedAt": "2026-12-10T20:11:18.025435+00:00",
-  "newestPublishedAt": "2026-12-10T19:15:09+00:00",
+  "updatedAt": "2026-12-10T20:16:20.395233+00:00",
+  "checkedAt": "2026-12-10T20:16:20.395233+00:00",
+  "newestPublishedAt": "2026-12-10T20:12:17+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "719d0f855d6a9d519d31",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "كيف قامت Databox بدمج التخصيص في Genie باستخدام ذاكرة AgentCore من Amazon Bedrock",
+      "titleOriginal": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "models",
+      "importance": 92,
+      "summary": "منحت داتابوكس (Databox) لجيني (Genie)، محللها بالذكاء الاصطناعي، ذاكرة طويلة الأجل باستخدام ذاكرة AgentCore من أمازون بيدروك (Amazon Bedrock)، بحيث تحمل سياق كل مستخدم من محادثة إلى أخرى. اكتشف لماذا",
+      "summaryOriginal": "Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user's context from one conversation to the next. See why a small team chose a managed memory service, how Genie loads memory before each turn, and the results after launching to every user.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T20:12:17+00:00"
+    },
     {
       "id": "e171d688b457e4c36102",
       "company": "Hugging Face",
@@ -700,30 +726,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Perplexity builds and secures AI search with Codex and Daybreak"
-    },
-    {
-      "id": "f7ef608cc53fc4d4fd12",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "توسّع Millennium نطاق الوصول إلى نماذج OpenAI وخبراتها",
-      "titleOriginal": "Millennium expands access to OpenAI models and expertise",
-      "dateLabel": "8 ديسمبر 2026",
-      "dateISO": "2026-12-08",
-      "category": "models",
-      "importance": 92,
-      "summary": "تعمل ميلينيوم على توسيع نطاق الوصول إلى ChatGPT وCodex بموجب اتفاقية متعددة السنوات. سيواصل مهندسو OpenAI العمل مع فرق شركة الاستثمار.",
-      "summaryOriginal": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/millennium-expands-openai-access",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Millennium expands access to OpenAI models and expertise"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-10T19:43:23.069083+00:00",
-  "lastFastCheckAt": "2026-12-10T20:11:18.025435+00:00"
+  "lastFastCheckAt": "2026-12-10T20:16:20.395233+00:00"
 }
