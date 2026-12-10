@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T20:36:37.904764+00:00",
-  "checkedAt": "2026-12-10T20:36:37.904764+00:00",
+  "updatedAt": "2026-12-10T20:41:35.767278+00:00",
+  "checkedAt": "2026-12-10T20:41:35.767278+00:00",
   "newestPublishedAt": "2026-12-10T20:12:17+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -581,6 +581,32 @@
       "searchAliases": "Hugging Face Can Your Agent's Memory Find the Answer? Introducing recall-eval"
     },
     {
+      "id": "e6ff3b680adb99bafe30",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "مستجد تقني",
+      "title": "توسيع نطاق الاستجابة المنسقة للثغرات الأمنية الحرجة",
+      "titleOriginal": "Scaling a coordinated response to critical vulnerabilities",
+      "dateLabel": "8 ديسمبر 2026",
+      "dateISO": "2026-12-08",
+      "category": "tools",
+      "importance": 78,
+      "summary": "تعرّف على كيفية استخدام OpenAI لـ Codex لتنسيق الاستجابة للثغرات الأمنية وتقييم المخاطر عبر منتجات البرامج واختبار وسائل الحماية قبل توفر التصحيحات.",
+      "summaryOriginal": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/vulnerability-response-with-ai",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Scaling a coordinated response to critical vulnerabilities",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-08T18:00:00+00:00"
+    },
+    {
       "id": "47a9f5b5cce4733a6a10",
       "company": "NVIDIA",
       "logoText": "NV",
@@ -725,30 +751,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon Get transcripts in seconds with the new Amazon Transcribe synchronous API"
-    },
-    {
-      "id": "2db88981cb60911be8d3",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "كيف تقوم CentralSquare ببناء البرامج واختبارها باستخدام التطوير القائم على الذكاء الاصطناعي",
-      "titleOriginal": "How CentralSquare builds and tests software with AI-driven development",
-      "dateLabel": "8 ديسمبر 2026",
-      "dateISO": "2026-12-08",
-      "category": "models",
-      "importance": 92,
-      "summary": "طبقت CentralSquare Technologies دورة حياة التطوير القائمة على الذكاء الاصطناعي عبر خمس ورش عمل عملية من AWS، باستخدام Kiro وClaude Code مع نماذج Anthropic Claude على Amazon.",
-      "summaryOriginal": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon How CentralSquare builds and tests software with AI-driven development"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-10T19:43:23.069083+00:00",
-  "lastFastCheckAt": "2026-12-10T20:36:37.904764+00:00"
+  "lastFastCheckAt": "2026-12-10T20:41:35.767278+00:00"
 }
