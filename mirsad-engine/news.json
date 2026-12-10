@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T20:51:44.063729+00:00",
-  "checkedAt": "2026-12-10T20:51:44.063729+00:00",
+  "updatedAt": "2026-12-10T20:57:00.935592+00:00",
+  "checkedAt": "2026-12-10T20:57:00.935592+00:00",
   "newestPublishedAt": "2026-12-10T20:12:17+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -117,6 +117,58 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-10T20:12:17+00:00"
+    },
+    {
+      "id": "c48f690cdf53174c58dc",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "أمان وسياسات",
+      "title": "معلومات إضافية عن الخصوصية للمستخدمين الأستراليين",
+      "titleOriginal": "Additional privacy information for Australian users",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "policy",
+      "importance": 88,
+      "summary": "تعرّف على المعلومات الشخصية التي قد تستخدمها برامج الكمبيوتر الخاصة بشركة OpenAI لإدارة الحسابات وتخصيص الخدمات للمستخدمين الأستراليين.",
+      "summaryOriginal": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
+      "source": "https://openai.com/policies/au-privacy-information",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Additional privacy information for Australian users",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T12:00:00+00:00"
+    },
+    {
+      "id": "9d609910e924e38704c3",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "إعادة بناء التركيبات الجزيئية باستخدام الذكاء الاصطناعي",
+      "titleOriginal": "Reconstructing molecular structures with AI",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "models",
+      "importance": 92,
+      "summary": "قامت OpenAI وLigo Biosciences ببناء CryoAnalysisBench لاختبار الذكاء الاصطناعي في 100 مهمة من مهام المجهر الإلكتروني البارد. طابق GPT-6.2 Astra نتائج الخبراء في بعض البنى الجزيئية الأبسط.",
+      "summaryOriginal": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Reconstructing molecular structures with AI",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T08:00:00+00:00"
     },
     {
       "id": "e171d688b457e4c36102",
@@ -709,51 +761,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-08T05:00:00+00:00"
-    },
-    {
-      "id": "9067040b50cfe5d5aaf2",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "مسار أوديسي نحو استنتاج نموذج العالم في الوقت الفعلي على Amazon EC2 P6-B200",
-      "titleOriginal": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
-      "dateLabel": "8 ديسمبر 2026",
-      "dateISO": "2026-12-08",
-      "category": "models",
-      "importance": 92,
-      "summary": "تتطلب النماذج العالمية الاستدلال في الوقت الفعلي، مما يجعل زمن الاستجابة قيدًا على المنتج. تعرّف على كيفية سدّ Odyssey، بالتعاون مع AWS Forward Deployed Engineering، للفجوة في الأداء",
-      "summaryOriginal": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200"
-    },
-    {
-      "id": "20cfd051314a3572bd52",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "مستجد تقني",
-      "title": "احصل على نصوص في ثوانٍ مع واجهة برمجة التطبيقات (API) المتزامنة الجديدة من Amazon Transcribe",
-      "titleOriginal": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
-      "dateLabel": "8 ديسمبر 2026",
-      "dateISO": "2026-12-08",
-      "category": "tools",
-      "importance": 78,
-      "summary": "تقدم Amazon Transcribe الآن واجهة برمجة تطبيقات (API) للنسخ المتزامن، وهي TranscribeAudio. أرسل ملف صوتي كاملًا في طلب واحد واحصل على النص الكامل في استجابة واحدة",
-      "summaryOriginal": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Get transcripts in seconds with the new Amazon Transcribe synchronous API"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-10T19:43:23.069083+00:00",
-  "lastFastCheckAt": "2026-12-10T20:51:44.063729+00:00"
+  "lastFastCheckAt": "2026-12-10T20:57:00.935592+00:00"
 }
