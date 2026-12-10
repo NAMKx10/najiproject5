@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T16:49:49.794638+00:00",
-  "checkedAt": "2026-12-10T16:49:49.794638+00:00",
-  "newestPublishedAt": "2026-12-10T15:05:52+00:00",
+  "updatedAt": "2026-12-10T16:54:50.234005+00:00",
+  "checkedAt": "2026-12-10T16:54:50.234005+00:00",
+  "newestPublishedAt": "2026-12-10T16:52:43+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "5fd0dcfba5511cd754c7",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "كيف تبني GUESS إطلالات قابلة للشراء باستخدام Amazon Bedrock",
+      "titleOriginal": "How GUESS builds shoppable looks with Amazon Bedrock",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أنشأت GUESS مساعدًا افتراضيًا للتصميم على Amazon Bedrock يحول الطلبات المفتوحة مثل \"زي لموعد ليلي متألق\" إلى إطلالات كاملة يمكن التسوق منها",
+      "summaryOriginal": "GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like \"a date night outfit that sparkles\" into complete, shoppable looks from its live catalog. This post describes the architecture: an inspectable JSON search plan, hybrid retrieval with progressive fallback, and validation of the selected products.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon How GUESS builds shoppable looks with Amazon Bedrock",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T16:52:43+00:00"
+    },
     {
       "id": "650a9095fdff209c5838",
       "company": "Hugging Face",
@@ -750,35 +776,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-07T21:20:42+00:00"
-    },
-    {
-      "id": "707cbf0cdda33e5a4367",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "البحث عالي الأداء عن المستندات والصور باستخدام ذاكرة تخزين مؤقت متعددة المستويات مع Amazon Bedrock AgentCore وAmazon ElastiCache",
-      "titleOriginal": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
-      "dateLabel": "7 ديسمبر 2026",
-      "dateISO": "2026-12-07",
-      "category": "models",
-      "importance": 92,
-      "summary": "تعيد وكالات المستندات الحوارية تنزيل نماذج الرؤية وإعادة استخراجها وإعادة استدعائها عند كل سؤال متابعة، حتى عندما لا يكون المستند قد تغير. يبني هذا المنشور",
-      "summaryOriginal": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-up turn from cache at sub-millisecond latency.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-07T17:08:31+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-10T04:09:59.713761+00:00",
-  "lastFastCheckAt": "2026-12-10T16:49:49.794638+00:00"
+  "lastFastCheckAt": "2026-12-10T16:54:50.234005+00:00"
 }
