@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T15:33:48.499962+00:00",
-  "checkedAt": "2026-12-10T15:33:48.499962+00:00",
+  "updatedAt": "2026-12-10T15:38:50.943991+00:00",
+  "checkedAt": "2026-12-10T15:38:50.943991+00:00",
   "newestPublishedAt": "2026-12-10T15:05:52+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -648,6 +648,32 @@
       "searchAliases": "Hugging Face Post-quantum SSH on the Hub"
     },
     {
+      "id": "317b3958f9864f49834d",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "كيف أنشأ بنك الكومنولث الأسترالي تتبع البيانات الفعال",
+      "titleOriginal": "How Commonwealth Bank of Australia built agentic data lineage",
+      "dateLabel": "7 ديسمبر 2026",
+      "dateISO": "2026-12-07",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أنشأ بنك الكومنولث الأسترالي ومركز AWS للابتكار في مجال الذكاء الاصطناعي التوليدي CommDataIQ، وهو تطبيق لتتبع البيانات بواسطة الوكلاء على Amazon Bedrock AgentCore وAmazon Ne",
+      "summaryOriginal": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon How Commonwealth Bank of Australia built agentic data lineage",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-07T16:45:13+00:00"
+    },
+    {
       "id": "faf89f70fdf05a88eadf",
       "company": "NVIDIA",
       "logoText": "NV",
@@ -730,30 +756,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache"
-    },
-    {
-      "id": "35be67734d01ad1a78e0",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "مستجد تقني",
-      "title": "توحيد المصادقة متعددة الخدمات لوكلاء الذكاء الاصطناعي باستخدام AgentCore Gateway",
-      "titleOriginal": "Unify multi-service authentication for AI agents with AgentCore Gateway",
-      "dateLabel": "7 ديسمبر 2026",
-      "dateISO": "2026-12-07",
-      "category": "tools",
-      "importance": 78,
-      "summary": "إذا قمت بإنشاء وكلاء ذكاء اصطناعي يصلون إلى خدمات خلفية متعددة، فستتعامل مع بيانات اعتماد مختلفة لكل منها. تعمل بوابة Amazon Bedrock AgentCore على توحيدها خلف بوابة واحدة",
-      "summaryOriginal": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Unify multi-service authentication for AI agents with AgentCore Gateway"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-10T04:09:59.713761+00:00",
-  "lastFastCheckAt": "2026-12-10T15:33:48.499962+00:00"
+  "lastFastCheckAt": "2026-12-10T15:38:50.943991+00:00"
 }
