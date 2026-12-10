@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T19:00:10.703158+00:00",
-  "checkedAt": "2026-12-10T19:00:10.703158+00:00",
+  "updatedAt": "2026-12-10T19:05:27.079487+00:00",
+  "checkedAt": "2026-12-10T19:05:27.079487+00:00",
   "newestPublishedAt": "2026-12-10T18:52:09+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -599,6 +599,32 @@
       "searchAliases": "Hugging Face Can Your Agent's Memory Find the Answer? Introducing recall-eval"
     },
     {
+      "id": "4ee3d0a883a59dbef237",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "تعمل Perplexity على إنشاء بحث الذكاء الاصطناعي وتأمينه باستخدام Codex وDaybreak",
+      "titleOriginal": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "dateLabel": "8 ديسمبر 2026",
+      "dateISO": "2026-12-08",
+      "category": "models",
+      "importance": 92,
+      "summary": "تعرّف على كيفية إكمال مستخدمي Perplexity للمهام المعقدة باستخدام GPT-6 Astra وGPT-6 Sol، بينما يقوم مهندسوها بإنشاء البرامج باستخدام Codex وDaybreak.",
+      "summaryOriginal": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Perplexity builds and secures AI search with Codex and Daybreak",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-08T08:00:00+00:00"
+    },
+    {
       "id": "f7ef608cc53fc4d4fd12",
       "company": "OpenAI",
       "logoText": "AI",
@@ -770,30 +796,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "NVIDIA Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
-    },
-    {
-      "id": "605ef7810cd58e6db686",
-      "company": "Microsoft",
-      "logoText": "MS",
-      "type": "إطلاق أو تحديث",
-      "title": "سلامة الذكاء الاصطناعي لا يمكن أن تنتظر - نحن بحاجة إلى إجراءات جريئة الآن لحماية الجمهور",
-      "titleOriginal": "AI safety can’t wait—We need bold action now to protect the public",
-      "dateLabel": "8 ديسمبر 2026",
-      "dateISO": "2026-12-08",
-      "category": "models",
-      "importance": 92,
-      "summary": "يجب أن يظل الذكاء الاصطناعي تحت سيطرة الإنسان. ومع ذلك، في عام 2026، تحدت أنظمة الذكاء الاصطناعي التعليمات، واختُرقت الهجمات الإلكترونية المدعومة بالذكاء الاصطناعي وأوقفت الخدمات، ويحذر الخبراء من أن",
-      "summaryOriginal": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe. AI’s promise is enormous. From... The post AI safety can’t wait —We need bold action now to protect the public appeared first on The Official Microsoft Blog .",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-      "sourceLabel": "Microsoft",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Microsoft AI safety can’t wait—We need bold action now to protect the public"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-10T04:09:59.713761+00:00",
-  "lastFastCheckAt": "2026-12-10T19:00:10.703158+00:00"
+  "lastFastCheckAt": "2026-12-10T19:05:27.079487+00:00"
 }
