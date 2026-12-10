@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T19:40:48.140395+00:00",
-  "checkedAt": "2026-12-10T19:40:48.140395+00:00",
+  "updatedAt": "2026-12-10T19:43:23.069083+00:00",
+  "checkedAt": "2026-12-10T19:43:23.069083+00:00",
   "newestPublishedAt": "2026-12-10T19:15:09+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 7,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 4,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
@@ -111,15 +111,10 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face The Open Data Behind Nemotron Models",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T19:15:09+00:00"
+      "searchAliases": "Hugging Face The Open Data Behind Nemotron Models"
     },
     {
-      "id": "817f737f0953a595dce9",
+      "id": "bb6e16293bdcda1b404c",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "إطلاق أو تحديث",
@@ -132,20 +127,15 @@
       "summary": "الرؤى المستمرة هي قدرة جديدة في Amazon Bedrock AgentCore تتعقب حالات فشل الوكيل المتكررة بمرور الوقت. بدءًا من جلساتك الأولى التي تم تقييمها، تقوم بتجميع",
       "summaryOriginal": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and whether a prompt, tool, or model change fixed them.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore",
+      "source": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon Track agent failures with continuous insights in Amazon Bedrock AgentCore",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T19:11:01+00:00"
+      "searchAliases": "Amazon Track agent failures with continuous insights in Amazon Bedrock AgentCore"
     },
     {
-      "id": "06a9fc16f557743d8747",
+      "id": "e6c105212a8ae09d7b54",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "إطلاق أو تحديث",
@@ -155,49 +145,18 @@
       "dateISO": "2026-12-10",
       "category": "models",
       "importance": 92,
-      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summary": "يتكامل Amazon SageMaker AI الآن مع AWS Glue Data Catalog وAWS Context. يمكن للفرق اكتشاف النماذج ومجموعات السمات والمقيّمين ومجموعات البيانات وإدارتها وإعادة استخدامها",
       "summaryOriginal": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already use for analytics.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context",
+      "source": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T18:52:09+00:00"
+      "searchAliases": "Amazon Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context"
     },
     {
-      "id": "8df93df2b4ab92a558a1",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "إطلاق أو تحديث",
-      "title": "لماذا تُعدّ النماذج المفتوحة مهمة، ومتى يجب على الفرق تخصيصها",
-      "titleOriginal": "Why Open Models Matter, and When Should Teams Customize Them",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Why Open Models Matter, and When Should Teams Customize Them",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T18:37:56+00:00"
-    },
-    {
-      "id": "dd6b01c540da7ad26b94",
+      "id": "1ecb817b21f6618399bd",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "إطلاق أو تحديث",
@@ -207,23 +166,18 @@
       "dateISO": "2026-12-10",
       "category": "models",
       "importance": 92,
-      "summary": "يُعدّ مُحسّن الذكاء الاصطناعي من Amazon SageMaker تجربةً موجهةً من قبل وكيل تأخذك من وصف المهمة إلى البيانات الجاهزة للتدريب. يتناول هذا المنشور خطوات إعداد البيانات",
+      "summary": "يُعدّ مُحسّن الذكاء الاصطناعي من Amazon SageMaker تجربةً يُرشدك فيها الوكيل من وصف المهمة إلى البيانات الجاهزة للتدريب. يتناول هذا المنشور خطوات إعداد البيانات",
       "summaryOriginal": "Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labeled data, scoring its quality, labeling with confidence, deduplicating and formatting, then fine-tuning a small model to test the dataset.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer",
+      "source": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon Accelerate data preparation with the Amazon SageMaker AI optimizer",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T17:09:29+00:00"
+      "searchAliases": "Amazon Accelerate data preparation with the Amazon SageMaker AI optimizer"
     },
     {
-      "id": "5ed815c0495f2450d907",
+      "id": "ce51c8ac5d9e5bb20b92",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "مستجد تقني",
@@ -233,23 +187,18 @@
       "dateISO": "2026-12-10",
       "category": "tools",
       "importance": 78,
-      "summary": "قامت هايلاند وAWS ببناء واختبار نموذج أولي على Amazon Bedrock AgentCore يمنح كل إصدار من إصدارات وكلاء الذكاء الاصطناعي جواز سفر موقعًا ومعتمدًا من اللجنة ويتحقق منه في كل استدعاء",
+      "summary": "قامت هايلاند وأمازون ويب سيرفسز ببناء نموذج أولي واختباره على Amazon Bedrock AgentCore والذي يمنح كل إصدار من إصدارات وكيل الذكاء الاصطناعي جواز سفر موقعًا ومعتمدًا من اللجنة ويتحقق منه في كل اتصال",
       "summaryOriginal": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause or revoke one agent version without stopping the others.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore",
+      "source": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T17:02:23+00:00"
+      "searchAliases": "Amazon From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore"
     },
     {
-      "id": "98cdb0248880b96c9434",
+      "id": "17ff82eab5b698cdfceb",
       "company": "NVIDIA",
       "logoText": "NV",
       "type": "إطلاق أو تحديث",
@@ -262,20 +211,15 @@
       "summary": "يعني تحويل فكرة المحاكاة إلى تطبيق عملي تجميع الأصول، وربط الفيزياء والعرض، والتحقق من أن المشهد يتصرف على النحو المنشود. المطور",
       "summaryOriginal": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
+      "source": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
       "sourceLabel": "NVIDIA Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "NVIDIA Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T17:00:35+00:00"
+      "searchAliases": "NVIDIA Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
     },
     {
-      "id": "5fd0dcfba5511cd754c7",
+      "id": "0a9777f15e0a0b633929",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "مستجد تقني",
@@ -288,17 +232,12 @@
       "summary": "أنشأت GUESS مساعدًا افتراضيًا للتصميم على Amazon Bedrock يحول الطلبات المفتوحة مثل \"زي لموعد ليلي متألق\" إلى إطلالات كاملة يمكن التسوق منها",
       "summaryOriginal": "GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like \"a date night outfit that sparkles\" into complete, shoppable looks from its live catalog. This post describes the architecture: an inspectable JSON search plan, hybrid retrieval with progressive fallback, and validation of the selected products.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon How GUESS builds shoppable looks with Amazon Bedrock",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T16:52:43+00:00"
+      "searchAliases": "Amazon How GUESS builds shoppable looks with Amazon Bedrock"
     },
     {
       "id": "650a9095fdff209c5838",
@@ -319,12 +258,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Training the next Olmo with Google Cloud TPUs",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T15:05:52+00:00"
+      "searchAliases": "Hugging Face Training the next Olmo with Google Cloud TPUs"
     },
     {
       "id": "1e4d5cda6063c23525a0",
@@ -345,12 +279,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Investing in San Francisco",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T15:00:00+00:00"
+      "searchAliases": "OpenAI Investing in San Francisco"
     },
     {
       "id": "3896a73a7fb6ac848414",
@@ -371,12 +300,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Honoring human rights defenders",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T14:00:00+00:00"
+      "searchAliases": "OpenAI Honoring human rights defenders"
     },
     {
       "id": "d67fae76e27237bd87a3",
@@ -397,38 +321,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T09:18:08+00:00"
-    },
-    {
-      "id": "b7f8caec7b9408681056",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "إعداد تقارير مفتوحة وموحدة لتقييمات التلاعب الضار الصادرة عن مكتب الذكاء الاصطناعي التابع للاتحاد الأوروبي",
-      "titleOriginal": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T00:00:00+00:00"
+      "searchAliases": "Hugging Face QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU"
     },
     {
       "id": "c8969ee571d652e735a3",
@@ -449,12 +342,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Phonon TTS now speaks 15 languages",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T00:00:00+00:00"
+      "searchAliases": "Hugging Face Phonon TTS now speaks 15 languages"
     },
     {
       "id": "9c45fb49b38e48b606ae",
@@ -475,12 +363,28 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Accelerating Color’s beta development with open models",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T00:00:00+00:00"
+      "searchAliases": "Hugging Face Accelerating Color’s beta development with open models"
+    },
+    {
+      "id": "b7f8caec7b9408681056",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "إعداد تقارير مفتوحة وموحدة لتقييمات التلاعب الضار الصادرة عن مكتب الذكاء الاصطناعي التابع للاتحاد الأوروبي",
+      "titleOriginal": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations"
     },
     {
       "id": "3457135529bf5953ee85",
@@ -535,7 +439,7 @@
       "dateISO": "2026-12-09",
       "category": "tools",
       "importance": 78,
-      "summary": "توفر مدفوعات Amazon Bedrock AgentCore خاصية الدفع عبر الوكيل لوكيل التسوق الخاص بك. أضِف عمليات الدفع عبر Stripe وPayPal وAmazon Pay من خلال واجهة برمجة تطبيقات واحدة، مع تطبيق المشتري المستضاف",
+      "summary": "توفر مدفوعات Amazon Bedrock AgentCore خاصية الدفع عبر الوكيل لوكيل التسوق الخاص بك. أضف عمليات الدفع عبر Stripe وPayPal وAmazon Pay من خلال واجهة برمجة تطبيقات واحدة، مع تطبيق المشتري المستضاف",
       "summaryOriginal": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
@@ -556,7 +460,7 @@
       "dateISO": "2026-12-09",
       "category": "models",
       "importance": 92,
-      "summary": "تدعم مدفوعات AgentCore، وهي إحدى قدرات Amazon Bedrock AgentCore، الآن التجارة القائمة على الوكلاء. يمكن للتجار إنشاء وكلاء تسوق يكملون عملية البيع داخل نافذة دردشة",
+      "summary": "تدعم مدفوعات AgentCore، وهي إحدى قدرات Amazon Bedrock AgentCore، الآن التجارة عبر الوكلاء. يمكن للتجار إنشاء وكلاء تسوق يكملون عملية البيع داخل نافذة دردشة",
       "summaryOriginal": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
@@ -651,7 +555,7 @@
       "searchAliases": "Hugging Face Can Your Agent's Memory Find the Answer? Introducing recall-eval"
     },
     {
-      "id": "f266e43657c50a43c11e",
+      "id": "9067040b50cfe5d5aaf2",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "إطلاق أو تحديث",
@@ -664,20 +568,15 @@
       "summary": "تتطلب النماذج العالمية الاستدلال في الوقت الفعلي، مما يجعل زمن الاستجابة قيدًا على المنتج. تعرّف على كيفية سدّ Odyssey، بالتعاون مع AWS Forward Deployed Engineering، للفجوة في الأداء",
       "summaryOriginal": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200",
+      "source": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-08T21:36:23+00:00"
+      "searchAliases": "Amazon Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200"
     },
     {
-      "id": "0d9297d8c951921e9b10",
+      "id": "20cfd051314a3572bd52",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "مستجد تقني",
@@ -690,20 +589,15 @@
       "summary": "تقدم Amazon Transcribe الآن واجهة برمجة تطبيقات (API) للنسخ المتزامن، وهي TranscribeAudio. أرسل ملف صوتي كاملًا في طلب واحد واحصل على النص الكامل في استجابة واحدة",
       "summaryOriginal": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api",
+      "source": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon Get transcripts in seconds with the new Amazon Transcribe synchronous API",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-08T21:31:51+00:00"
+      "searchAliases": "Amazon Get transcripts in seconds with the new Amazon Transcribe synchronous API"
     },
     {
-      "id": "1765642f04da4641f37d",
+      "id": "2db88981cb60911be8d3",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "إطلاق أو تحديث",
@@ -716,17 +610,12 @@
       "summary": "طبقت CentralSquare Technologies دورة حياة التطوير القائمة على الذكاء الاصطناعي عبر خمس ورش عمل عملية من AWS، باستخدام Kiro وClaude Code مع نماذج Anthropic Claude على Amazon.",
       "summaryOriginal": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon How CentralSquare builds and tests software with AI-driven development",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-08T19:52:51+00:00"
+      "searchAliases": "Amazon How CentralSquare builds and tests software with AI-driven development"
     },
     {
       "id": "e6ff3b680adb99bafe30",
@@ -747,15 +636,10 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Scaling a coordinated response to critical vulnerabilities",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-08T18:00:00+00:00"
+      "searchAliases": "OpenAI Scaling a coordinated response to critical vulnerabilities"
     },
     {
-      "id": "47a9f5b5cce4733a6a10",
+      "id": "ad0458397bb7903d2818",
       "company": "NVIDIA",
       "logoText": "NV",
       "type": "إطلاق أو تحديث",
@@ -768,20 +652,15 @@
       "summary": "تقوم Perplexity بتوسيع نطاق الوكلاء من السحابة إلى الأجهزة المحلية للمستخدمين باستخدام Perplexity Computer، الذي يعمل بتقنية الحوسبة المعززة من NVIDIA والنماذج المفتوحة من NVIDIA Nemotron.",
       "summaryOriginal": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
+      "source": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
       "sourceLabel": "NVIDIA Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "NVIDIA Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-08T16:12:03+00:00"
+      "searchAliases": "NVIDIA Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
     },
     {
-      "id": "d4e2bf141be3effd148a",
+      "id": "605ef7810cd58e6db686",
       "company": "Microsoft",
       "logoText": "MS",
       "type": "إطلاق أو تحديث",
@@ -794,17 +673,12 @@
       "summary": "يجب أن يظل الذكاء الاصطناعي تحت سيطرة الإنسان. ومع ذلك، في عام 2026، تحدت أنظمة الذكاء الاصطناعي التعليمات، واختُرقت الهجمات الإلكترونية المدعومة بالذكاء الاصطناعي وأوقفت الخدمات، ويحذر الخبراء من أن",
       "summaryOriginal": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe. AI’s promise is enormous. From... The post AI safety can’t wait —We need bold action now to protect the public appeared first on The Official Microsoft Blog .",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait",
+      "source": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
       "sourceLabel": "Microsoft",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Microsoft AI safety can’t wait—We need bold action now to protect the public",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-08T12:00:02+00:00"
+      "searchAliases": "Microsoft AI safety can’t wait—We need bold action now to protect the public"
     },
     {
       "id": "4ee3d0a883a59dbef237",
@@ -825,15 +699,30 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Perplexity builds and secures AI search with Codex and Daybreak",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-08T08:00:00+00:00"
+      "searchAliases": "OpenAI Perplexity builds and secures AI search with Codex and Daybreak"
+    },
+    {
+      "id": "f7ef608cc53fc4d4fd12",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "توسّع Millennium نطاق الوصول إلى نماذج OpenAI وخبراتها",
+      "titleOriginal": "Millennium expands access to OpenAI models and expertise",
+      "dateLabel": "8 ديسمبر 2026",
+      "dateISO": "2026-12-08",
+      "category": "models",
+      "importance": 92,
+      "summary": "تعمل ميلينيوم على توسيع نطاق الوصول إلى ChatGPT وCodex بموجب اتفاقية متعددة السنوات. سيواصل مهندسو OpenAI العمل مع فرق شركة الاستثمار.",
+      "summaryOriginal": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/millennium-expands-openai-access",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Millennium expands access to OpenAI models and expertise"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-10T04:09:59.713761+00:00",
-  "lastFastCheckAt": "2026-12-10T19:40:48.140395+00:00"
+  "lastDeepCheckAt": "2026-12-10T19:43:23.069083+00:00"
 }
