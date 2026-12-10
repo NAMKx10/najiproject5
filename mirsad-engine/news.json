@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T15:59:00.012489+00:00",
-  "checkedAt": "2026-12-10T15:59:00.012489+00:00",
+  "updatedAt": "2026-12-10T16:04:15.295543+00:00",
+  "checkedAt": "2026-12-10T16:04:15.295543+00:00",
   "newestPublishedAt": "2026-12-10T15:05:52+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -648,6 +648,32 @@
       "searchAliases": "Hugging Face Post-quantum SSH on the Hub"
     },
     {
+      "id": "84d166d08b2327021021",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "مستجد تقني",
+      "title": "يقول موردو NVIDIA إن الصناعة الأمريكية بحاجة إليك",
+      "titleOriginal": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "dateLabel": "7 ديسمبر 2026",
+      "dateISO": "2026-12-07",
+      "category": "tools",
+      "importance": 78,
+      "summary": "في كثير من النواحي، قد تبدو الثورة الصناعية الجديدة الجارية وكأنها شيء من مستقبل بعيد. تُظهر المحاكاة التفصيلية كيفية بناء مصنع وتشغيله قبل",
+      "summaryOriginal": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […]",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-07T23:05:46+00:00"
+    },
+    {
       "id": "b8f89d41af37cb2c64e7",
       "company": "NVIDIA",
       "logoText": "NV",
@@ -750,35 +776,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-07T16:54:18+00:00"
-    },
-    {
-      "id": "317b3958f9864f49834d",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "مستجد تقني",
-      "title": "كيف أنشأ بنك الكومنولث الأسترالي تتبع البيانات الفعال",
-      "titleOriginal": "How Commonwealth Bank of Australia built agentic data lineage",
-      "dateLabel": "7 ديسمبر 2026",
-      "dateISO": "2026-12-07",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أنشأ بنك الكومنولث الأسترالي ومركز AWS للابتكار في مجال الذكاء الاصطناعي التوليدي CommDataIQ، وهو تطبيق لتتبع البيانات بواسطة الوكلاء على Amazon Bedrock AgentCore وAmazon Ne",
-      "summaryOriginal": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon How Commonwealth Bank of Australia built agentic data lineage",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-07T16:45:13+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-10T04:09:59.713761+00:00",
-  "lastFastCheckAt": "2026-12-10T15:59:00.012489+00:00"
+  "lastFastCheckAt": "2026-12-10T16:04:15.295543+00:00"
 }
