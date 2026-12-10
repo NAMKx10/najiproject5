@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T18:50:03.149952+00:00",
-  "checkedAt": "2026-12-10T18:50:03.149952+00:00",
-  "newestPublishedAt": "2026-12-10T18:37:56+00:00",
+  "updatedAt": "2026-12-10T18:55:14.709046+00:00",
+  "checkedAt": "2026-12-10T18:55:14.709046+00:00",
+  "newestPublishedAt": "2026-12-10T18:52:09+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "06a9fc16f557743d8747",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "مستجد جديد من Amazon",
+      "titleOriginal": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already use for analytics.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T18:52:09+00:00"
+    },
     {
       "id": "8df93df2b4ab92a558a1",
       "company": "Hugging Face",
@@ -760,30 +786,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Perplexity builds and secures AI search with Codex and Daybreak"
-    },
-    {
-      "id": "f7ef608cc53fc4d4fd12",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "توسّع Millennium نطاق الوصول إلى نماذج OpenAI وخبراتها",
-      "titleOriginal": "Millennium expands access to OpenAI models and expertise",
-      "dateLabel": "8 ديسمبر 2026",
-      "dateISO": "2026-12-08",
-      "category": "models",
-      "importance": 92,
-      "summary": "تعمل ميلينيوم على توسيع نطاق الوصول إلى ChatGPT وCodex بموجب اتفاقية تمتد لعدة سنوات. سيواصل مهندسو OpenAI العمل مع فرق شركة الاستثمار.",
-      "summaryOriginal": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/millennium-expands-openai-access",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Millennium expands access to OpenAI models and expertise"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-10T04:09:59.713761+00:00",
-  "lastFastCheckAt": "2026-12-10T18:50:03.149952+00:00"
+  "lastFastCheckAt": "2026-12-10T18:55:14.709046+00:00"
 }
