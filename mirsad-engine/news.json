@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T18:34:57.464752+00:00",
-  "checkedAt": "2026-12-10T18:34:57.464752+00:00",
-  "newestPublishedAt": "2026-12-10T17:09:29+00:00",
+  "updatedAt": "2026-12-10T18:39:54.813269+00:00",
+  "checkedAt": "2026-12-10T18:39:54.813269+00:00",
+  "newestPublishedAt": "2026-12-10T18:37:56+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "8df93df2b4ab92a558a1",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "إطلاق أو تحديث",
+      "title": "لماذا تُعدّ النماذج المفتوحة مهمة، ومتى يجب على الفرق تخصيصها",
+      "titleOriginal": "Why Open Models Matter, and When Should Teams Customize Them",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Why Open Models Matter, and When Should Teams Customize Them",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T18:37:56+00:00"
+    },
     {
       "id": "dd6b01c540da7ad26b94",
       "company": "Amazon",
@@ -755,30 +781,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Millennium expands access to OpenAI models and expertise"
-    },
-    {
-      "id": "abeda081bf43d4e44eb7",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "بروتوكول SSH ما بعد الكم على المحور",
-      "titleOriginal": "Post-quantum SSH on the Hub",
-      "dateLabel": "8 ديسمبر 2026",
-      "dateISO": "2026-12-08",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/ssh-post-quantum",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Post-quantum SSH on the Hub"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-10T04:09:59.713761+00:00",
-  "lastFastCheckAt": "2026-12-10T18:34:57.464752+00:00"
+  "lastFastCheckAt": "2026-12-10T18:39:54.813269+00:00"
 }
