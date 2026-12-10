@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-10T15:28:44.900200+00:00",
-  "checkedAt": "2026-12-10T15:28:44.900200+00:00",
+  "updatedAt": "2026-12-10T15:33:48.499962+00:00",
+  "checkedAt": "2026-12-10T15:33:48.499962+00:00",
   "newestPublishedAt": "2026-12-10T15:05:52+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -216,6 +216,32 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "id": "c8969ee571d652e735a3",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "يتحدث نظام تحويل النص إلى كلام (TTS) من Phonon الآن 15 لغة",
+      "titleOriginal": "Phonon TTS now speaks 15 languages",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/phonon-15-languages",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Phonon TTS now speaks 15 languages",
       "collector": "github-fast",
       "collectors": [
         "github-fast"
@@ -725,30 +751,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon Unify multi-service authentication for AI agents with AgentCore Gateway"
-    },
-    {
-      "id": "41d7c4bab083d92c4036",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "مستجد تقني",
-      "title": "مستجد جديد من Amazon",
-      "titleOriginal": "How Commonwealth Bank of Australia built agentic data lineage",
-      "dateLabel": "7 ديسمبر 2026",
-      "dateISO": "2026-12-07",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أنشأ بنك الكومنولث الأسترالي ومركز AWS للابتكار في مجال الذكاء الاصطناعي التوليدي CommDataIQ، وهو تطبيق لتتبع البيانات الوظيفي على Amazon Bedrock AgentCore وAmazon Ne",
-      "summaryOriginal": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon How Commonwealth Bank of Australia built agentic data lineage"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-10T04:09:59.713761+00:00",
-  "lastFastCheckAt": "2026-12-10T15:28:44.900200+00:00"
+  "lastFastCheckAt": "2026-12-10T15:33:48.499962+00:00"
 }
