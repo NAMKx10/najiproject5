@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-11T16:26:40.019835+00:00",
-  "checkedAt": "2026-12-11T16:26:40.019835+00:00",
+  "updatedAt": "2026-12-11T16:31:30.033038+00:00",
+  "checkedAt": "2026-12-11T16:31:30.033038+00:00",
   "newestPublishedAt": "2026-12-11T16:12:47+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -612,6 +612,32 @@
       "searchAliases": "Anthropic Updating the alignment and AI R&D risk assessments from our August Risk Report"
     },
     {
+      "id": "211c544605f00a1420d7",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "الوكلاء الذين يستيقظون: كيف تستمع CUGA وتتصرف وترد",
+      "titleOriginal": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "dateLabel": "9 ديسمبر 2026",
+      "dateISO": "2026-12-09",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-09T17:04:49+00:00"
+    },
+    {
       "id": "b7118c2e7da0c0fafc03",
       "company": "OpenAI",
       "logoText": "AI",
@@ -725,30 +751,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon Enable safe agentic payments through your agent with AgentCore payments"
-    },
-    {
-      "id": "a11d042724fd6178544a",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "تدعم مدفوعات AgentCore الآن التجارة الوكيلة، مع Stripe وPayPal وAmazon Pay",
-      "titleOriginal": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
-      "dateLabel": "9 ديسمبر 2026",
-      "dateISO": "2026-12-09",
-      "category": "models",
-      "importance": 92,
-      "summary": "تدعم مدفوعات AgentCore، وهي إحدى قدرات Amazon Bedrock AgentCore، الآن التجارة القائمة على الوكلاء. يمكن للتجار إنشاء وكلاء تسوق يكملون عملية البيع داخل نافذة دردشة",
-      "summaryOriginal": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-11T09:52:23.232036+00:00",
-  "lastFastCheckAt": "2026-12-11T16:26:40.019835+00:00"
+  "lastFastCheckAt": "2026-12-11T16:31:30.033038+00:00"
 }
