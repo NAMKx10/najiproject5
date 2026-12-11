@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-11T13:11:47.073838+00:00",
-  "checkedAt": "2026-12-11T13:11:47.073838+00:00",
+  "updatedAt": "2026-12-11T13:16:49.911096+00:00",
+  "checkedAt": "2026-12-11T13:16:49.911096+00:00",
   "newestPublishedAt": "2026-12-11T00:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -112,6 +112,32 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "id": "81f46afb418b3e0cf03e",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "المجموعات والأفراد ولوحات الرسائل وArtifactory: متى يكون من المفيد السماح لمجموعة بالتحدث؟",
+      "titleOriginal": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "dateLabel": "11 ديسمبر 2026",
+      "dateISO": "2026-12-11",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/training-swarms-part-2",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "collector": "github-fast",
       "collectors": [
         "github-fast"
@@ -705,30 +731,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI How much water and electricity does AI use?"
-    },
-    {
-      "id": "ecf60f215af7e79eec0f",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "إطلاق أو تحديث",
-      "title": "هل يمكن لذاكرة وكيلك العثور على الإجابة؟ نقدم لكم recall-eval",
-      "titleOriginal": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "dateLabel": "9 ديسمبر 2026",
-      "dateISO": "2026-12-09",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/recall-eval",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Can Your Agent's Memory Find the Answer? Introducing recall-eval"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-11T09:52:23.232036+00:00",
-  "lastFastCheckAt": "2026-12-11T13:11:47.073838+00:00"
+  "lastFastCheckAt": "2026-12-11T13:16:49.911096+00:00"
 }
