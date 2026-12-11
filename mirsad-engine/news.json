@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-11T17:47:59.091705+00:00",
-  "checkedAt": "2026-12-11T17:47:59.091705+00:00",
+  "updatedAt": "2026-12-11T17:52:50.468998+00:00",
+  "checkedAt": "2026-12-11T17:52:50.468998+00:00",
   "newestPublishedAt": "2026-12-11T16:12:47+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -638,6 +638,32 @@
       "searchAliases": "Anthropic Updating the alignment and AI R&D risk assessments from our August Risk Report"
     },
     {
+      "id": "3457135529bf5953ee85",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "إطلاق أو تحديث",
+      "title": "ما يمكنك إنشاؤه في 24 ساعة باستخدام نماذج لغوية صغيرة على جهاز Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "titleOriginal": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "dateLabel": "9 ديسمبر 2026",
+      "dateISO": "2026-12-09",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-09T19:14:53+00:00"
+    },
+    {
       "id": "f8d49b532d0bf381cce9",
       "company": "OpenAI",
       "logoText": "AI",
@@ -740,35 +766,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "id": "a1c215b7c5ec4137ea28",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "ما مقدار المياه والكهرباء الذي يستخدمه الذكاء الاصطناعي؟",
-      "titleOriginal": "How much water and electricity does AI use?",
-      "dateLabel": "9 ديسمبر 2026",
-      "dateISO": "2026-12-09",
-      "category": "models",
-      "importance": 92,
-      "summary": "تقدر الأبحاث الجديدة الطاقة والمياه والانبعاثات المستخدمة للرد على استفسارات ChatGPT وCodex. استكشف النتائج والمنهجية والقيود.",
-      "summaryOriginal": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI How much water and electricity does AI use?",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-09T09:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-11T09:52:23.232036+00:00",
-  "lastFastCheckAt": "2026-12-11T17:47:59.091705+00:00"
+  "lastFastCheckAt": "2026-12-11T17:52:50.468998+00:00"
 }
