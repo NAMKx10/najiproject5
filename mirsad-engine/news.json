@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-11T16:16:19.688001+00:00",
-  "checkedAt": "2026-12-11T16:16:19.688001+00:00",
+  "updatedAt": "2026-12-11T16:21:25.840783+00:00",
+  "checkedAt": "2026-12-11T16:21:25.840783+00:00",
   "newestPublishedAt": "2026-12-11T16:12:47+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -612,6 +612,32 @@
       "searchAliases": "Anthropic Updating the alignment and AI R&D risk assessments from our August Risk Report"
     },
     {
+      "id": "a1c215b7c5ec4137ea28",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "ما مقدار المياه والكهرباء الذي يستخدمه الذكاء الاصطناعي؟",
+      "titleOriginal": "How much water and electricity does AI use?",
+      "dateLabel": "9 ديسمبر 2026",
+      "dateISO": "2026-12-09",
+      "category": "models",
+      "importance": 92,
+      "summary": "تقدر الأبحاث الجديدة الطاقة والمياه والانبعاثات المستخدمة للرد على استفسارات ChatGPT وCodex. استكشف النتائج والمنهجية والقيود.",
+      "summaryOriginal": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI How much water and electricity does AI use?",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-09T09:00:00+00:00"
+    },
+    {
       "id": "3457135529bf5953ee85",
       "company": "Hugging Face",
       "logoText": "HF",
@@ -715,30 +741,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Agents That Wake Up: How CUGA Listens, Acts and Reports Back"
-    },
-    {
-      "id": "b7118c2e7da0c0fafc03",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "بحث",
-      "title": "كيف تعيد مازدا وأوبن إيه آي التفكير في تصميم السيارات مع أسترا",
-      "titleOriginal": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "dateLabel": "9 ديسمبر 2026",
-      "dateISO": "2026-12-09",
-      "category": "research",
-      "importance": 86,
-      "summary": "تستكشف مازدا وأوبن إيه آي وكلاء الذكاء الاصطناعي لتصميم السيارات، باستخدام المحاكاة لاختبار مكونات التصادم وتحسين الديناميكا الهوائية وإثراء الأبحاث المستقبلية.",
-      "summaryOriginal": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI How Mazda and OpenAI are rethinking automotive design with Astra"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-11T09:52:23.232036+00:00",
-  "lastFastCheckAt": "2026-12-11T16:16:19.688001+00:00"
+  "lastFastCheckAt": "2026-12-11T16:21:25.840783+00:00"
 }
