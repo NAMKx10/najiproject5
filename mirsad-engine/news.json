@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-11T17:32:26.343609+00:00",
-  "checkedAt": "2026-12-11T17:32:26.343609+00:00",
+  "updatedAt": "2026-12-11T17:37:31.219311+00:00",
+  "checkedAt": "2026-12-11T17:37:31.219311+00:00",
   "newestPublishedAt": "2026-12-11T16:12:47+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -164,6 +164,32 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "id": "35c2c3f218fa53572894",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "كيف استخدمت Mozilla GPT-6 Cyber للعثور على 146 خطأ في Firefox",
+      "titleOriginal": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "dateLabel": "11 ديسمبر 2026",
+      "dateISO": "2026-12-11",
+      "category": "models",
+      "importance": 92,
+      "summary": "أبلغت Mozilla عن اكتشاف 146 خطأ في فايرفوكس خلال حوالي ثلاثة أسابيع من الاختبار باستخدام GPT-6 Cyber. يقوم مهندسو المتصفح بتقييم النتائج ومراجعة الإصلاحات قبل أن تصل إلينا",
+      "summaryOriginal": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "collector": "github-fast",
       "collectors": [
         "github-fast"
@@ -730,30 +756,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
-    },
-    {
-      "id": "b9b6aaff51512550b68a",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "مستجد تقني",
-      "title": "تمكين المدفوعات الآمنة عبر الوكيل من خلال مدفوعات AgentCore",
-      "titleOriginal": "Enable safe agentic payments through your agent with AgentCore payments",
-      "dateLabel": "9 ديسمبر 2026",
-      "dateISO": "2026-12-09",
-      "category": "tools",
-      "importance": 78,
-      "summary": "توفر مدفوعات Amazon Bedrock AgentCore إمكانية الدفع من خلال الوكيل لوكيل التسوق الخاص بك. أضِف عمليات الدفع عبر Stripe وPayPal وAmazon Pay من خلال واجهة برمجة تطبيقات واحدة، مع تطبيق المشتري المستضاف",
-      "summaryOriginal": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Enable safe agentic payments through your agent with AgentCore payments"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-11T09:52:23.232036+00:00",
-  "lastFastCheckAt": "2026-12-11T17:32:26.343609+00:00"
+  "lastFastCheckAt": "2026-12-11T17:37:31.219311+00:00"
 }
