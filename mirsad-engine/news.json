@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-11T11:15:05.147908+00:00",
-  "checkedAt": "2026-12-11T11:15:05.147908+00:00",
-  "newestPublishedAt": "2026-12-10T22:29:27+00:00",
+  "updatedAt": "2026-12-11T11:20:09.813594+00:00",
+  "checkedAt": "2026-12-11T11:20:09.813594+00:00",
+  "newestPublishedAt": "2026-12-11T00:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "09658f276d3c0214f8f5",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "نسخ تدفق على نطاق البيتابايت من Amazon S3 إلى Hugging Face Buckets",
+      "titleOriginal": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "dateLabel": "11 ديسمبر 2026",
+      "dateISO": "2026-12-11",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/hf-s3ream",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-11T00:00:00+00:00"
+    },
     {
       "id": "84713cef0ed94a4ca662",
       "company": "Amazon",
@@ -700,35 +726,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Can Your Agent's Memory Find the Answer? Introducing recall-eval"
-    },
-    {
-      "id": "e6ff3b680adb99bafe30",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "توسيع نطاق الاستجابة المنسقة للثغرات الأمنية الحرجة",
-      "titleOriginal": "Scaling a coordinated response to critical vulnerabilities",
-      "dateLabel": "8 ديسمبر 2026",
-      "dateISO": "2026-12-08",
-      "category": "tools",
-      "importance": 78,
-      "summary": "تعرّف على كيفية استخدام OpenAI لـ Codex لتنسيق الاستجابة للثغرات الأمنية، وتقييم المخاطر عبر المنتجات البرمجية، واختبار وسائل الحماية قبل توفر التصحيحات.",
-      "summaryOriginal": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/vulnerability-response-with-ai",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Scaling a coordinated response to critical vulnerabilities",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-08T18:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-11T09:52:23.232036+00:00",
-  "lastFastCheckAt": "2026-12-11T11:15:05.147908+00:00"
+  "lastFastCheckAt": "2026-12-11T11:20:09.813594+00:00"
 }
