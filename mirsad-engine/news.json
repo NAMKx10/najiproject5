@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-11T09:52:23.232036+00:00",
-  "checkedAt": "2026-12-11T09:52:23.232036+00:00",
+  "updatedAt": "2026-12-11T09:53:48.058724+00:00",
+  "checkedAt": "2026-12-11T09:53:48.058724+00:00",
   "newestPublishedAt": "2026-12-10T22:29:27+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 7,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 4,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
@@ -702,27 +702,33 @@
       "searchAliases": "Hugging Face Can Your Agent's Memory Find the Answer? Introducing recall-eval"
     },
     {
-      "id": "e6ff3b680adb99bafe30",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "توسيع نطاق الاستجابة المنسقة للثغرات الأمنية الحرجة",
-      "titleOriginal": "Scaling a coordinated response to critical vulnerabilities",
+      "id": "47a9f5b5cce4733a6a10",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "إطلاق أو تحديث",
+      "title": "يعمل Perplexity Computer على NVIDIA Accelerated Computing، مما يزيد من الإنتاجية في NVIDIA",
+      "titleOriginal": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
       "dateLabel": "8 ديسمبر 2026",
       "dateISO": "2026-12-08",
-      "category": "tools",
-      "importance": 78,
-      "summary": "تعرّف على كيفية استخدام OpenAI لـ Codex لتنسيق الاستجابة للثغرات الأمنية وتقييم المخاطر عبر منتجات البرامج واختبار وسائل الحماية قبل توفر التصحيحات.",
-      "summaryOriginal": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/vulnerability-response-with-ai",
-      "sourceLabel": "OpenAI",
+      "category": "models",
+      "importance": 92,
+      "summary": "تعمل Perplexity على توسيع نطاق الوكلاء من السحابة إلى الأجهزة المحلية للمستخدمين من خلال Perplexity Computer، الذي يعمل بالحوسبة المعززة من NVIDIA والنماذج المفتوحة من NVIDIA Nemotron.",
+      "summaryOriginal": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
+      "sourceLabel": "NVIDIA Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Scaling a coordinated response to critical vulnerabilities"
+      "searchAliases": "NVIDIA Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-08T16:12:03+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-11T09:52:23.232036+00:00"
+  "lastDeepCheckAt": "2026-12-11T09:52:23.232036+00:00",
+  "lastFastCheckAt": "2026-12-11T09:53:48.058724+00:00"
 }
