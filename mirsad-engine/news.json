@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-11T17:37:31.219311+00:00",
-  "checkedAt": "2026-12-11T17:37:31.219311+00:00",
+  "updatedAt": "2026-12-11T17:42:46.041624+00:00",
+  "checkedAt": "2026-12-11T17:42:46.041624+00:00",
   "newestPublishedAt": "2026-12-11T16:12:47+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -638,6 +638,32 @@
       "searchAliases": "Anthropic Updating the alignment and AI R&D risk assessments from our August Risk Report"
     },
     {
+      "id": "de760d1fa697c8ab13a9",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "تمكين المدفوعات الآمنة عبر الوكيل من خلال مدفوعات AgentCore",
+      "titleOriginal": "Enable safe agentic payments through your agent with AgentCore payments",
+      "dateLabel": "9 ديسمبر 2026",
+      "dateISO": "2026-12-09",
+      "category": "tools",
+      "importance": 78,
+      "summary": "توفر مدفوعات Amazon Bedrock AgentCore خاصية الدفع عبر الوكيل لوكيل التسوق الخاص بك. أضف عمليات الدفع عبر Stripe وPayPal وAmazon Pay من خلال واجهة برمجة تطبيقات واحدة، مع تطبيق المشتري المستضاف",
+      "summaryOriginal": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Enable safe agentic payments through your agent with AgentCore payments",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-09T17:59:42+00:00"
+    },
+    {
       "id": "211c544605f00a1420d7",
       "company": "Hugging Face",
       "logoText": "HF",
@@ -735,30 +761,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
-    },
-    {
-      "id": "f8d49b532d0bf381cce9",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "تعاون OpenAI وMoonshot لتقديم تدخلات مبكرة للمساعدة في منع الأذى المرتبط بالعنف",
-      "titleOriginal": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "dateLabel": "9 ديسمبر 2026",
-      "dateISO": "2026-12-09",
-      "category": "models",
-      "importance": 92,
-      "summary": "تعرّف على كيفية قيام OpenAI وMoonshot بتعزيز إجراءات الحماية في ChatGPT من خلال التحذيرات داخل الدردشة وإيقاف الحسابات مؤقتًا للمساعدة في منع الأضرار المتعلقة بالعنف.",
-      "summaryOriginal": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-11T09:52:23.232036+00:00",
-  "lastFastCheckAt": "2026-12-11T17:37:31.219311+00:00"
+  "lastFastCheckAt": "2026-12-11T17:42:46.041624+00:00"
 }
