@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-11T19:54:25.962724+00:00",
-  "checkedAt": "2026-12-11T19:54:25.962724+00:00",
-  "newestPublishedAt": "2026-12-11T16:12:47+00:00",
+  "updatedAt": "2026-12-11T19:59:26.988815+00:00",
+  "checkedAt": "2026-12-11T19:59:26.988815+00:00",
+  "newestPublishedAt": "2026-12-11T19:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "80c8eb4e3c0f336559da",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "نقدم لكم GPT‑6.3 Astra",
+      "titleOriginal": "Introducing GPT‑6.3 Astra",
+      "dateLabel": "11 ديسمبر 2026",
+      "dateISO": "2026-12-11",
+      "category": "models",
+      "importance": 92,
+      "summary": "نقدم لكم GPT‑6.3 Astra، نموذجنا الرائد الجديد لأصعب أعمالكم.",
+      "summaryOriginal": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Introducing GPT‑6.3 Astra",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-11T19:00:00+00:00"
+    },
     {
       "id": "7c40f3210227d7ca5d0a",
       "company": "Amazon",
@@ -740,35 +766,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-09T17:04:49+00:00"
-    },
-    {
-      "id": "b7118c2e7da0c0fafc03",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "بحث",
-      "title": "مستجد جديد من OpenAI",
-      "titleOriginal": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "dateLabel": "9 ديسمبر 2026",
-      "dateISO": "2026-12-09",
-      "category": "research",
-      "importance": 86,
-      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI How Mazda and OpenAI are rethinking automotive design with Astra",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-09T16:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-11T09:52:23.232036+00:00",
-  "lastFastCheckAt": "2026-12-11T19:54:25.962724+00:00"
+  "lastFastCheckAt": "2026-12-11T19:59:26.988815+00:00"
 }
