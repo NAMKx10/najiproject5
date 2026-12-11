@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-11T16:21:25.840783+00:00",
-  "checkedAt": "2026-12-11T16:21:25.840783+00:00",
+  "updatedAt": "2026-12-11T16:26:40.019835+00:00",
+  "checkedAt": "2026-12-11T16:26:40.019835+00:00",
   "newestPublishedAt": "2026-12-11T16:12:47+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -612,6 +612,32 @@
       "searchAliases": "Anthropic Updating the alignment and AI R&D risk assessments from our August Risk Report"
     },
     {
+      "id": "b7118c2e7da0c0fafc03",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "بحث",
+      "title": "مستجد جديد من OpenAI",
+      "titleOriginal": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "dateLabel": "9 ديسمبر 2026",
+      "dateISO": "2026-12-09",
+      "category": "research",
+      "importance": 86,
+      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI How Mazda and OpenAI are rethinking automotive design with Astra",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-09T16:00:00+00:00"
+    },
+    {
       "id": "a1c215b7c5ec4137ea28",
       "company": "OpenAI",
       "logoText": "AI",
@@ -720,30 +746,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay"
-    },
-    {
-      "id": "211c544605f00a1420d7",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "الوكلاء الذين يستيقظون: كيف تستمع CUGA وتتصرف وترد",
-      "titleOriginal": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "dateLabel": "9 ديسمبر 2026",
-      "dateISO": "2026-12-09",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Agents That Wake Up: How CUGA Listens, Acts and Reports Back"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-11T09:52:23.232036+00:00",
-  "lastFastCheckAt": "2026-12-11T16:21:25.840783+00:00"
+  "lastFastCheckAt": "2026-12-11T16:26:40.019835+00:00"
 }
