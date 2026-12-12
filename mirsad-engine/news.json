@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-12T03:21:21.888878+00:00",
-  "checkedAt": "2026-12-12T03:21:21.888878+00:00",
+  "updatedAt": "2026-12-12T03:23:09.205509+00:00",
+  "checkedAt": "2026-12-12T03:23:09.205509+00:00",
   "newestPublishedAt": "2026-12-11T19:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 7,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 4,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
@@ -111,15 +111,10 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Introducing GPT‑6.3 Astra",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-11T19:00:00+00:00"
+      "searchAliases": "OpenAI Introducing GPT‑6.3 Astra"
     },
     {
-      "id": "7c40f3210227d7ca5d0a",
+      "id": "59bbb6fa705a06633fa2",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "إطلاق أو تحديث",
@@ -129,46 +124,36 @@
       "dateISO": "2026-12-11",
       "category": "models",
       "importance": 92,
-      "summary": "أصبحت الوكلاء المُدارون من Claude لخدمة Amazon Bedrock الآن في مرحلة المعاينة. تعمل حلقة الوكيل المُدار من Anthropic كخدمة AWS: تعمل استدعاءات النموذج ضمن دور IAM في حسابك، وتعمل الأداة",
+      "summary": "أصبحت الوكلاء المُدارون من Claude لخدمة Amazon Bedrock الآن في مرحلة المعاينة. تعمل حلقة الوكيل المُدار من Anthropic كخدمة AWS: يتم تشغيل استدعاءات النموذج ضمن دور IAM في حسابك، وأداة",
       "summaryOriginal": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-11T16:12:47+00:00"
+      "searchAliases": "Amazon Introducing Claude Managed Agents for Amazon Bedrock (preview)"
     },
     {
-      "id": "09658f276d3c0214f8f5",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "نسخ تدفق على نطاق البيتابايت من Amazon S3 إلى Hugging Face Buckets",
-      "titleOriginal": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "id": "35c2c3f218fa53572894",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "كيف استخدمت Mozilla GPT-6 Cyber للعثور على 146 خطأ في Firefox",
+      "titleOriginal": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "dateLabel": "11 ديسمبر 2026",
       "dateISO": "2026-12-11",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/hf-s3ream",
-      "sourceLabel": "Hugging Face Blog",
+      "category": "models",
+      "importance": 92,
+      "summary": "أبلغت موزيلا عن اكتشاف 146 خطأ في فايرفوكس خلال حوالي ثلاثة أسابيع من الاختبار باستخدام GPT-6 Cyber. يقوم مهندسو المتصفح بتقييم النتائج ومراجعة الإصلاحات قبل أن تصل إلينا",
+      "summaryOriginal": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "sourceLabel": "OpenAI",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-11T00:00:00+00:00"
+      "searchAliases": "OpenAI How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
     },
     {
       "id": "81f46afb418b3e0cf03e",
@@ -189,38 +174,28 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-11T00:00:00+00:00"
+      "searchAliases": "Hugging Face Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?"
     },
     {
-      "id": "35c2c3f218fa53572894",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "كيف استخدمت Mozilla GPT-6 Cyber للعثور على 146 خطأ في Firefox",
-      "titleOriginal": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "id": "09658f276d3c0214f8f5",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "نسخ تدفق على نطاق البيتابايت من Amazon S3 إلى Hugging Face Buckets",
+      "titleOriginal": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
       "dateLabel": "11 ديسمبر 2026",
       "dateISO": "2026-12-11",
-      "category": "models",
-      "importance": 92,
-      "summary": "أبلغت Mozilla عن اكتشاف 146 خطأ في فايرفوكس خلال حوالي ثلاثة أسابيع من الاختبار باستخدام GPT-6 Cyber. يقوم مهندسو المتصفح بتقييم النتائج ومراجعة الإصلاحات قبل أن تصل إلينا",
-      "summaryOriginal": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "sourceLabel": "OpenAI",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/hf-s3ream",
+      "sourceLabel": "Hugging Face Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-11T00:00:00+00:00"
+      "searchAliases": "Hugging Face Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
     },
     {
       "id": "84713cef0ed94a4ca662",
@@ -233,7 +208,7 @@
       "dateISO": "2026-12-10",
       "category": "policy",
       "importance": 88,
-      "summary": "أنشأت Jamf مساعدًا للذكاء الاصطناعي الوكيل للإنتاج على AWS يتيح لمسؤولي تكنولوجيا المعلومات الاستعلام عن أسطول أجهزة Apple الخاص بهم بلغة طبيعية. يشرح هذا المنشور كيفية قيام Jamf بإنشاء",
+      "summary": "أنشأت Jamf مساعدًا للذكاء الاصطناعي الوكيل للإنتاج على AWS يتيح لمسؤولي تكنولوجيا المعلومات الاستعلام عن أسطول أجهزة Apple الخاص بهم بلغة طبيعية. يشرح هذا المنشور كيفية قيام Jamf ببناء",
       "summaryOriginal": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the multi-tenant security and observability behind it.",
       "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
@@ -275,7 +250,7 @@
       "dateISO": "2026-12-10",
       "category": "models",
       "importance": 92,
-      "summary": "منحت داتابوكس (Databox) لجيني (Genie)، محللها القائم على الذكاء الاصطناعي، ذاكرة طويلة الأجل مع ذاكرة AgentCore من أمازون بيدروك (Amazon Bedrock)، بحيث يحمل سياق كل مستخدم من محادثة إلى أخرى. اكتشف لماذا",
+      "summary": "منحت داتابوكس (Databox) لجيني (Genie)، محللها القائم على الذكاء الاصطناعي، ذاكرة طويلة الأجل مع ذاكرة AgentCore من أمازون بيدروك (Amazon Bedrock)، بحيث تحمل سياق كل مستخدم من محادثة إلى أخرى. اكتشف لماذا",
       "summaryOriginal": "Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user's context from one conversation to the next. See why a small team chose a managed memory service, how Genie loads memory before each turn, and the results after launching to every user.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
@@ -317,7 +292,7 @@
       "dateISO": "2026-12-10",
       "category": "models",
       "importance": 92,
-      "summary": "الرؤى المستمرة هي قدرة جديدة في Amazon Bedrock AgentCore تتعقب حالات فشل الوكيل المتكررة بمرور الوقت. بدءًا من جلساتك الأولى التي تم تقييمها، تقوم بتجميع",
+      "summary": "الرؤى المستمرة هي قدرة جديدة في Amazon Bedrock AgentCore تتتبع حالات فشل الوكيل المتكررة بمرور الوقت. بدءًا من جلساتك الأولى التي تم تقييمها، تقوم بتجميع",
       "summaryOriginal": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and whether a prompt, tool, or model change fixed them.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
@@ -338,7 +313,7 @@
       "dateISO": "2026-12-10",
       "category": "models",
       "importance": 92,
-      "summary": "يتكامل Amazon SageMaker AI الآن مع AWS Glue Data Catalog وAWS Context. يمكن للفرق اكتشاف النماذج ومجموعات السمات والمقيّمين ومجموعات البيانات وإدارتها وإعادة استخدامها",
+      "summary": "يتكامل Amazon SageMaker AI الآن مع AWS Glue Data Catalog وAWS Context. يمكن للفرق اكتشاف النماذج ومجموعات السمات والمقيّمين ومجموعات البيانات وإدارتها وإعادة استخدامها معًا",
       "summaryOriginal": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already use for analytics.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
@@ -359,7 +334,7 @@
       "dateISO": "2026-12-10",
       "category": "models",
       "importance": 92,
-      "summary": "يُعدّ مُحسّن الذكاء الاصطناعي من Amazon SageMaker تجربةً موجهة من قبل وكيل تأخذك من وصف المهمة إلى البيانات الجاهزة للتدريب. يتناول هذا المنشور خطوات إعداد البيانات",
+      "summary": "يُعدّ مُحسّن الذكاء الاصطناعي من Amazon SageMaker تجربةً يُوجّهها الوكيل وتنقلكم من وصف المهمة إلى البيانات الجاهزة للتدريب. يتناول هذا المنشور خطوات إعداد البيانات",
       "summaryOriginal": "Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labeled data, scoring its quality, labeling with confidence, deduplicating and formatting, then fine-tuning a small model to test the dataset.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
@@ -380,7 +355,7 @@
       "dateISO": "2026-12-10",
       "category": "tools",
       "importance": 78,
-      "summary": "قامت هايلاند وAWS ببناء واختبار نموذج أولي على Amazon Bedrock AgentCore يمنح كل إصدار من إصدارات وكلاء الذكاء الاصطناعي جواز سفر موقعًا ومعتمدًا من اللجنة ويتحقق منه في كل اتصال",
+      "summary": "قامت هايلاند وأمازون ويب سيرفسز ببناء واختبار نموذج أولي على Amazon Bedrock AgentCore يمنح كل إصدار من إصدارات وكلاء الذكاء الاصطناعي جواز سفر موقعًا ومعتمدًا من اللجنة ويتحقق منه في كل اتصال",
       "summaryOriginal": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause or revoke one agent version without stopping the others.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
@@ -422,7 +397,7 @@
       "dateISO": "2026-12-10",
       "category": "tools",
       "importance": 78,
-      "summary": "أنشأت GUESS مساعدًا افتراضيًا للتصميم على Amazon Bedrock يحول الطلبات المفتوحة مثل \"زي لموعد غرامي في المساء يتألق\" إلى إطلالات كاملة يمكن التسوق منها",
+      "summary": "أنشأت GUESS مساعدًا افتراضيًا للتصميم على Amazon Bedrock يحول الطلبات المفتوحة مثل \"زي لموعد ليلي متألق\" إلى إطلالات كاملة يمكن التسوق منها",
       "summaryOriginal": "GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like \"a date night outfit that sparkles\" into complete, shoppable looks from its live catalog. This post describes the architecture: an inspectable JSON search plan, hybrid retrieval with progressive fallback, and validation of the selected products.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
@@ -682,12 +657,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-09T19:14:53+00:00"
+      "searchAliases": "Hugging Face What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
     },
     {
       "id": "f8d49b532d0bf381cce9",
@@ -708,15 +678,10 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-09T18:00:00+00:00"
+      "searchAliases": "OpenAI OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
     },
     {
-      "id": "de760d1fa697c8ab13a9",
+      "id": "b9b6aaff51512550b68a",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "مستجد تقني",
@@ -726,20 +691,15 @@
       "dateISO": "2026-12-09",
       "category": "tools",
       "importance": 78,
-      "summary": "توفر مدفوعات Amazon Bedrock AgentCore خاصية الدفع عبر الوكيل لوكيل التسوق الخاص بك. أضف عمليات الدفع عبر Stripe وPayPal وAmazon Pay من خلال واجهة برمجة تطبيقات واحدة، مع تطبيق المشتري المستضاف",
+      "summary": "توفر مدفوعات Amazon Bedrock AgentCore خاصية الدفع من خلال الوكيل لوكيل التسوق الخاص بك. أضف عمليات الدفع عبر Stripe وPayPal وAmazon Pay من خلال واجهة برمجة تطبيقات واحدة، مع تطبيق المشتري المستضاف",
       "summaryOriginal": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments",
+      "source": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon Enable safe agentic payments through your agent with AgentCore payments",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-09T17:59:42+00:00"
+      "searchAliases": "Amazon Enable safe agentic payments through your agent with AgentCore payments"
     },
     {
       "id": "211c544605f00a1420d7",
@@ -760,15 +720,9 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-09T17:04:49+00:00"
+      "searchAliases": "Hugging Face Agents That Wake Up: How CUGA Listens, Acts and Reports Back"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-11T09:52:23.232036+00:00",
-  "lastFastCheckAt": "2026-12-12T03:21:21.888878+00:00"
+  "lastDeepCheckAt": "2026-12-12T03:23:09.205509+00:00"
 }
