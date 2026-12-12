@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-12T03:23:09.205509+00:00",
-  "checkedAt": "2026-12-12T03:23:09.205509+00:00",
+  "updatedAt": "2026-12-12T03:26:22.049320+00:00",
+  "checkedAt": "2026-12-12T03:26:22.049320+00:00",
   "newestPublishedAt": "2026-12-11T19:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 7,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 4,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
@@ -639,6 +639,58 @@
       "searchAliases": "Anthropic Updating the alignment and AI R&D risk assessments from our August Risk Report"
     },
     {
+      "id": "b7118c2e7da0c0fafc03",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "بحث",
+      "title": "كيف تعيد مازدا وأوبن إيه آي التفكير في تصميم السيارات مع أسترا",
+      "titleOriginal": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "dateLabel": "9 ديسمبر 2026",
+      "dateISO": "2026-12-09",
+      "category": "research",
+      "importance": 86,
+      "summary": "تستكشف مازدا وأوبن إيه آي وكلاء الذكاء الاصطناعي لتصميم السيارات، باستخدام المحاكاة لاختبار مكونات التصادم وتحسين الديناميكا الهوائية وإثراء الأبحاث المستقبلية.",
+      "summaryOriginal": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI How Mazda and OpenAI are rethinking automotive design with Astra",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-09T16:00:00+00:00"
+    },
+    {
+      "id": "a1c215b7c5ec4137ea28",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "ما مقدار المياه والكهرباء الذي يستخدمه الذكاء الاصطناعي؟",
+      "titleOriginal": "How much water and electricity does AI use?",
+      "dateLabel": "9 ديسمبر 2026",
+      "dateISO": "2026-12-09",
+      "category": "models",
+      "importance": 92,
+      "summary": "تقدر الأبحاث الجديدة الطاقة والمياه والانبعاثات المستخدمة للإجابة على استفسارات ChatGPT وCodex. استكشف النتائج والمنهجية والقيود.",
+      "summaryOriginal": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI How much water and electricity does AI use?",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-09T09:00:00+00:00"
+    },
+    {
       "id": "3457135529bf5953ee85",
       "company": "Hugging Face",
       "logoText": "HF",
@@ -679,50 +731,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
-    },
-    {
-      "id": "b9b6aaff51512550b68a",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "مستجد تقني",
-      "title": "تمكين المدفوعات الآمنة عبر الوكيل من خلال مدفوعات AgentCore",
-      "titleOriginal": "Enable safe agentic payments through your agent with AgentCore payments",
-      "dateLabel": "9 ديسمبر 2026",
-      "dateISO": "2026-12-09",
-      "category": "tools",
-      "importance": 78,
-      "summary": "توفر مدفوعات Amazon Bedrock AgentCore خاصية الدفع من خلال الوكيل لوكيل التسوق الخاص بك. أضف عمليات الدفع عبر Stripe وPayPal وAmazon Pay من خلال واجهة برمجة تطبيقات واحدة، مع تطبيق المشتري المستضاف",
-      "summaryOriginal": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Enable safe agentic payments through your agent with AgentCore payments"
-    },
-    {
-      "id": "211c544605f00a1420d7",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "الوكلاء الذين يستيقظون: كيف تستمع CUGA وتتصرف وترد",
-      "titleOriginal": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "dateLabel": "9 ديسمبر 2026",
-      "dateISO": "2026-12-09",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Agents That Wake Up: How CUGA Listens, Acts and Reports Back"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-12T03:23:09.205509+00:00"
+  "lastDeepCheckAt": "2026-12-12T03:23:09.205509+00:00",
+  "lastFastCheckAt": "2026-12-12T03:26:22.049320+00:00"
 }
