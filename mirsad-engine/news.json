@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-12T03:31:24.610255+00:00",
-  "checkedAt": "2026-12-12T03:31:24.610255+00:00",
+  "updatedAt": "2026-12-12T03:36:25.602071+00:00",
+  "checkedAt": "2026-12-12T03:36:25.602071+00:00",
   "newestPublishedAt": "2026-12-11T19:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -639,6 +639,58 @@
       "searchAliases": "Anthropic Updating the alignment and AI R&D risk assessments from our August Risk Report"
     },
     {
+      "id": "3457135529bf5953ee85",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "إطلاق أو تحديث",
+      "title": "ما الذي يمكنك إنشاؤه في 24 ساعة باستخدام نماذج لغوية صغيرة على جهاز Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "titleOriginal": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "dateLabel": "9 ديسمبر 2026",
+      "dateISO": "2026-12-09",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-09T19:14:53+00:00"
+    },
+    {
+      "id": "f8d49b532d0bf381cce9",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "تعاون OpenAI وMoonshot لتقديم تدخلات مبكرة للمساعدة في منع الأذى المرتبط بالعنف",
+      "titleOriginal": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "dateLabel": "9 ديسمبر 2026",
+      "dateISO": "2026-12-09",
+      "category": "models",
+      "importance": 92,
+      "summary": "تعرّف على كيفية قيام OpenAI وMoonshot بتعزيز إجراءات الحماية في ChatGPT من خلال التحذيرات داخل الدردشة والإيقاف المؤقت للحساب للمساعدة في منع الأذى المرتبط بالعنف.",
+      "summaryOriginal": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-09T18:00:00+00:00"
+    },
+    {
       "id": "de760d1fa697c8ab13a9",
       "company": "Amazon",
       "logoText": "AWS",
@@ -689,61 +741,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-09T17:04:49+00:00"
-    },
-    {
-      "id": "b7118c2e7da0c0fafc03",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "بحث",
-      "title": "كيف تعيد مازدا وأوبن إيه آي التفكير في تصميم السيارات مع أسترا",
-      "titleOriginal": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "dateLabel": "9 ديسمبر 2026",
-      "dateISO": "2026-12-09",
-      "category": "research",
-      "importance": 86,
-      "summary": "تستكشف مازدا وأوبن إيه آي وكلاء الذكاء الاصطناعي لتصميم السيارات، باستخدام المحاكاة لاختبار مكونات التصادم وتحسين الديناميكا الهوائية وإثراء الأبحاث المستقبلية.",
-      "summaryOriginal": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI How Mazda and OpenAI are rethinking automotive design with Astra",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "id": "a1c215b7c5ec4137ea28",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "ما مقدار المياه والكهرباء الذي يستخدمه الذكاء الاصطناعي؟",
-      "titleOriginal": "How much water and electricity does AI use?",
-      "dateLabel": "9 ديسمبر 2026",
-      "dateISO": "2026-12-09",
-      "category": "models",
-      "importance": 92,
-      "summary": "تقدر الأبحاث الجديدة الطاقة والمياه والانبعاثات المستخدمة للإجابة على استفسارات ChatGPT وCodex. استكشف النتائج والمنهجية والقيود.",
-      "summaryOriginal": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI How much water and electricity does AI use?",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-09T09:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-12T03:23:09.205509+00:00",
-  "lastFastCheckAt": "2026-12-12T03:31:24.610255+00:00"
+  "lastFastCheckAt": "2026-12-12T03:36:25.602071+00:00"
 }
