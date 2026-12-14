@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-14T22:07:26.287983+00:00",
-  "checkedAt": "2026-12-14T22:07:26.287983+00:00",
+  "updatedAt": "2026-12-14T22:12:48.655388+00:00",
+  "checkedAt": "2026-12-14T22:12:48.655388+00:00",
   "newestPublishedAt": "2026-12-14T21:49:44+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -458,6 +458,32 @@
       "searchAliases": "Hugging Face Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
     },
     {
+      "id": "3896a73a7fb6ac848414",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "مستجد تقني",
+      "title": "مستجد جديد من OpenAI",
+      "titleOriginal": "Honoring human rights defenders",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/honoring-human-rights-defenders",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Honoring human rights defenders",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T14:00:00+00:00"
+    },
+    {
       "id": "c48f690cdf53174c58dc",
       "company": "OpenAI",
       "logoText": "AI",
@@ -765,30 +791,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Training the next Olmo with Google Cloud TPUs"
-    },
-    {
-      "id": "1e4d5cda6063c23525a0",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "الاستثمار في سان فرانسيسكو",
-      "titleOriginal": "Investing in San Francisco",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "tools",
-      "importance": 78,
-      "summary": "تلتزم OpenAI بتقديم ما يصل إلى 100 مليون دولار في شكل قروض لصندوق تسريع الإسكان. والهدف من ذلك هو المساعدة في بدء مشاريع الإسكان المتعثرة في سان فرانسيسكو.",
-      "summaryOriginal": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/investing-in-san-francisco-housing",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Investing in San Francisco"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-14T22:07:26.287983+00:00"
+  "lastFastCheckAt": "2026-12-14T22:12:48.655388+00:00"
 }
