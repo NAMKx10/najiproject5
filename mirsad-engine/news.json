@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-14T21:52:15.532009+00:00",
-  "checkedAt": "2026-12-14T21:52:15.532009+00:00",
+  "updatedAt": "2026-12-14T21:57:23.380206+00:00",
+  "checkedAt": "2026-12-14T21:57:23.380206+00:00",
   "newestPublishedAt": "2026-12-14T21:49:44+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -458,6 +458,32 @@
       "searchAliases": "Hugging Face Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
     },
     {
+      "id": "9d609910e924e38704c3",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "إعادة بناء التركيبات الجزيئية باستخدام الذكاء الاصطناعي",
+      "titleOriginal": "Reconstructing molecular structures with AI",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "models",
+      "importance": 92,
+      "summary": "قامت OpenAI وLigo Biosciences ببناء CryoAnalysisBench لاختبار الذكاء الاصطناعي في 100 مهمة من مهام المجهر الإلكتروني بالتبريد. طابق GPT-6.2 Astra نتائج الخبراء في بعض البنى الجزيئية الأبسط.",
+      "summaryOriginal": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Reconstructing molecular structures with AI",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T08:00:00+00:00"
+    },
+    {
       "id": "84713cef0ed94a4ca662",
       "company": "Amazon",
       "logoText": "AWS",
@@ -750,30 +776,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Additional privacy information for Australian users"
-    },
-    {
-      "id": "d67fae76e27237bd87a3",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "QVAC TranscribePsy2: التعرف على الكلام متعدد اللغات بدقة أكبر، من الهاتف إلى وحدة معالجة الرسومات",
-      "titleOriginal": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-14T21:52:15.532009+00:00"
+  "lastFastCheckAt": "2026-12-14T21:57:23.380206+00:00"
 }
