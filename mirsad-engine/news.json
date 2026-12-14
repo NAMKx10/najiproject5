@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-14T23:18:35.623085+00:00",
-  "checkedAt": "2026-12-14T23:18:35.623085+00:00",
+  "updatedAt": "2026-12-14T23:23:38.428830+00:00",
+  "checkedAt": "2026-12-14T23:23:38.428830+00:00",
   "newestPublishedAt": "2026-12-14T21:49:44+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -484,6 +484,32 @@
       "searchAliases": "Hugging Face Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
     },
     {
+      "id": "5ed815c0495f2450d907",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "من الموافقة إلى الإنفاذ: كيف أنشأت هايلاند وأمازون ويب سيرفسز حوكمة وكلاء الذكاء الاصطناعي باستخدام AgentCore",
+      "titleOriginal": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "tools",
+      "importance": 78,
+      "summary": "قامت هايلاند وAWS ببناء واختبار نموذج أولي على Amazon Bedrock AgentCore يمنح كل إصدار من إصدارات وكيل الذكاء الاصطناعي جواز سفر موقعًا ومعتمدًا من اللجنة ويتحقق منه في كل اتصال",
+      "summaryOriginal": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause or revoke one agent version without stopping the others.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T17:02:23+00:00"
+    },
+    {
       "id": "98cdb0248880b96c9434",
       "company": "NVIDIA",
       "logoText": "NV",
@@ -790,30 +816,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context"
-    },
-    {
-      "id": "1ecb817b21f6618399bd",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "تسريع إعداد البيانات باستخدام مُحسّن الذكاء الاصطناعي من Amazon SageMaker",
-      "titleOriginal": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "models",
-      "importance": 92,
-      "summary": "يُعدّ مُحسّن الذكاء الاصطناعي من Amazon SageMaker تجربةً موجهةً من قبل وكيل تأخذك من وصف المهمة إلى البيانات الجاهزة للتدريب. يتناول هذا المنشور خطوات إعداد البيانات",
-      "summaryOriginal": "Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labeled data, scoring its quality, labeling with confidence, deduplicating and formatting, then fine-tuning a small model to test the dataset.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Accelerate data preparation with the Amazon SageMaker AI optimizer"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-14T23:18:35.623085+00:00"
+  "lastFastCheckAt": "2026-12-14T23:23:38.428830+00:00"
 }
