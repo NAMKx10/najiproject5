@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-14T18:14:34.238384+00:00",
-  "checkedAt": "2026-12-14T18:14:34.238384+00:00",
+  "updatedAt": "2026-12-14T18:19:27.589142+00:00",
+  "checkedAt": "2026-12-14T18:19:27.589142+00:00",
   "newestPublishedAt": "2026-12-14T20:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -38,7 +38,7 @@
       "company": "Apple",
       "kind": "feed-fast",
       "ok": true,
-      "items": 4,
+      "items": 3,
       "error": null
     },
     {
@@ -117,6 +117,32 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-14T20:00:00+00:00"
+    },
+    {
+      "id": "aa6d19620d0f96eb1f7d",
+      "company": "Apple",
+      "logoText": "",
+      "type": "مستجد تقني",
+      "title": "10 أشياء يجب تجربتها مع الذكاء الاصطناعي لسيري",
+      "titleOriginal": "10 things to try with Siri AI",
+      "dateLabel": "14 ديسمبر 2026",
+      "dateISO": "2026-12-14",
+      "category": "tools",
+      "importance": 78,
+      "summary": "مع تحديثات البرامج 27.3 المتاحة اليوم، يصبح الذكاء الاصطناعي لسيري أكثر فائدة، مما يجعل إنجاز المهام عبر منتجات Apple أسهل من أي وقت مضى.",
+      "summaryOriginal": "With the 27.3 software updates available today, Siri AI becomes even more helpful, making it easier than ever to get things done across Apple products.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai",
+      "sourceLabel": "Apple Newsroom",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Apple 10 things to try with Siri AI",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-14T18:16:52.273000+00:00"
     },
     {
       "id": "891c95f19b71fd304942",
@@ -715,35 +741,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-09T19:14:53+00:00"
-    },
-    {
-      "id": "f8d49b532d0bf381cce9",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "تعاون OpenAI وMoonshot لتقديم تدخلات مبكرة للمساعدة في منع الأذى المرتبط بالعنف",
-      "titleOriginal": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "dateLabel": "9 ديسمبر 2026",
-      "dateISO": "2026-12-09",
-      "category": "models",
-      "importance": 92,
-      "summary": "تعرّف على كيفية قيام OpenAI وMoonshot بتعزيز إجراءات الحماية في ChatGPT من خلال التحذيرات داخل الدردشة وإيقاف الحسابات مؤقتًا للمساعدة في منع الأذى المرتبط بالعنف.",
-      "summaryOriginal": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-09T18:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-14T18:14:34.238384+00:00"
+  "lastFastCheckAt": "2026-12-14T18:19:27.589142+00:00"
 }
