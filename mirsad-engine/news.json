@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-14T23:38:51.394885+00:00",
-  "checkedAt": "2026-12-14T23:38:51.394885+00:00",
+  "updatedAt": "2026-12-14T23:43:46.311098+00:00",
+  "checkedAt": "2026-12-14T23:43:46.311098+00:00",
   "newestPublishedAt": "2026-12-14T21:49:44+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -484,6 +484,32 @@
       "searchAliases": "Hugging Face Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
     },
     {
+      "id": "e171d688b457e4c36102",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "إطلاق أو تحديث",
+      "title": "البيانات المفتوحة التي تقوم عليها نماذج Nemotron",
+      "titleOriginal": "The Open Data Behind Nemotron Models",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face The Open Data Behind Nemotron Models",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T19:15:09+00:00"
+    },
+    {
       "id": "817f737f0953a595dce9",
       "company": "Amazon",
       "logoText": "AWS",
@@ -810,30 +836,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon Build conversational voice agents on WebRTC with Amazon IVS"
-    },
-    {
-      "id": "7e16c30af2515a8b35bd",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "كيف قامت Databox بدمج التخصيص في Genie باستخدام ذاكرة AgentCore من Amazon Bedrock",
-      "titleOriginal": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "models",
-      "importance": 92,
-      "summary": "منحت Databox مساعدها التحليلي المدعوم بالذكاء الاصطناعي، Genie، ذاكرة طويلة الأجل باستخدام Amazon Bedrock AgentCore Memory، بحيث يحمل سياق كل مستخدم من محادثة إلى أخرى. اكتشف سبب",
-      "summaryOriginal": "Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user's context from one conversation to the next. See why a small team chose a managed memory service, how Genie loads memory before each turn, and the results after launching to every user.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-14T23:38:51.394885+00:00"
+  "lastFastCheckAt": "2026-12-14T23:43:46.311098+00:00"
 }
