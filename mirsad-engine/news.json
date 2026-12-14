@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-14T23:28:39.280227+00:00",
-  "checkedAt": "2026-12-14T23:28:39.280227+00:00",
+  "updatedAt": "2026-12-14T23:33:51.103328+00:00",
+  "checkedAt": "2026-12-14T23:33:51.103328+00:00",
   "newestPublishedAt": "2026-12-14T21:49:44+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -484,6 +484,32 @@
       "searchAliases": "Hugging Face Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
     },
     {
+      "id": "06a9fc16f557743d8747",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "مستجد جديد من Amazon",
+      "titleOriginal": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already use for analytics.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T18:52:09+00:00"
+    },
+    {
       "id": "dd6b01c540da7ad26b94",
       "company": "Amazon",
       "logoText": "AWS",
@@ -800,30 +826,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face The Open Data Behind Nemotron Models"
-    },
-    {
-      "id": "bb6e16293bdcda1b404c",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "تتبع إخفاقات الوكيل من خلال رؤى مستمرة في Amazon Bedrock AgentCore",
-      "titleOriginal": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "models",
-      "importance": 92,
-      "summary": "الرؤى المستمرة هي قدرة جديدة في Amazon Bedrock AgentCore تتعقب إخفاقات الوكيل المتكررة بمرور الوقت. بدءًا من جلساتك الأولى التي تم تقييمها، تقوم بتجميع",
-      "summaryOriginal": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and whether a prompt, tool, or model change fixed them.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Track agent failures with continuous insights in Amazon Bedrock AgentCore"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-14T23:28:39.280227+00:00"
+  "lastFastCheckAt": "2026-12-14T23:33:51.103328+00:00"
 }
