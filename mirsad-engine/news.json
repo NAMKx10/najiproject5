@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-14T23:33:51.103328+00:00",
-  "checkedAt": "2026-12-14T23:33:51.103328+00:00",
+  "updatedAt": "2026-12-14T23:38:51.394885+00:00",
+  "checkedAt": "2026-12-14T23:38:51.394885+00:00",
   "newestPublishedAt": "2026-12-14T21:49:44+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -484,6 +484,32 @@
       "searchAliases": "Hugging Face Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
     },
     {
+      "id": "817f737f0953a595dce9",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "مستجد جديد من Amazon",
+      "titleOriginal": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and whether a prompt, tool, or model change fixed them.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T19:11:01+00:00"
+    },
+    {
       "id": "06a9fc16f557743d8747",
       "company": "Amazon",
       "logoText": "AWS",
@@ -805,30 +831,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory"
-    },
-    {
-      "id": "e171d688b457e4c36102",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "إطلاق أو تحديث",
-      "title": "البيانات المفتوحة التي تقوم عليها نماذج Nemotron",
-      "titleOriginal": "The Open Data Behind Nemotron Models",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face The Open Data Behind Nemotron Models"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-14T23:33:51.103328+00:00"
+  "lastFastCheckAt": "2026-12-14T23:38:51.394885+00:00"
 }
