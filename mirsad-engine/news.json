@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-14T21:57:23.380206+00:00",
-  "checkedAt": "2026-12-14T21:57:23.380206+00:00",
+  "updatedAt": "2026-12-14T22:02:21.308892+00:00",
+  "checkedAt": "2026-12-14T22:02:21.308892+00:00",
   "newestPublishedAt": "2026-12-14T21:49:44+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -458,6 +458,32 @@
       "searchAliases": "Hugging Face Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
     },
     {
+      "id": "d67fae76e27237bd87a3",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "QVAC TranscribePsy2: التعرف على الكلام متعدد اللغات بدقة أكبر، من الهاتف إلى وحدة معالجة الرسومات",
+      "titleOriginal": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T09:18:08+00:00"
+    },
+    {
       "id": "9d609910e924e38704c3",
       "company": "OpenAI",
       "logoText": "AI",
@@ -755,30 +781,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Honoring human rights defenders"
-    },
-    {
-      "id": "c48f690cdf53174c58dc",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "أمان وسياسات",
-      "title": "معلومات إضافية عن الخصوصية للمستخدمين الأستراليين",
-      "titleOriginal": "Additional privacy information for Australian users",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "policy",
-      "importance": 88,
-      "summary": "تعرّف على المعلومات الشخصية التي قد تستخدمها برامج الكمبيوتر الخاصة بشركة OpenAI لإدارة الحسابات وتخصيص الخدمات للمستخدمين الأستراليين.",
-      "summaryOriginal": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
-      "source": "https://openai.com/policies/au-privacy-information",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Additional privacy information for Australian users"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-14T21:57:23.380206+00:00"
+  "lastFastCheckAt": "2026-12-14T22:02:21.308892+00:00"
 }
