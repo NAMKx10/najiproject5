@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-14T23:08:35.538459+00:00",
-  "checkedAt": "2026-12-14T23:08:35.538459+00:00",
+  "updatedAt": "2026-12-14T23:13:30.493564+00:00",
+  "checkedAt": "2026-12-14T23:13:30.493564+00:00",
   "newestPublishedAt": "2026-12-14T21:49:44+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -325,6 +325,32 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-14T17:00:57+00:00"
+    },
+    {
+      "id": "2c43e2bf2e4af7577fd0",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "بحث",
+      "title": "الحفاظ على الفهم البشري في عصر الذكاء الفائق",
+      "titleOriginal": "Preserving human understanding in the age of superintelligence",
+      "dateLabel": "14 ديسمبر 2026",
+      "dateISO": "2026-12-14",
+      "category": "research",
+      "importance": 86,
+      "summary": "توضح OpenAI كيف تخطط لإبقاء أبحاث الذكاء الاصطناعي تحت التوجيه البشري ولماذا لن تسعى إلى التحسين الذاتي التكراري الكامل.",
+      "summaryOriginal": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/preserving-human-understanding",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Preserving human understanding in the age of superintelligence",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-14T12:00:00+00:00"
     },
     {
       "id": "533175054767b54a61d4",
@@ -780,30 +806,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore"
-    },
-    {
-      "id": "17ff82eab5b698cdfceb",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "إطلاق أو تحديث",
-      "title": "إلى الأومنيفيرس: كيف يحول المطورون الأفكار إلى محاكاة باستخدام وكلاء الذكاء الاصطناعي المتطورين",
-      "titleOriginal": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "models",
-      "importance": 92,
-      "summary": "يعني تحويل فكرة المحاكاة إلى تطبيق عملي تجميع الأصول، وربط الفيزياء والعرض، والتحقق من أن المشهد يتصرف على النحو المنشود. المطور",
-      "summaryOriginal": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-14T23:08:35.538459+00:00"
+  "lastFastCheckAt": "2026-12-14T23:13:30.493564+00:00"
 }
