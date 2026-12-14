@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-14T19:15:14.160701+00:00",
-  "checkedAt": "2026-12-14T19:15:14.160701+00:00",
+  "updatedAt": "2026-12-14T19:20:25.327483+00:00",
+  "checkedAt": "2026-12-14T19:20:25.327483+00:00",
   "newestPublishedAt": "2026-12-14T20:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -195,6 +195,32 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-14T18:16:52.273000+00:00"
+    },
+    {
+      "id": "a6095fcb9070e8f7486a",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "مستجد جديد من OpenAI",
+      "titleOriginal": "Meet Skydive",
+      "dateLabel": "14 ديسمبر 2026",
+      "dateISO": "2026-12-14",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/meet-skydive",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Meet Skydive",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-14T18:00:00+00:00"
     },
     {
       "id": "891c95f19b71fd304942",
@@ -730,30 +756,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Accelerating Color’s beta development with open models"
-    },
-    {
-      "id": "b7f8caec7b9408681056",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "إعداد تقارير مفتوحة وموحدة لتقييمات التلاعب الضار الصادرة عن مكتب الذكاء الاصطناعي التابع للاتحاد الأوروبي",
-      "titleOriginal": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-14T19:15:14.160701+00:00"
+  "lastFastCheckAt": "2026-12-14T19:20:25.327483+00:00"
 }
