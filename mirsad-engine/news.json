@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-14T17:13:43.787786+00:00",
-  "checkedAt": "2026-12-14T17:13:43.787786+00:00",
-  "newestPublishedAt": "2026-12-14T17:00:57+00:00",
+  "updatedAt": "2026-12-14T17:18:45.903288+00:00",
+  "checkedAt": "2026-12-14T17:18:45.903288+00:00",
+  "newestPublishedAt": "2026-12-14T20:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "409e5201a59642f386ff",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "مستجد جديد من OpenAI",
+      "titleOriginal": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "dateLabel": "14 ديسمبر 2026",
+      "dateISO": "2026-12-14",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/norad-tracks-santa-2026",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-14T20:00:00+00:00"
+    },
     {
       "id": "891c95f19b71fd304942",
       "company": "NVIDIA",
@@ -715,35 +741,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-09T18:00:00+00:00"
-    },
-    {
-      "id": "de760d1fa697c8ab13a9",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "مستجد تقني",
-      "title": "تمكين المدفوعات الآمنة عبر الوكيل من خلال مدفوعات AgentCore",
-      "titleOriginal": "Enable safe agentic payments through your agent with AgentCore payments",
-      "dateLabel": "9 ديسمبر 2026",
-      "dateISO": "2026-12-09",
-      "category": "tools",
-      "importance": 78,
-      "summary": "توفر مدفوعات Amazon Bedrock AgentCore خاصية الدفع عبر الوكيل لوكيل التسوق الخاص بك. أضف عمليات الدفع عبر Stripe وPayPal وAmazon Pay من خلال واجهة برمجة تطبيقات واحدة، مع تطبيق المشتري المستضاف",
-      "summaryOriginal": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Enable safe agentic payments through your agent with AgentCore payments",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-09T17:59:42+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-14T17:13:43.787786+00:00"
+  "lastFastCheckAt": "2026-12-14T17:18:45.903288+00:00"
 }
