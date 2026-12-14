@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-14T23:43:46.311098+00:00",
-  "checkedAt": "2026-12-14T23:43:46.311098+00:00",
+  "updatedAt": "2026-12-14T23:48:50.930100+00:00",
+  "checkedAt": "2026-12-14T23:48:50.930100+00:00",
   "newestPublishedAt": "2026-12-14T21:49:44+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -484,6 +484,32 @@
       "searchAliases": "Hugging Face Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
     },
     {
+      "id": "719d0f855d6a9d519d31",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "كيف قامت Databox بدمج التخصيص في Genie باستخدام ذاكرة AgentCore من Amazon Bedrock",
+      "titleOriginal": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "models",
+      "importance": 92,
+      "summary": "منحت داتابوكس (Databox) لجيني (Genie)، محللها القائم على الذكاء الاصطناعي، ذاكرة طويلة الأجل مع ذاكرة AgentCore من أمازون بيدروك (Amazon Bedrock)، بحيث تحمل سياق كل مستخدم من محادثة إلى أخرى. اكتشف سبب",
+      "summaryOriginal": "Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user's context from one conversation to the next. See why a small team chose a managed memory service, how Genie loads memory before each turn, and the results after launching to every user.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T20:12:17+00:00"
+    },
+    {
       "id": "e171d688b457e4c36102",
       "company": "Hugging Face",
       "logoText": "HF",
@@ -815,30 +841,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore"
-    },
-    {
-      "id": "6cdbbefbccc9b8846b4f",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "مستجد تقني",
-      "title": "بناء وكلاء صوتيين للمحادثة على WebRTC باستخدام Amazon IVS",
-      "titleOriginal": "Build conversational voice agents on WebRTC with Amazon IVS",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "tools",
-      "importance": 78,
-      "summary": "تعرّف على كيفية إنشاء وكيل صوتي تفاعلي على WebRTC باستخدام Amazon IVS Real-Time Streaming وAmazon Nova 2.5 Sonic. تنضم خدمة Linux Go بدون واجهة إلى Amazon IVS s",
-      "summaryOriginal": "Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Amazon IVS stage, receives browser audio over WebRTC, and connects to Nova 2.5 Sonic through Amazon Bedrock to deliver low-latency, real-time conversations.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Build conversational voice agents on WebRTC with Amazon IVS"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-14T23:43:46.311098+00:00"
+  "lastFastCheckAt": "2026-12-14T23:48:50.930100+00:00"
 }
