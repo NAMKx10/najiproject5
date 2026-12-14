@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-14T23:13:30.493564+00:00",
-  "checkedAt": "2026-12-14T23:13:30.493564+00:00",
+  "updatedAt": "2026-12-14T23:18:35.623085+00:00",
+  "checkedAt": "2026-12-14T23:18:35.623085+00:00",
   "newestPublishedAt": "2026-12-14T21:49:44+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -484,6 +484,32 @@
       "searchAliases": "Hugging Face Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
     },
     {
+      "id": "98cdb0248880b96c9434",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "إطلاق أو تحديث",
+      "title": "إلى الأومنيفيرس: كيف يحول المطورون الأفكار إلى محاكاة باستخدام وكلاء الذكاء الاصطناعي المتقدمين",
+      "titleOriginal": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "models",
+      "importance": 92,
+      "summary": "يعني تحويل فكرة المحاكاة إلى تطبيق عملي تجميع الأصول، وربط الفيزياء والعرض، والتحقق من أن المشهد يتصرف كما هو مخطط له. المطور",
+      "summaryOriginal": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T17:00:35+00:00"
+    },
+    {
       "id": "650a9095fdff209c5838",
       "company": "Hugging Face",
       "logoText": "HF",
@@ -785,30 +811,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon Accelerate data preparation with the Amazon SageMaker AI optimizer"
-    },
-    {
-      "id": "ce51c8ac5d9e5bb20b92",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "مستجد تقني",
-      "title": "من الموافقة إلى الإنفاذ: كيف أنشأت هايلاند وأمازون ويب سيرفسز حوكمة وكلاء الذكاء الاصطناعي باستخدام AgentCore",
-      "titleOriginal": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "tools",
-      "importance": 78,
-      "summary": "قامت هايلاند وAWS ببناء واختبار نموذج أولي على Amazon Bedrock AgentCore يمنح كل إصدار من إصدارات وكلاء الذكاء الاصطناعي جواز سفر موقعًا ومعتمدًا من اللجنة ويتحقق منه في كل استدعاء",
-      "summaryOriginal": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause or revoke one agent version without stopping the others.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-14T23:13:30.493564+00:00"
+  "lastFastCheckAt": "2026-12-14T23:18:35.623085+00:00"
 }
