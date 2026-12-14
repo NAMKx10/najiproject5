@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-14T21:47:13.470956+00:00",
-  "checkedAt": "2026-12-14T21:47:13.470956+00:00",
-  "newestPublishedAt": "2026-12-14T20:02:11+00:00",
+  "updatedAt": "2026-12-14T21:52:15.532009+00:00",
+  "checkedAt": "2026-12-14T21:52:15.532009+00:00",
+  "newestPublishedAt": "2026-12-14T21:49:44+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "da68b21ce794fba9a711",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "الاستدلال البرمجي: تجميع الطلبات في برامج ذاتية التحقق",
+      "titleOriginal": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "dateLabel": "14 ديسمبر 2026",
+      "dateISO": "2026-12-14",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-14T21:49:44+00:00"
+    },
     {
       "id": "e34800988728249c55df",
       "company": "Amazon",
@@ -242,6 +268,32 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Meet Skydive",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-14T18:00:00+00:00"
+    },
+    {
+      "id": "e9d518691d406d5a3d4c",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "بحث",
+      "title": "هل التأمين هو الحل؟",
+      "titleOriginal": "Is insurance the answer?",
+      "dateLabel": "14 ديسمبر 2026",
+      "dateISO": "2026-12-14",
+      "category": "research",
+      "importance": 86,
+      "summary": "يستكشف دين بول كيف يمكن لشركات التأمين استخدام التقييمات المستقلة لتسعير مخاطر فقدان السيطرة على وكلاء الذكاء الاصطناعي الرائدين داخل مختبرات الأبحاث.",
+      "summaryOriginal": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/is-insurance-the-answer",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Is insurance the answer?",
       "collector": "github-fast",
       "collectors": [
         "github-fast"
@@ -719,51 +771,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU"
-    },
-    {
-      "id": "9d609910e924e38704c3",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "إعادة بناء التركيبات الجزيئية باستخدام الذكاء الاصطناعي",
-      "titleOriginal": "Reconstructing molecular structures with AI",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "models",
-      "importance": 92,
-      "summary": "قامت OpenAI وLigo Biosciences ببناء CryoAnalysisBench لاختبار الذكاء الاصطناعي في 100 مهمة من مهام المجهر الإلكتروني البارد. طابق GPT-6.2 Astra نتائج الخبراء في بعض البنى الجزيئية الأبسط.",
-      "summaryOriginal": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Reconstructing molecular structures with AI"
-    },
-    {
-      "id": "c8969ee571d652e735a3",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "يتحدث نظام تحويل النص إلى كلام (TTS) من Phonon الآن 15 لغة",
-      "titleOriginal": "Phonon TTS now speaks 15 languages",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/phonon-15-languages",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Phonon TTS now speaks 15 languages"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-14T21:47:13.470956+00:00"
+  "lastFastCheckAt": "2026-12-14T21:52:15.532009+00:00"
 }
