@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-14T23:53:56.926890+00:00",
-  "checkedAt": "2026-12-14T23:53:56.926890+00:00",
+  "updatedAt": "2026-12-14T23:59:06.292733+00:00",
+  "checkedAt": "2026-12-14T23:59:06.292733+00:00",
   "newestPublishedAt": "2026-12-14T21:49:44+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -484,6 +484,32 @@
       "searchAliases": "Hugging Face Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
     },
     {
+      "id": "b15ca1f5056521d291e3",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "أمان وسياسات",
+      "title": "مستجد جديد من Amazon",
+      "titleOriginal": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "dateLabel": "10 ديسمبر 2026",
+      "dateISO": "2026-12-10",
+      "category": "policy",
+      "importance": 88,
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the multi-tenant security and observability behind it.",
+      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-10T22:29:27+00:00"
+    },
+    {
       "id": "c30b3fa54ed2ec3fbc98",
       "company": "Amazon",
       "logoText": "AWS",
@@ -820,35 +846,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-10T09:18:08+00:00"
-    },
-    {
-      "id": "9d609910e924e38704c3",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "إعادة بناء التركيبات الجزيئية باستخدام الذكاء الاصطناعي",
-      "titleOriginal": "Reconstructing molecular structures with AI",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "models",
-      "importance": 92,
-      "summary": "قامت OpenAI وLigo Biosciences ببناء CryoAnalysisBench لاختبار الذكاء الاصطناعي في 100 مهمة من مهام المجهر الإلكتروني بالتبريد. طابق GPT-6.2 Astra نتائج الخبراء في بعض البنى الجزيئية الأبسط.",
-      "summaryOriginal": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Reconstructing molecular structures with AI",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T08:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-14T23:53:56.926890+00:00"
+  "lastFastCheckAt": "2026-12-14T23:59:06.292733+00:00"
 }
