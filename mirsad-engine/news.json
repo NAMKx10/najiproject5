@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-14T18:19:27.589142+00:00",
-  "checkedAt": "2026-12-14T18:19:27.589142+00:00",
+  "updatedAt": "2026-12-14T18:24:30.114461+00:00",
+  "checkedAt": "2026-12-14T18:24:30.114461+00:00",
   "newestPublishedAt": "2026-12-14T20:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -38,7 +38,7 @@
       "company": "Apple",
       "kind": "feed-fast",
       "ok": true,
-      "items": 3,
+      "items": 4,
       "error": null
     },
     {
@@ -119,6 +119,32 @@
       "publishedAt": "2026-12-14T20:00:00+00:00"
     },
     {
+      "id": "9657c97213ccadd20a4c",
+      "company": "Apple",
+      "logoText": "",
+      "type": "مستجد تقني",
+      "title": "توسّع Apple نطاق ذكاء Siri الاصطناعي ليكون أكثر فائدة مع تحديثات البرامج 27.3",
+      "titleOriginal": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
+      "dateLabel": "14 ديسمبر 2026",
+      "dateISO": "2026-12-14",
+      "category": "tools",
+      "importance": 78,
+      "summary": "تتوفر اليوم تحديثات البرنامج 27.3 التي تجعل الذكاء الاصطناعي لسيري أكثر قدرة، مما يسمح له بالمساعدة في مهام أكثر تعقيدًا عبر تطبيقات Apple وتقديم الدعم لمزيد من اللغات",
+      "summaryOriginal": "Available today, the 27.3 software updates make Siri AI even more capable, allowing it to help with more complex tasks across Apple apps and offering support for more languages.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates",
+      "sourceLabel": "Apple Newsroom",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Apple Apple expands Siri AI to be even more helpful with 27.3 software updates",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-14T18:17:32.169000+00:00"
+    },
+    {
       "id": "aa6d19620d0f96eb1f7d",
       "company": "Apple",
       "logoText": "",
@@ -169,6 +195,32 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-14T17:00:57+00:00"
+    },
+    {
+      "id": "533175054767b54a61d4",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "أعمال وشراكات",
+      "title": "في CodeRabbit، يحول المصمم الأفكار إلى برامج باستخدام Codex",
+      "titleOriginal": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "dateLabel": "14 ديسمبر 2026",
+      "dateISO": "2026-12-14",
+      "category": "business",
+      "importance": 82,
+      "summary": "من طلب السحب الأول لها إلى الرسوم المتحركة التي يحبها العملاء، تستخدم إيزابيلا وانغ Codex لنقل تصميماتها إلى مرحلة الإنتاج.",
+      "summaryOriginal": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
+      "source": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI At CodeRabbit, a designer turns ideas into software with Codex",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-14T00:00:00+00:00"
     },
     {
       "id": "80c8eb4e3c0f336559da",
@@ -694,56 +746,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Anthropic Announcements"
-    },
-    {
-      "id": "6929756b76604580dee1",
-      "company": "Anthropic",
-      "logoText": "A",
-      "type": "بحث",
-      "title": "تحديث تقييمات مخاطر التوافق والبحث والتطوير في مجال الذكاء الاصطناعي من تقرير المخاطر الصادر في أغسطس",
-      "titleOriginal": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "research",
-      "importance": 86,
-      "summary": "نحن ننشر تحديثين لتقرير المخاطر لشهر أغسطس 2026، بشأن المخاطر الكارثية الناجمة عن عدم التوافق وعن البحث والتطوير في مجال الذكاء الاصطناعي الآلي.",
-      "summaryOriginal": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://www.anthropic.com/news/risk-report-updates",
-      "sourceLabel": "Anthropic Newsroom",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Anthropic Updating the alignment and AI R&D risk assessments from our August Risk Report"
-    },
-    {
-      "id": "3457135529bf5953ee85",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "إطلاق أو تحديث",
-      "title": "ما يمكنك إنشاؤه في 24 ساعة باستخدام نماذج لغوية صغيرة على جهاز Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "titleOriginal": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "dateLabel": "9 ديسمبر 2026",
-      "dateISO": "2026-12-09",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-09T19:14:53+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-14T18:19:27.589142+00:00"
+  "lastFastCheckAt": "2026-12-14T18:24:30.114461+00:00"
 }
