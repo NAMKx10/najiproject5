@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-14T17:03:27.038581+00:00",
-  "checkedAt": "2026-12-14T17:03:27.038581+00:00",
-  "newestPublishedAt": "2026-12-11T19:00:00+00:00",
+  "updatedAt": "2026-12-14T17:08:31.513180+00:00",
+  "checkedAt": "2026-12-14T17:08:31.513180+00:00",
+  "newestPublishedAt": "2026-12-14T17:00:57+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "891c95f19b71fd304942",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "إطلاق أو تحديث",
+      "title": "في ماذا يجب أن تستثمر الشركات عندما تستمر نماذج الذكاء الاصطناعي في التحسن؟",
+      "titleOriginal": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "dateLabel": "14 ديسمبر 2026",
+      "dateISO": "2026-12-14",
+      "category": "models",
+      "importance": 92,
+      "summary": "ملاحظة المحرر: هذه المقالة جزء من سلسلة مدونات Nemotron Labs، التي تستكشف كيف تساعد أحدث النماذج ومجموعات البيانات وتقنيات التدريب المفتوحة الشركات على إنشاء",
+      "summaryOriginal": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA What Should Companies Invest in When AI Models Keep Getting Better?",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-14T17:00:57+00:00"
+    },
     {
       "id": "80c8eb4e3c0f336559da",
       "company": "OpenAI",
@@ -715,35 +741,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-09T17:59:42+00:00"
-    },
-    {
-      "id": "211c544605f00a1420d7",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "الوكلاء الذين يستيقظون: كيف تستمع CUGA وتتصرف وترد بالتقارير",
-      "titleOriginal": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "dateLabel": "9 ديسمبر 2026",
-      "dateISO": "2026-12-09",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-09T17:04:49+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-14T17:03:27.038581+00:00"
+  "lastFastCheckAt": "2026-12-14T17:08:31.513180+00:00"
 }
