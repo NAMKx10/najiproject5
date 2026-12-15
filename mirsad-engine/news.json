@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-15T16:32:51.428741+00:00",
-  "checkedAt": "2026-12-15T16:32:51.428741+00:00",
-  "newestPublishedAt": "2026-12-15T15:47:52+00:00",
+  "updatedAt": "2026-12-15T16:37:50.102684+00:00",
+  "checkedAt": "2026-12-15T16:37:50.102684+00:00",
+  "newestPublishedAt": "2026-12-15T16:34:45+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,58 @@
     }
   ],
   "items": [
+    {
+      "id": "6cf4017240d935354e6d",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "أمان وسياسات",
+      "title": "هندسة التسخير في الممارسة العملية: نقل Deep Insight من مرحلة التطوير إلى مرحلة الإنتاج",
+      "titleOriginal": "Harness engineering in practice: moving Deep Insight from development to production",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "policy",
+      "importance": 88,
+      "summary": "يثير نقل وكيل الذكاء الاصطناعي من مرحلة النموذج الأولي إلى مرحلة الإنتاج أسئلة صعبة: أين يتم تشغيل التعليمات البرمجية التي يولدها، وكيفية الحفاظ على حالة الجلسة عبر المكونات، وكيفية الحفاظ على",
+      "summaryOriginal": "Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code execution on AWS Fargate, Amazon S3 as a shared data hub, and a layered VPC security design.",
+      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Harness engineering in practice: moving Deep Insight from development to production",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-15T16:34:45+00:00"
+    },
+    {
+      "id": "1e82e22706040910d295",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "بناء سير عمل متعدد العوامل مع تدخل بشري باستخدام Amazon Bedrock AgentCore",
+      "titleOriginal": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أنشأ قسم تكنولوجيا التمويل في أمازون سير عمل متعدد العوامل مع تدخل بشري على Amazon Bedrock AgentCore لإدارة دورة حياة الحسابات المصرفية للشركات في أمازون.",
+      "summaryOriginal": "Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon's corporate bank accounts. This post covers the architecture, the event-driven reconciliation loop that coordinates five specialized agents, and the design decisions that keep Treasury in control of every irreversible action.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-15T16:32:34+00:00"
+    },
     {
       "id": "4ac9e619f9bcba6043c4",
       "company": "Hugging Face",
@@ -794,61 +846,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-10T18:52:09+00:00"
-    },
-    {
-      "id": "dd6b01c540da7ad26b94",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "تسريع إعداد البيانات باستخدام مُحسّن الذكاء الاصطناعي من Amazon SageMaker",
-      "titleOriginal": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "models",
-      "importance": 92,
-      "summary": "يُعدّ مُحسّن الذكاء الاصطناعي من Amazon SageMaker تجربةً موجهةً من قبل وكيل تأخذك من وصف المهمة إلى البيانات الجاهزة للتدريب. يتناول هذا المنشور خطوات إعداد البيانات",
-      "summaryOriginal": "Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labeled data, scoring its quality, labeling with confidence, deduplicating and formatting, then fine-tuning a small model to test the dataset.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Accelerate data preparation with the Amazon SageMaker AI optimizer",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T17:09:29+00:00"
-    },
-    {
-      "id": "5ed815c0495f2450d907",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "مستجد تقني",
-      "title": "من الموافقة إلى الإنفاذ: كيف أنشأت هايلاند وأمازون ويب سيرفسز حوكمة وكلاء الذكاء الاصطناعي باستخدام AgentCore",
-      "titleOriginal": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "tools",
-      "importance": 78,
-      "summary": "قامت هايلاند وAWS ببناء واختبار نموذج أولي على Amazon Bedrock AgentCore يمنح كل إصدار من إصدارات وكيل الذكاء الاصطناعي جواز سفر موقعًا ومعتمدًا من اللجنة ويتحقق منه في كل اتصال",
-      "summaryOriginal": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause or revoke one agent version without stopping the others.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T17:02:23+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-15T16:32:51.428741+00:00"
+  "lastFastCheckAt": "2026-12-15T16:37:50.102684+00:00"
 }
