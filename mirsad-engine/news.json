@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-15T19:20:11.184806+00:00",
-  "checkedAt": "2026-12-15T19:20:11.184806+00:00",
-  "newestPublishedAt": "2026-12-15T18:00:53+00:00",
+  "updatedAt": "2026-12-15T19:25:11.121282+00:00",
+  "checkedAt": "2026-12-15T19:25:11.121282+00:00",
+  "newestPublishedAt": "2026-12-15T19:22:56+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "082060d43c1dd3077177",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "مراقبة النماذج ومقارنتها وتحسينها باستخدام مراقبة النموذج عبر الإنترنت للذكاء الاصطناعي التوليدي في SageMaker AI Optimizer",
+      "titleOriginal": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "models",
+      "importance": 92,
+      "summary": "تقوم ميزة مراقبة النموذج عبر الإنترنت من Amazon SageMaker AI بتقييم إجابات نموذجك المباشرة مقابل معيار جودة كل بضع دقائق، دون أي تصنيفات للحقيقة الأساسية. قمنا بإعداده من البداية إلى النهاية",
+      "summaryOriginal": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-15T19:22:56+00:00"
+    },
     {
       "id": "cdbdf14565b5acb5242b",
       "company": "Hugging Face",
@@ -825,30 +851,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?"
-    },
-    {
-      "id": "09658f276d3c0214f8f5",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "نسخ تدفق على نطاق البيتابايت من Amazon S3 إلى Hugging Face Buckets",
-      "titleOriginal": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "dateLabel": "11 ديسمبر 2026",
-      "dateISO": "2026-12-11",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/hf-s3ream",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-15T19:20:11.184806+00:00"
+  "lastFastCheckAt": "2026-12-15T19:25:11.121282+00:00"
 }
