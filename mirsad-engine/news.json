@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-15T17:59:24.592334+00:00",
-  "checkedAt": "2026-12-15T17:59:24.592334+00:00",
-  "newestPublishedAt": "2026-12-15T16:39:10+00:00",
+  "updatedAt": "2026-12-15T18:03:54.850747+00:00",
+  "checkedAt": "2026-12-15T18:03:54.850747+00:00",
+  "newestPublishedAt": "2026-12-15T18:00:53+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "cdbdf14565b5acb5242b",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "إطلاق أو تحديث",
+      "title": "نموذج NVIDIA Kumo-Labs للتنبؤ باللغة الجدولية يجلب التعلم السياقي الجدولي إلى النماذج اللغوية الكبيرة (LLMs)",
+      "titleOriginal": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-15T18:00:53+00:00"
+    },
     {
       "id": "87c563465aeb207c577d",
       "company": "Amazon",
@@ -820,35 +846,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-10T21:29:28+00:00"
-    },
-    {
-      "id": "719d0f855d6a9d519d31",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "كيف قامت Databox بدمج التخصيص في Genie باستخدام ذاكرة AgentCore من Amazon Bedrock",
-      "titleOriginal": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "models",
-      "importance": 92,
-      "summary": "منحت داتابوكس (Databox) لجيني (Genie)، محللها القائم على الذكاء الاصطناعي، ذاكرة طويلة الأجل مع ذاكرة AgentCore من أمازون بيدروك (Amazon Bedrock)، بحيث تحمل سياق كل مستخدم من محادثة إلى أخرى. اكتشف سبب",
-      "summaryOriginal": "Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user's context from one conversation to the next. See why a small team chose a managed memory service, how Genie loads memory before each turn, and the results after launching to every user.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T20:12:17+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-15T17:59:24.592334+00:00"
+  "lastFastCheckAt": "2026-12-15T18:03:54.850747+00:00"
 }
