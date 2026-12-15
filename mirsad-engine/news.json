@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-15T19:35:18.114505+00:00",
-  "checkedAt": "2026-12-15T19:35:18.114505+00:00",
-  "newestPublishedAt": "2026-12-15T19:22:56+00:00",
+  "updatedAt": "2026-12-15T19:40:22.400397+00:00",
+  "checkedAt": "2026-12-15T19:40:22.400397+00:00",
+  "newestPublishedAt": "2026-12-15T19:38:01+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "b68db208baf965930958",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "تقديم دعم للتأثيرات الجديدة مع أدوات Amazon Bedrock Guardrails في إنشاء سياسة Amazon Bedrock AgentCore",
+      "titleOriginal": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "models",
+      "importance": 92,
+      "summary": "تدعم Amazon Bedrock Guardrails الآن أربعة تأثيرات جديدة في سياسة AgentCore: redactInput وredactOutput وsuppressOutput وinterruptOutput. تعرّف على كيفية التعبير عن هذه",
+      "summaryOriginal": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-15T19:38:01+00:00"
+    },
     {
       "id": "082060d43c1dd3077177",
       "company": "Amazon",
@@ -830,30 +856,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
-    },
-    {
-      "id": "81f46afb418b3e0cf03e",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "المجموعات والأفراد ولوحات الرسائل وArtifactory: متى يكون من المفيد السماح لمجموعة بالتحدث؟",
-      "titleOriginal": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "dateLabel": "11 ديسمبر 2026",
-      "dateISO": "2026-12-11",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/training-swarms-part-2",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-15T19:35:18.114505+00:00"
+  "lastFastCheckAt": "2026-12-15T19:40:22.400397+00:00"
 }
