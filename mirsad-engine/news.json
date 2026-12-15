@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-15T17:23:30.516644+00:00",
-  "checkedAt": "2026-12-15T17:23:30.516644+00:00",
+  "updatedAt": "2026-12-15T17:28:33.565049+00:00",
+  "checkedAt": "2026-12-15T17:28:33.565049+00:00",
   "newestPublishedAt": "2026-12-15T16:39:10+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -221,6 +221,32 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-15T15:13:08+00:00"
+    },
+    {
+      "id": "a5b431f4bd321fada920",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "كيف تسمح Meesho للذكاء الاصطناعي بتخليص طلبات السحب منخفضة المخاطر",
+      "titleOriginal": "How Meesho lets AI clear low-risk pull requests",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "models",
+      "importance": 92,
+      "summary": "تم تصميم نظام مراجعة التعليمات البرمجية في Meesho باستخدام GPT‑6.1 Sol وCodex SDK، وهو يتحقق من الأخطاء المثبتة ويحدد التغييرات عالية المخاطر للمراجعة البشرية.",
+      "summaryOriginal": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI How Meesho lets AI clear low-risk pull requests",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-15T08:00:00+00:00"
     },
     {
       "id": "1ac783f54bdbd1c54449",
@@ -820,35 +846,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-10T19:15:09+00:00"
-    },
-    {
-      "id": "817f737f0953a595dce9",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "مستجد جديد من Amazon",
-      "titleOriginal": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and whether a prompt, tool, or model change fixed them.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Track agent failures with continuous insights in Amazon Bedrock AgentCore",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T19:11:01+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-15T17:23:30.516644+00:00"
+  "lastFastCheckAt": "2026-12-15T17:28:33.565049+00:00"
 }
