@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-14T23:59:06.292733+00:00",
-  "checkedAt": "2026-12-14T23:59:06.292733+00:00",
+  "updatedAt": "2026-12-15T00:04:08.239242+00:00",
+  "checkedAt": "2026-12-15T00:04:08.239242+00:00",
   "newestPublishedAt": "2026-12-14T21:49:44+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -372,6 +372,32 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI At CodeRabbit, a designer turns ideas into software with Codex",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "id": "147289a8b16fed7b04ec",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "مستجد تقني",
+      "title": "كيف تبني الفرق في جميع أنحاء MIXI البرامج باستخدام Codex",
+      "titleOriginal": "How teams across MIXI build software with Codex",
+      "dateLabel": "14 ديسمبر 2026",
+      "dateISO": "2026-12-14",
+      "category": "tools",
+      "importance": 78,
+      "summary": "تستخدم MIXI منصة Codex لاختبار ألعاب الهاتف المحمول وإنشاء أدوات عبر الفرق. قام أحد الموظفين الذين لم يسبق لهم البرمجة بتوصيل روبوت بجهاز استشعار لإجراء تجربة في غضون أسبوع تقريبًا.",
+      "summaryOriginal": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/business/customer-stories/mixi-codex",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI How teams across MIXI build software with Codex",
       "collector": "github-fast",
       "collectors": [
         "github-fast"
@@ -820,35 +846,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-10T12:00:00+00:00"
-    },
-    {
-      "id": "d67fae76e27237bd87a3",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "QVAC TranscribePsy2: التعرف على الكلام متعدد اللغات بدقة أكبر، من الهاتف إلى وحدة معالجة الرسومات",
-      "titleOriginal": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T09:18:08+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-14T23:59:06.292733+00:00"
+  "lastFastCheckAt": "2026-12-15T00:04:08.239242+00:00"
 }
