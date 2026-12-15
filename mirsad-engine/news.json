@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-15T00:54:39.752023+00:00",
-  "checkedAt": "2026-12-15T00:54:39.752023+00:00",
+  "updatedAt": "2026-12-15T00:59:54.135078+00:00",
+  "checkedAt": "2026-12-15T00:59:54.135078+00:00",
   "newestPublishedAt": "2026-12-14T21:49:44+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -398,6 +398,32 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI How teams across MIXI build software with Codex",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "id": "8a6ad65524a920aa0916",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "مستجد تقني",
+      "title": "تحافظ Ollive AI على مراقبة ممثلي خدمة العملاء من خلال واجهة برمجة تطبيقات القرارات (Decisions API) وCodex",
+      "titleOriginal": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "dateLabel": "14 ديسمبر 2026",
+      "dateISO": "2026-12-14",
+      "category": "tools",
+      "importance": 78,
+      "summary": "تعمل Ollive AI على إنشاء طبقة تأمين لمسؤولية الذكاء الاصطناعي باستخدام واجهة برمجة التطبيقات (API) الخاصة بالقرارات للإبلاغ عن الانتهاكات المحتملة واستخدام Codex لاختبار الإصلاحات.",
+      "summaryOriginal": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Ollive AI keeps agents in check with the Decisions API and Codex",
       "collector": "github-fast",
       "collectors": [
         "github-fast"
@@ -820,35 +846,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-10T14:00:00+00:00"
-    },
-    {
-      "id": "c48f690cdf53174c58dc",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "أمان وسياسات",
-      "title": "معلومات إضافية عن الخصوصية للمستخدمين الأستراليين",
-      "titleOriginal": "Additional privacy information for Australian users",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "policy",
-      "importance": 88,
-      "summary": "تعرّف على المعلومات الشخصية التي قد تستخدمها برامج كمبيوتر OpenAI لإدارة الحسابات وتخصيص الخدمات للمستخدمين الأستراليين.",
-      "summaryOriginal": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
-      "source": "https://openai.com/policies/au-privacy-information",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Additional privacy information for Australian users",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T12:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-15T00:54:39.752023+00:00"
+  "lastFastCheckAt": "2026-12-15T00:59:54.135078+00:00"
 }
