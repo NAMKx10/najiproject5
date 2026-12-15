@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-15T15:11:33.953946+00:00",
-  "checkedAt": "2026-12-15T15:11:33.953946+00:00",
-  "newestPublishedAt": "2026-12-15T06:00:00+00:00",
+  "updatedAt": "2026-12-15T15:16:40.194341+00:00",
+  "checkedAt": "2026-12-15T15:16:40.194341+00:00",
+  "newestPublishedAt": "2026-12-15T15:13:08+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "2c67f8aa6c6ee7846266",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "إطلاق أو تحديث",
+      "title": "بناء نماذج أساسية جدولية قوية ومتكيفة مع المجال",
+      "titleOriginal": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Building Robust and Domain-Adapted Tabular Foundation Models",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-15T15:13:08+00:00"
+    },
     {
       "id": "1ac783f54bdbd1c54449",
       "company": "OpenAI",
@@ -820,35 +846,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-10T15:05:52+00:00"
-    },
-    {
-      "id": "1e4d5cda6063c23525a0",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "الاستثمار في سان فرانسيسكو",
-      "titleOriginal": "Investing in San Francisco",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "tools",
-      "importance": 78,
-      "summary": "تلتزم OpenAI بتقديم ما يصل إلى 100 مليون دولار في شكل قروض لصندوق تسريع الإسكان. والهدف من ذلك هو المساعدة في بدء مشاريع الإسكان المتعثرة في سان فرانسيسكو.",
-      "summaryOriginal": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/investing-in-san-francisco-housing",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Investing in San Francisco",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T15:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-15T15:11:33.953946+00:00"
+  "lastFastCheckAt": "2026-12-15T15:16:40.194341+00:00"
 }
