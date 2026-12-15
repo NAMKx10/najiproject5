@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-15T14:25:54.508250+00:00",
-  "checkedAt": "2026-12-15T14:25:54.508250+00:00",
-  "newestPublishedAt": "2026-12-14T21:49:44+00:00",
+  "updatedAt": "2026-12-15T14:30:56.083209+00:00",
+  "checkedAt": "2026-12-15T14:30:56.083209+00:00",
+  "newestPublishedAt": "2026-12-15T06:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "1ac783f54bdbd1c54449",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "أعمال وشراكات",
+      "title": "يتزايد استخدام الذكاء الاصطناعي. وكذلك الفجوة بين الشركات.",
+      "titleOriginal": "AI use is accelerating. So is the gap between companies.",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "business",
+      "importance": 82,
+      "summary": "ازداد استخدام الذكاء الاصطناعي في المؤسسات بأكثر من الضعف في عام 2026، وانتشرت الوكلاء عبر مختلف القطاعات. تعرّف على كيفية عمل الشركات الرائدة مع الذكاء الاصطناعي وكيفية الاستعداد للشركات العاملة بالوكلاء في عام 2027.",
+      "summaryOriginal": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
+      "source": "https://openai.com/index/enterprise-ai-in-2027",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI AI use is accelerating. So is the gap between companies.",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-15T06:00:00+00:00"
+    },
     {
       "id": "da68b21ce794fba9a711",
       "company": "Hugging Face",
@@ -820,35 +846,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-10T15:00:00+00:00"
-    },
-    {
-      "id": "3896a73a7fb6ac848414",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "مستجد جديد من OpenAI",
-      "titleOriginal": "Honoring human rights defenders",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/honoring-human-rights-defenders",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Honoring human rights defenders",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T14:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-15T14:25:54.508250+00:00"
+  "lastFastCheckAt": "2026-12-15T14:30:56.083209+00:00"
 }
