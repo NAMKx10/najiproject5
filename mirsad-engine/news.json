@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-15T16:37:50.102684+00:00",
-  "checkedAt": "2026-12-15T16:37:50.102684+00:00",
-  "newestPublishedAt": "2026-12-15T16:34:45+00:00",
+  "updatedAt": "2026-12-15T16:42:55.813666+00:00",
+  "checkedAt": "2026-12-15T16:42:55.813666+00:00",
+  "newestPublishedAt": "2026-12-15T16:39:10+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "87c563465aeb207c577d",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "عندما لا تكون الإجابة كافية: الانتقال من الأسئلة والأجوبة إلى وكلاء الدردشة في AWS Quick",
+      "titleOriginal": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "tools",
+      "importance": 78,
+      "summary": "تبدأ معظم الفرق بصندوق للأسئلة والأجوبة مرتبط بقاعدة معرفية، إلى أن يتوقف المستخدمون عن طرح الأسئلة ويبدأون في المطالبة باتخاذ إجراء. هذه المقالة هي نظرة صادقة على الانتقال من الأسئلة والأجوبة القائمة على قاعدة المعارف",
+      "summaryOriginal": "Most teams start with a Q&A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics shift.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-15T16:39:10+00:00"
+    },
     {
       "id": "6cf4017240d935354e6d",
       "company": "Amazon",
@@ -820,35 +846,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-10T19:11:01+00:00"
-    },
-    {
-      "id": "06a9fc16f557743d8747",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "مستجد جديد من Amazon",
-      "titleOriginal": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
-      "dateLabel": "10 ديسمبر 2026",
-      "dateISO": "2026-12-10",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already use for analytics.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-10T18:52:09+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-15T16:37:50.102684+00:00"
+  "lastFastCheckAt": "2026-12-15T16:42:55.813666+00:00"
 }
