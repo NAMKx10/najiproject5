@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-16T16:40:42.279010+00:00",
-  "checkedAt": "2026-12-16T16:40:42.279010+00:00",
-  "newestPublishedAt": "2026-12-16T12:20:44+00:00",
+  "updatedAt": "2026-12-16T16:45:48.025194+00:00",
+  "checkedAt": "2026-12-16T16:45:48.025194+00:00",
+  "newestPublishedAt": "2026-12-16T16:43:51+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "4392320a1a8e11784c28",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "الثقة العميقة في العمل: اسمح لممثلي خدمة العملاء بأن يقوموا بالمزيد، وفقًا لشروطك",
+      "titleOriginal": "Trust in Depth at work: Let agents do more, on your terms",
+      "dateLabel": "16 ديسمبر 2026",
+      "dateISO": "2026-12-16",
+      "category": "tools",
+      "importance": 78,
+      "summary": "يمكن لوكلاء الذكاء الاصطناعي الآن التصرف نيابة عن الشركة، وتزداد قيمتهم مع المسؤولية التي يمكنك منحها لهم بأمان. اتباع قاعدة واحدة لإعادة الحجز لدى شركة طيران من خلال القواعد الأربع",
+      "summaryOriginal": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside the agent let you delegate work that's hard to undo.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Trust in Depth at work: Let agents do more, on your terms",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-16T16:43:51+00:00"
+    },
     {
       "id": "adb5f2f2e0a6aa688031",
       "company": "Hugging Face",
@@ -725,35 +751,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-14T18:16:52.273000+00:00"
-    },
-    {
-      "id": "e9d518691d406d5a3d4c",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "بحث",
-      "title": "هل التأمين هو الحل؟",
-      "titleOriginal": "Is insurance the answer?",
-      "dateLabel": "14 ديسمبر 2026",
-      "dateISO": "2026-12-14",
-      "category": "research",
-      "importance": 86,
-      "summary": "يستكشف دين بول كيف يمكن لشركات التأمين استخدام التقييمات المستقلة لتسعير مخاطر فقدان السيطرة على وكلاء الذكاء الاصطناعي الرائدين داخل مختبرات الأبحاث.",
-      "summaryOriginal": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/is-insurance-the-answer",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Is insurance the answer?",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T18:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-16T16:01:18.429115+00:00",
-  "lastFastCheckAt": "2026-12-16T16:40:42.279010+00:00"
+  "lastFastCheckAt": "2026-12-16T16:45:48.025194+00:00"
 }
