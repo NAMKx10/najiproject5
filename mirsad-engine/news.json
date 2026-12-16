@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-16T15:39:54.817549+00:00",
-  "checkedAt": "2026-12-16T15:39:54.817549+00:00",
-  "newestPublishedAt": "2026-12-16T00:00:00+00:00",
+  "updatedAt": "2026-12-16T15:44:58.089081+00:00",
+  "checkedAt": "2026-12-16T15:44:58.089081+00:00",
+  "newestPublishedAt": "2026-12-16T12:20:44+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "adb5f2f2e0a6aa688031",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "سلسلة مذكرات هاجينج فيس",
+      "titleOriginal": "Hugging Face Memo Series",
+      "dateLabel": "16 ديسمبر 2026",
+      "dateISO": "2026-12-16",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Hugging Face Memo Series",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-16T12:20:44+00:00"
+    },
     {
       "id": "1d320f90d0c1934601f9",
       "company": "OpenAI",
@@ -710,30 +736,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "NVIDIA What Should Companies Invest in When AI Models Keep Getting Better?"
-    },
-    {
-      "id": "2c43e2bf2e4af7577fd0",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "بحث",
-      "title": "الحفاظ على الفهم البشري في عصر الذكاء الفائق",
-      "titleOriginal": "Preserving human understanding in the age of superintelligence",
-      "dateLabel": "14 ديسمبر 2026",
-      "dateISO": "2026-12-14",
-      "category": "research",
-      "importance": 86,
-      "summary": "توضح OpenAI كيف تخطط لإبقاء أبحاث الذكاء الاصطناعي تحت التوجيه البشري ولماذا لن تسعى إلى التحسين الذاتي التكراري الكامل.",
-      "summaryOriginal": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/preserving-human-understanding",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Preserving human understanding in the age of superintelligence"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-16T05:14:15.860486+00:00",
-  "lastFastCheckAt": "2026-12-16T15:39:54.817549+00:00"
+  "lastFastCheckAt": "2026-12-16T15:44:58.089081+00:00"
 }
