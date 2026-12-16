@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-16T10:15:18.196445+00:00",
-  "checkedAt": "2026-12-16T10:15:18.196445+00:00",
-  "newestPublishedAt": "2026-12-15T20:43:18+00:00",
+  "updatedAt": "2026-12-16T10:20:37.792014+00:00",
+  "checkedAt": "2026-12-16T10:20:37.792014+00:00",
+  "newestPublishedAt": "2026-12-16T00:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "1d320f90d0c1934601f9",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "كيف تحول Deutsche Telekom المحادثة إلى اتصال",
+      "titleOriginal": "How Deutsche Telekom turns conversation into connection",
+      "dateLabel": "16 ديسمبر 2026",
+      "dateISO": "2026-12-16",
+      "category": "models",
+      "importance": 92,
+      "summary": "اكتشف كيف تستخدم شركة Deutsche Telekom نماذج OpenAI وCodex لإنشاء ترجمة بالذكاء الاصطناعي في الوقت الفعلي للمكالمات الهاتفية، مما يكسر الحواجز اللغوية ويسرّع الابتكار.",
+      "summaryOriginal": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI How Deutsche Telekom turns conversation into connection",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-16T00:00:00+00:00"
+    },
     {
       "id": "f8345c3538af5d3c97f8",
       "company": "Amazon",
@@ -700,30 +726,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Ollive AI keeps agents in check with the Decisions API and Codex"
-    },
-    {
-      "id": "533175054767b54a61d4",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "أعمال وشراكات",
-      "title": "في CodeRabbit، يحول المصمم الأفكار إلى برامج باستخدام Codex",
-      "titleOriginal": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "dateLabel": "14 ديسمبر 2026",
-      "dateISO": "2026-12-14",
-      "category": "business",
-      "importance": 82,
-      "summary": "من طلب السحب الأول لها إلى الرسوم المتحركة التي يحبها العملاء، تستخدم إيزابيلا وانغ Codex لنقل تصميماتها إلى مرحلة الإنتاج.",
-      "summaryOriginal": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
-      "source": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI At CodeRabbit, a designer turns ideas into software with Codex"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-16T05:14:15.860486+00:00",
-  "lastFastCheckAt": "2026-12-16T10:15:18.196445+00:00"
+  "lastFastCheckAt": "2026-12-16T10:20:37.792014+00:00"
 }
