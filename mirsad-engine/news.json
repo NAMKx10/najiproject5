@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-16T05:12:54.965257+00:00",
-  "checkedAt": "2026-12-16T05:12:54.965257+00:00",
+  "updatedAt": "2026-12-16T05:14:15.860486+00:00",
+  "checkedAt": "2026-12-16T05:14:15.860486+00:00",
   "newestPublishedAt": "2026-12-15T20:43:18+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 7,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 4,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
@@ -93,7 +93,7 @@
   ],
   "items": [
     {
-      "id": "2a5871d6288e57024ba3",
+      "id": "f8345c3538af5d3c97f8",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "مستجد تقني",
@@ -103,23 +103,18 @@
       "dateISO": "2026-12-15",
       "category": "tools",
       "importance": 78,
-      "summary": "أعدت تشيرتشيل داونز نظام Paddock PRO، مساعد الرهانات بالذكاء الاصطناعي الوكيل على Amazon Bedrock، لاستخدامه على نطاق ديربي كنتاكي. مع مركز AWS للابتكار في مجال الذكاء الاصطناعي التوليدي، فإن الفريق",
+      "summary": "أعدت شركة تشيرشيل داونز نظام Paddock PRO، مساعدها للرهان القائم على الذكاء الاصطناعي الوكيل على Amazon Bedrock، لاستخدامه على نطاق ديربي كنتاكي. مع مركز AWS للابتكار في مجال الذكاء الاصطناعي التوليدي، فإن الفريق",
       "summaryOriginal": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T20:43:18+00:00"
+      "searchAliases": "Amazon How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock"
     },
     {
-      "id": "b68db208baf965930958",
+      "id": "aaa055aea7e8682e0727",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "إطلاق أو تحديث",
@@ -132,20 +127,15 @@
       "summary": "تدعم Amazon Bedrock Guardrails الآن أربعة تأثيرات جديدة في سياسة AgentCore: redactInput وredactOutput وsuppressOutput وinterruptOutput. تعرّف على كيفية التعبير عن هذه",
       "summaryOriginal": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring",
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T19:38:01+00:00"
+      "searchAliases": "Amazon Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring"
     },
     {
-      "id": "082060d43c1dd3077177",
+      "id": "b6ff51e2b08cdc4f7fa1",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "إطلاق أو تحديث",
@@ -155,20 +145,15 @@
       "dateISO": "2026-12-15",
       "category": "models",
       "importance": 92,
-      "summary": "تقوم ميزة مراقبة النموذج عبر الإنترنت من Amazon SageMaker AI بتقييم إجابات نموذجك المباشرة مقابل معيار جودة كل بضع دقائق، دون أي تصنيفات للحقيقة الأساسية. قمنا بإعداده من البداية إلى النهاية",
+      "summary": "تقوم ميزة مراقبة النموذج عبر الإنترنت من Amazon SageMaker AI بتقييم إجابات نموذجك المباشرة مقابل معيار جودة كل بضع دقائق، دون أي تصنيفات للحقيقة الأساسية. نقوم بإعداده من البداية إلى النهاية",
       "summaryOriginal": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer",
+      "source": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T19:22:56+00:00"
+      "searchAliases": "Amazon Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer"
     },
     {
       "id": "cdbdf14565b5acb5242b",
@@ -189,12 +174,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T18:00:53+00:00"
+      "searchAliases": "Hugging Face NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
     },
     {
       "id": "69b0f9e3da4c2433e417",
@@ -215,12 +195,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI The judgement bubble",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T18:00:00+00:00"
+      "searchAliases": "OpenAI The judgement bubble"
     },
     {
       "id": "48a78baafcf21826f189",
@@ -241,15 +216,10 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Dynamic Weird Machine Programming",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T18:00:00+00:00"
+      "searchAliases": "OpenAI Dynamic Weird Machine Programming"
     },
     {
-      "id": "87c563465aeb207c577d",
+      "id": "26bc91259ac780d79b05",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "مستجد تقني",
@@ -259,23 +229,18 @@
       "dateISO": "2026-12-15",
       "category": "tools",
       "importance": 78,
-      "summary": "تبدأ معظم الفرق بصندوق للأسئلة والأجوبة مرتبط بقاعدة معرفية، إلى أن يتوقف المستخدمون عن طرح الأسئلة ويبدأون في المطالبة باتخاذ إجراء. هذه المقالة هي نظرة صادقة على الانتقال من الأسئلة والأجوبة القائمة على قاعدة المعارف",
+      "summary": "تبدأ معظم الفرق بصندوق للأسئلة والأجوبة مرتبط بقاعدة معارف، حتى يتوقف المستخدمون عن طرح الأسئلة ويبدأون في المطالبة باتخاذ إجراء. هذه المقالة هي نظرة صادقة على الانتقال من الأسئلة والأجوبة القائمة على قاعدة المعرفة",
       "summaryOriginal": "Most teams start with a Q&A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics shift.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick",
+      "source": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T16:39:10+00:00"
+      "searchAliases": "Amazon When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick"
     },
     {
-      "id": "6cf4017240d935354e6d",
+      "id": "b40dec31b643bcee56f7",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "أمان وسياسات",
@@ -285,23 +250,18 @@
       "dateISO": "2026-12-15",
       "category": "policy",
       "importance": 88,
-      "summary": "يثير نقل وكيل الذكاء الاصطناعي من مرحلة النموذج الأولي إلى مرحلة الإنتاج أسئلة صعبة: أين يتم تشغيل التعليمات البرمجية التي يولدها، وكيفية الحفاظ على حالة الجلسة عبر المكونات، وكيفية الحفاظ على",
+      "summary": "يثير نقل وكيل الذكاء الاصطناعي من النموذج الأولي إلى الإنتاج أسئلة صعبة: أين يتم تشغيل التعليمات البرمجية التي يولدها، وكيفية الحفاظ على حالة الجلسة عبر المكونات، وكيفية الحفاظ على",
       "summaryOriginal": "Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code execution on AWS Fargate, Amazon S3 as a shared data hub, and a layered VPC security design.",
       "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production",
+      "source": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon Harness engineering in practice: moving Deep Insight from development to production",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T16:34:45+00:00"
+      "searchAliases": "Amazon Harness engineering in practice: moving Deep Insight from development to production"
     },
     {
-      "id": "1e82e22706040910d295",
+      "id": "148e810c2ba44a05246b",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "مستجد تقني",
@@ -314,17 +274,12 @@
       "summary": "أنشأ قسم تكنولوجيا التمويل في أمازون سير عمل متعدد العوامل مع تدخل بشري على Amazon Bedrock AgentCore لإدارة دورة حياة الحسابات المصرفية للشركات في أمازون.",
       "summaryOriginal": "Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon's corporate bank accounts. This post covers the architecture, the event-driven reconciliation loop that coordinates five specialized agents, and the design decisions that keep Treasury in control of every irreversible action.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore",
+      "source": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T16:32:34+00:00"
+      "searchAliases": "Amazon Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore"
     },
     {
       "id": "4ac9e619f9bcba6043c4",
@@ -345,12 +300,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T15:47:52+00:00"
+      "searchAliases": "Hugging Face Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
     },
     {
       "id": "2c67f8aa6c6ee7846266",
@@ -371,12 +321,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Building Robust and Domain-Adapted Tabular Foundation Models",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T15:13:08+00:00"
+      "searchAliases": "Hugging Face Building Robust and Domain-Adapted Tabular Foundation Models"
     },
     {
       "id": "a5b431f4bd321fada920",
@@ -397,12 +342,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI How Meesho lets AI clear low-risk pull requests",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T08:00:00+00:00"
+      "searchAliases": "OpenAI How Meesho lets AI clear low-risk pull requests"
     },
     {
       "id": "1ac783f54bdbd1c54449",
@@ -423,38 +363,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI AI use is accelerating. So is the gap between companies.",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T06:00:00+00:00"
-    },
-    {
-      "id": "7d1334e0fbab1a742965",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "إطلاق أو تحديث",
-      "title": "يصبح Phonon أصغر: فتح مصدر ثلاثة نماذج لتحويل النص إلى كلام من 12 ميجابايت إلى 22 ميجابايت",
-      "titleOriginal": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/phonon-small",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T00:00:00+00:00"
+      "searchAliases": "OpenAI AI use is accelerating. So is the gap between companies."
     },
     {
       "id": "de505f71a5727fd5f0d7",
@@ -475,41 +384,115 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Introducing Diffusers.js: local image, video and music generation in your browser",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T00:00:00+00:00"
+      "searchAliases": "Hugging Face Introducing Diffusers.js: local image, video and music generation in your browser"
     },
     {
-      "id": "da68b21ce794fba9a711",
+      "id": "7d1334e0fbab1a742965",
       "company": "Hugging Face",
       "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "الاستدلال البرمجي: تجميع الطلبات في برامج ذاتية التحقق",
-      "titleOriginal": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "dateLabel": "14 ديسمبر 2026",
-      "dateISO": "2026-12-14",
-      "category": "tools",
-      "importance": 78,
+      "type": "إطلاق أو تحديث",
+      "title": "يصبح Phonon أصغر: فتح مصدر ثلاثة نماذج لتحويل النص إلى كلام من 12 ميجابايت إلى 22 ميجابايت",
+      "titleOriginal": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "models",
+      "importance": 92,
       "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://huggingface.co/blog/phonon-small",
       "sourceLabel": "Hugging Face Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T21:49:44+00:00"
+      "searchAliases": "Hugging Face Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB"
     },
     {
-      "id": "e34800988728249c55df",
+      "id": "a3207aec852ccffbe2d6",
+      "company": "Anthropic",
+      "logoText": "A",
+      "type": "إطلاق أو تحديث",
+      "title": "إحباط عملية توظيف احتيالية",
+      "titleOriginal": "Disrupting a deceptive recruitment operation",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "models",
+      "importance": 92,
+      "summary": "يوضح تقريرنا بالتفصيل كيف تم استخدام كلود في عملية لتوظيف رعايا أجانب بشكل خادع في حرب روسيا ضد أوكرانيا، وكيف استجبنا لذلك.",
+      "summaryOriginal": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "sourceLabel": "Anthropic Newsroom",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Anthropic Disrupting a deceptive recruitment operation"
+    },
+    {
+      "id": "27f95254a2070f221a9f",
+      "company": "Anthropic",
+      "logoText": "A",
+      "type": "بحث",
+      "title": "السند المالي",
+      "titleOriginal": "Security",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "research",
+      "importance": 86,
+      "summary": "Anthropic هي شركة للبحث في مجال الذكاء الاصطناعي وسلامته تعمل على إنشاء أنظمة ذكاء اصطناعي موثوقة وقابلة للتفسير وقابلة للتوجيه.",
+      "summaryOriginal": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
+      "source": "https://www.anthropic.com/news/security",
+      "sourceLabel": "Anthropic Newsroom",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Anthropic Security"
+    },
+    {
+      "id": "abe9177f4a23e42879d7",
+      "company": "Anthropic",
+      "logoText": "A",
+      "type": "أمان وسياسات",
+      "title": "مبادئ السياسة لدمج المقيّمين المستقلين في شركات الذكاء الاصطناعي الرائدة",
+      "titleOriginal": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "policy",
+      "importance": 88,
+      "summary": "سبعة مبادئ للقوانين التي من شأنها دمج المقيّمين المستقلين داخل شركات الذكاء الاصطناعي الرائدة، والتي تغطي الوصول والاستقلالية والإبلاغ العام والإجراءات الحكومية.",
+      "summaryOriginal": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
+      "source": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "sourceLabel": "Anthropic Newsroom",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Anthropic Policy principles for embedding independent evaluators in frontier AI companies"
+    },
+    {
+      "id": "abc2eb382b2d046c3fec",
+      "company": "Anthropic",
+      "logoText": "A",
+      "type": "بحث",
+      "title": "السياسات",
+      "titleOriginal": "Policy",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "research",
+      "importance": 86,
+      "summary": "Anthropic هي شركة للبحث في مجال الذكاء الاصطناعي وسلامته تعمل على إنشاء أنظمة ذكاء اصطناعي موثوقة وقابلة للتفسير وقابلة للتوجيه.",
+      "summaryOriginal": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
+      "source": "https://www.anthropic.com/news/policy",
+      "sourceLabel": "Anthropic Newsroom",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Anthropic Policy"
+    },
+    {
+      "id": "963e0a8b6bb814b33648",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "أمان وسياسات",
@@ -519,49 +502,39 @@
       "dateISO": "2026-12-14",
       "category": "policy",
       "importance": 88,
-      "summary": "بعد نجاح المشروع التجريبي السريع من AWS، يعد نقله إلى مرحلة الإنتاج تحديًا مختلفًا: المزيد من الأشخاص، والمزيد من البيانات، وتوقعات أعلى للأمان والنتائج الفعلية.",
+      "summary": "بعد نجاح المشروع التجريبي السريع من AWS، يمثل نقله إلى مرحلة الإنتاج تحديًا مختلفًا: المزيد من الأشخاص، والمزيد من البيانات، وتوقعات أعلى للأمان والنتائج الفعلية.",
       "summaryOriginal": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure.",
       "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale",
+      "source": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T20:02:11+00:00"
+      "searchAliases": "Amazon From pilot to production: What it takes to deploy AWS Quick at enterprise scale"
     },
     {
       "id": "409e5201a59642f386ff",
       "company": "OpenAI",
       "logoText": "AI",
-      "type": "إطلاق أو تحديث",
+      "type": "مستجد تقني",
       "title": "مستجد جديد من OpenAI",
       "titleOriginal": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "dateLabel": "14 ديسمبر 2026",
       "dateISO": "2026-12-14",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "category": "tools",
+      "importance": 78,
+      "summary": "استكشف ثلاثة أنشطة للعطلات من OpenAI وNORAD في ورشة عمل العطلات. قم بتلبيس قزم، أو صمم لعبتك الخاصة، أو أضف لمستك الخاصة على قصة عطلة كلاسيكية.",
+      "summaryOriginal": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://openai.com/index/norad-tracks-santa-2026",
       "sourceLabel": "OpenAI",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T20:00:00+00:00"
+      "searchAliases": "OpenAI OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”"
     },
     {
-      "id": "ae7bee34d3389d65a32f",
+      "id": "a341b0a59e6d7cdc7a21",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "إطلاق أو تحديث",
@@ -574,20 +547,15 @@
       "summary": "في مؤتمر re:Invent 2026، كانت الوكلاء في صميم النقاش. تعرّف على الكيفية التي تساعدك بها الإصدارات الجديدة عبر Amazon Bedrock وAmazon Bedrock AgentCore وStrands Agents على التحكم",
       "summaryOriginal": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run agents.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands",
+      "source": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T18:44:07+00:00"
+      "searchAliases": "Amazon re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands"
     },
     {
-      "id": "9657c97213ccadd20a4c",
+      "id": "25319c73331fb6dcddde",
       "company": "Apple",
       "logoText": "",
       "type": "مستجد تقني",
@@ -597,23 +565,18 @@
       "dateISO": "2026-12-14",
       "category": "tools",
       "importance": 78,
-      "summary": "تتوفر اليوم تحديثات البرنامج 27.3 التي تجعل الذكاء الاصطناعي لسيري أكثر قدرة، مما يسمح له بالمساعدة في مهام أكثر تعقيدًا عبر تطبيقات Apple وتقديم الدعم لمزيد من اللغات",
+      "summary": "تتوفر اليوم تحديثات البرنامج 27.3 التي تجعل الذكاء الاصطناعي لسيري أكثر قدرة، مما يسمح له بالمساعدة في مهام أكثر تعقيدًا عبر تطبيقات أبل وتقديم الدعم لمزيد من اللغات",
       "summaryOriginal": "Available today, the 27.3 software updates make Siri AI even more capable, allowing it to help with more complex tasks across Apple apps and offering support for more languages.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates",
+      "source": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
       "sourceLabel": "Apple Newsroom",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Apple Apple expands Siri AI to be even more helpful with 27.3 software updates",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T18:17:32.169000+00:00"
+      "searchAliases": "Apple Apple expands Siri AI to be even more helpful with 27.3 software updates"
     },
     {
-      "id": "aa6d19620d0f96eb1f7d",
+      "id": "a70b7298124676e3622d",
       "company": "Apple",
       "logoText": "",
       "type": "مستجد تقني",
@@ -626,17 +589,12 @@
       "summary": "مع تحديثات البرامج 27.3 المتاحة اليوم، يصبح الذكاء الاصطناعي لسيري أكثر فائدة، مما يجعل إنجاز المهام عبر منتجات Apple أسهل من أي وقت مضى.",
       "summaryOriginal": "With the 27.3 software updates available today, Siri AI becomes even more helpful, making it easier than ever to get things done across Apple products.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai",
+      "source": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
       "sourceLabel": "Apple Newsroom",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Apple 10 things to try with Siri AI",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T18:16:52.273000+00:00"
+      "searchAliases": "Apple 10 things to try with Siri AI"
     },
     {
       "id": "a6095fcb9070e8f7486a",
@@ -657,12 +615,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Meet Skydive",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T18:00:00+00:00"
+      "searchAliases": "OpenAI Meet Skydive"
     },
     {
       "id": "e9d518691d406d5a3d4c",
@@ -683,15 +636,10 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Is insurance the answer?",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T18:00:00+00:00"
+      "searchAliases": "OpenAI Is insurance the answer?"
     },
     {
-      "id": "891c95f19b71fd304942",
+      "id": "40999d07664c6211d0b6",
       "company": "NVIDIA",
       "logoText": "NV",
       "type": "إطلاق أو تحديث",
@@ -701,20 +649,15 @@
       "dateISO": "2026-12-14",
       "category": "models",
       "importance": 92,
-      "summary": "ملاحظة المحرر: هذه المقالة جزء من سلسلة مدونات Nemotron Labs، التي تستكشف كيف تساعد أحدث النماذج ومجموعات البيانات وتقنيات التدريب المفتوحة الشركات على إنشاء",
+      "summary": "ملاحظة المحرر: هذه المقالة جزء من سلسلة مدونات Nemotron Labs، التي تستكشف كيف تساعد أحدث النماذج ومجموعات البيانات وتقنيات التدريب المفتوحة الشركات على بناء",
       "summaryOriginal": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
+      "source": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
       "sourceLabel": "NVIDIA Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "NVIDIA What Should Companies Invest in When AI Models Keep Getting Better?",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T17:00:57+00:00"
+      "searchAliases": "NVIDIA What Should Companies Invest in When AI Models Keep Getting Better?"
     },
     {
       "id": "2c43e2bf2e4af7577fd0",
@@ -735,64 +678,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Preserving human understanding in the age of superintelligence",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T12:00:00+00:00"
-    },
-    {
-      "id": "533175054767b54a61d4",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "أعمال وشراكات",
-      "title": "في CodeRabbit، يحول المصمم الأفكار إلى برامج باستخدام Codex",
-      "titleOriginal": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "dateLabel": "14 ديسمبر 2026",
-      "dateISO": "2026-12-14",
-      "category": "business",
-      "importance": 82,
-      "summary": "من طلب السحب الأول لها إلى الرسوم المتحركة التي يحبها العملاء، تستخدم إيزابيلا وانغ Codex لنقل تصميماتها إلى مرحلة الإنتاج.",
-      "summaryOriginal": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
-      "source": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI At CodeRabbit, a designer turns ideas into software with Codex",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T00:00:00+00:00"
-    },
-    {
-      "id": "147289a8b16fed7b04ec",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "كيف تبني الفرق في جميع أنحاء MIXI البرامج باستخدام Codex",
-      "titleOriginal": "How teams across MIXI build software with Codex",
-      "dateLabel": "14 ديسمبر 2026",
-      "dateISO": "2026-12-14",
-      "category": "tools",
-      "importance": 78,
-      "summary": "تستخدم MIXI منصة Codex لاختبار ألعاب الهاتف المحمول وإنشاء أدوات عبر الفرق. قام أحد الموظفين الذين لم يسبق لهم البرمجة بتوصيل روبوت بجهاز استشعار لإجراء تجربة في غضون أسبوع تقريبًا.",
-      "summaryOriginal": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/business/customer-stories/mixi-codex",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI How teams across MIXI build software with Codex",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T00:00:00+00:00"
+      "searchAliases": "OpenAI Preserving human understanding in the age of superintelligence"
     },
     {
       "id": "8a6ad65524a920aa0916",
@@ -813,57 +699,30 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Ollive AI keeps agents in check with the Decisions API and Codex",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T00:00:00+00:00"
+      "searchAliases": "OpenAI Ollive AI keeps agents in check with the Decisions API and Codex"
     },
     {
-      "id": "80c8eb4e3c0f336559da",
+      "id": "533175054767b54a61d4",
       "company": "OpenAI",
       "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "نقدم لكم GPT‑6.3 Astra",
-      "titleOriginal": "Introducing GPT‑6.3 Astra",
-      "dateLabel": "11 ديسمبر 2026",
-      "dateISO": "2026-12-11",
-      "category": "models",
-      "importance": 92,
-      "summary": "نقدم لكم GPT‑6.3 Astra، نموذجنا الرائد الجديد لأصعب أعمالكم.",
-      "summaryOriginal": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "type": "أعمال وشراكات",
+      "title": "في CodeRabbit، يحول المصمم الأفكار إلى برامج باستخدام Codex",
+      "titleOriginal": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "dateLabel": "14 ديسمبر 2026",
+      "dateISO": "2026-12-14",
+      "category": "business",
+      "importance": 82,
+      "summary": "من طلب السحب الأول لها إلى الرسوم المتحركة التي يحبها العملاء، تستخدم إيزابيلا وانغ Codex لنقل تصميماتها إلى مرحلة الإنتاج.",
+      "summaryOriginal": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
+      "source": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "sourceLabel": "OpenAI",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Introducing GPT‑6.3 Astra"
-    },
-    {
-      "id": "59bbb6fa705a06633fa2",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "نقدم لكم الوكلاء المُدارين من Claude لأمازون بيدروك (معاينة)",
-      "titleOriginal": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-      "dateLabel": "11 ديسمبر 2026",
-      "dateISO": "2026-12-11",
-      "category": "models",
-      "importance": 92,
-      "summary": "أصبحت الوكلاء المُدارون من Claude لخدمة Amazon Bedrock الآن في مرحلة المعاينة. تعمل حلقة الوكيل المُدار من Anthropic كخدمة AWS: تعمل استدعاءات النموذج ضمن دور IAM في حسابك، وتتم إدارة",
-      "summaryOriginal": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Introducing Claude Managed Agents for Amazon Bedrock (preview)"
+      "searchAliases": "OpenAI At CodeRabbit, a designer turns ideas into software with Codex"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-14T14:08:45.863784+00:00",
-  "lastFastCheckAt": "2026-12-16T05:12:54.965257+00:00"
+  "lastDeepCheckAt": "2026-12-16T05:14:15.860486+00:00"
 }
