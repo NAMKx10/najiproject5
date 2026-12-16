@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-16T15:55:20.887879+00:00",
-  "checkedAt": "2026-12-16T15:55:20.887879+00:00",
+  "updatedAt": "2026-12-16T16:00:20.995011+00:00",
+  "checkedAt": "2026-12-16T16:00:20.995011+00:00",
   "newestPublishedAt": "2026-12-16T12:20:44+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -570,6 +570,32 @@
       "searchAliases": "Anthropic Policy"
     },
     {
+      "id": "e9d518691d406d5a3d4c",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "بحث",
+      "title": "هل التأمين هو الحل؟",
+      "titleOriginal": "Is insurance the answer?",
+      "dateLabel": "14 ديسمبر 2026",
+      "dateISO": "2026-12-14",
+      "category": "research",
+      "importance": 86,
+      "summary": "يستكشف دين بول كيف يمكن لشركات التأمين استخدام التقييمات المستقلة لتسعير مخاطر فقدان السيطرة على وكلاء الذكاء الاصطناعي الرائدين داخل مختبرات الأبحاث.",
+      "summaryOriginal": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/is-insurance-the-answer",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Is insurance the answer?",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-14T18:00:00+00:00"
+    },
+    {
       "id": "891c95f19b71fd304942",
       "company": "NVIDIA",
       "logoText": "NV",
@@ -725,30 +751,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Apple 10 things to try with Siri AI"
-    },
-    {
-      "id": "a6095fcb9070e8f7486a",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "مستجد جديد من OpenAI",
-      "titleOriginal": "Meet Skydive",
-      "dateLabel": "14 ديسمبر 2026",
-      "dateISO": "2026-12-14",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/meet-skydive",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Meet Skydive"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-16T05:14:15.860486+00:00",
-  "lastFastCheckAt": "2026-12-16T15:55:20.887879+00:00"
+  "lastFastCheckAt": "2026-12-16T16:00:20.995011+00:00"
 }
