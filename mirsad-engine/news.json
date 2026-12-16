@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-16T16:00:20.995011+00:00",
-  "checkedAt": "2026-12-16T16:00:20.995011+00:00",
+  "updatedAt": "2026-12-16T16:01:18.429115+00:00",
+  "checkedAt": "2026-12-16T16:01:18.429115+00:00",
   "newestPublishedAt": "2026-12-16T12:20:44+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 7,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 4,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
@@ -111,12 +111,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Hugging Face Memo Series",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-16T12:20:44+00:00"
+      "searchAliases": "Hugging Face Hugging Face Memo Series"
     },
     {
       "id": "1d320f90d0c1934601f9",
@@ -137,12 +132,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI How Deutsche Telekom turns conversation into connection",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-16T00:00:00+00:00"
+      "searchAliases": "OpenAI How Deutsche Telekom turns conversation into connection"
     },
     {
       "id": "1859e3c5f38ddc32063d",
@@ -163,12 +153,49 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-16T00:00:00+00:00"
+      "searchAliases": "Hugging Face tokenizers v1.0.0: Faster. Correct. Everywhere."
+    },
+    {
+      "id": "b628f90659f5543457bd",
+      "company": "Anthropic",
+      "logoText": "A",
+      "type": "بحث",
+      "title": "الإعلانات",
+      "titleOriginal": "Announcements",
+      "dateLabel": "16 ديسمبر 2026",
+      "dateISO": "2026-12-16",
+      "category": "research",
+      "importance": 86,
+      "summary": "Anthropic هي شركة للبحث في مجال الذكاء الاصطناعي وسلامته تعمل على إنشاء أنظمة ذكاء اصطناعي موثوقة وقابلة للتفسير وقابلة للتوجيه.",
+      "summaryOriginal": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
+      "source": "https://www.anthropic.com/news/announcements",
+      "sourceLabel": "Anthropic Newsroom",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Anthropic Announcements"
+    },
+    {
+      "id": "832e5970b2824a56c222",
+      "company": "Anthropic",
+      "logoText": "A",
+      "type": "إطلاق أو تحديث",
+      "title": "النهوض بمعيار الأجهزة النموذجي بالتعاون مع Arm",
+      "titleOriginal": "Advancing the Model Hardware Standard with Arm",
+      "dateLabel": "16 ديسمبر 2026",
+      "dateISO": "2026-12-16",
+      "category": "models",
+      "importance": 92,
+      "summary": "نحن نعمل مع Arm وHHMI Janelia لتوسيع نطاق الأجهزة المادية التي يمكن لوكلاء الذكاء الاصطناعي تشغيلها من خلال معيار الأجهزة النموذجي.",
+      "summaryOriginal": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "sourceLabel": "Anthropic Newsroom",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Anthropic Advancing the Model Hardware Standard with Arm"
     },
     {
       "id": "f8345c3538af5d3c97f8",
@@ -181,7 +208,7 @@
       "dateISO": "2026-12-15",
       "category": "tools",
       "importance": 78,
-      "summary": "أعدت شركة تشيرشيل داونز نظام Paddock PRO، مساعدها للرهان القائم على الذكاء الاصطناعي الوكيل على Amazon Bedrock، لاستخدامه على نطاق ديربي كنتاكي. مع مركز AWS للابتكار في مجال الذكاء الاصطناعي التوليدي، فإن الفريق",
+      "summary": "أعدت تشيرتشيل داونز منصة Paddock PRO، مساعدها للرهان القائم على الذكاء الاصطناعي الوكيل على Amazon Bedrock، لتناسب حجم سباق كنتاكي ديربي. مع مركز AWS للابتكار في مجال الذكاء الاصطناعي التوليدي، فإن الفريق",
       "summaryOriginal": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
@@ -223,7 +250,7 @@
       "dateISO": "2026-12-15",
       "category": "models",
       "importance": 92,
-      "summary": "تقوم ميزة مراقبة النموذج عبر الإنترنت من Amazon SageMaker AI بتقييم إجابات نموذجك المباشرة مقابل معيار جودة كل بضع دقائق، دون أي تصنيفات للحقيقة الأساسية. نقوم بإعداده من البداية إلى النهاية",
+      "summary": "تقوم ميزة مراقبة النموذج عبر الإنترنت من Amazon SageMaker AI بتقييم إجابات نموذجك المباشرة مقابل معيار جودة كل بضع دقائق، دون أي تسميات للحقيقة الأساسية. قمنا بإعداده من البداية إلى النهاية",
       "summaryOriginal": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
@@ -255,6 +282,27 @@
       "searchAliases": "Hugging Face NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
     },
     {
+      "id": "48a78baafcf21826f189",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "البرمجة الديناميكية للآلة الغريبة",
+      "titleOriginal": "Dynamic Weird Machine Programming",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "models",
+      "importance": 92,
+      "summary": "استخدمت OpenAI تقنية GPT-6 Cyber وبرمجة الآلات الغريبة الديناميكية لتقييم ثغرة أمنية في NGINX HTTP/2. قد تكون بعض الثغرات قابلة للاستغلال بشكل أكثر موثوقية مما كان يُعتقد سابقًا",
+      "summaryOriginal": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/dynamic-weird-machine-programming",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Dynamic Weird Machine Programming"
+    },
+    {
       "id": "69b0f9e3da4c2433e417",
       "company": "OpenAI",
       "logoText": "AI",
@@ -276,27 +324,6 @@
       "searchAliases": "OpenAI The judgement bubble"
     },
     {
-      "id": "48a78baafcf21826f189",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "البرمجة الديناميكية للآلة الغريبة",
-      "titleOriginal": "Dynamic Weird Machine Programming",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "models",
-      "importance": 92,
-      "summary": "استخدمت OpenAI GPT-6 Cyber وبرمجة الآلات الغريبة الديناميكية لتقييم ثغرة أمنية في NGINX HTTP/2. قد تكون بعض الثغرات قابلة للاستغلال بشكل أكثر موثوقية مما كان يُعتقد سابقًا",
-      "summaryOriginal": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/dynamic-weird-machine-programming",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Dynamic Weird Machine Programming"
-    },
-    {
       "id": "26bc91259ac780d79b05",
       "company": "Amazon",
       "logoText": "AWS",
@@ -307,7 +334,7 @@
       "dateISO": "2026-12-15",
       "category": "tools",
       "importance": 78,
-      "summary": "تبدأ معظم الفرق بصندوق للأسئلة والأجوبة مرتبط بقاعدة معارف، حتى يتوقف المستخدمون عن طرح الأسئلة ويبدأون في المطالبة باتخاذ إجراء. هذه المقالة هي نظرة صادقة على الانتقال من الأسئلة والأجوبة القائمة على قاعدة المعرفة",
+      "summary": "تبدأ معظم الفرق بصندوق للأسئلة والأجوبة مرتبط بقاعدة معرفية، إلى أن يتوقف المستخدمون عن طرح الأسئلة ويبدأون في المطالبة باتخاذ إجراء. هذه المقالة هي نظرة صادقة على الانتقال من الأسئلة والأجوبة في قاعدة المعارف",
       "summaryOriginal": "Most teams start with a Q&A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics shift.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
@@ -570,84 +597,6 @@
       "searchAliases": "Anthropic Policy"
     },
     {
-      "id": "e9d518691d406d5a3d4c",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "بحث",
-      "title": "هل التأمين هو الحل؟",
-      "titleOriginal": "Is insurance the answer?",
-      "dateLabel": "14 ديسمبر 2026",
-      "dateISO": "2026-12-14",
-      "category": "research",
-      "importance": 86,
-      "summary": "يستكشف دين بول كيف يمكن لشركات التأمين استخدام التقييمات المستقلة لتسعير مخاطر فقدان السيطرة على وكلاء الذكاء الاصطناعي الرائدين داخل مختبرات الأبحاث.",
-      "summaryOriginal": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/is-insurance-the-answer",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Is insurance the answer?",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T18:00:00+00:00"
-    },
-    {
-      "id": "891c95f19b71fd304942",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "إطلاق أو تحديث",
-      "title": "في ماذا يجب أن تستثمر الشركات عندما تستمر نماذج الذكاء الاصطناعي في التحسن؟",
-      "titleOriginal": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "dateLabel": "14 ديسمبر 2026",
-      "dateISO": "2026-12-14",
-      "category": "models",
-      "importance": 92,
-      "summary": "ملاحظة المحرر: هذه المقالة جزء من سلسلة مدونات Nemotron Labs، التي تستكشف كيف تساعد أحدث النماذج ومجموعات البيانات وتقنيات التدريب المفتوحة الشركات على بناء",
-      "summaryOriginal": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA What Should Companies Invest in When AI Models Keep Getting Better?",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T17:00:57+00:00"
-    },
-    {
-      "id": "2c43e2bf2e4af7577fd0",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "بحث",
-      "title": "الحفاظ على الفهم البشري في عصر الذكاء الفائق",
-      "titleOriginal": "Preserving human understanding in the age of superintelligence",
-      "dateLabel": "14 ديسمبر 2026",
-      "dateISO": "2026-12-14",
-      "category": "research",
-      "importance": 86,
-      "summary": "توضح OpenAI كيف تخطط لإبقاء أبحاث الذكاء الاصطناعي تحت التوجيه البشري ولماذا لن تسعى إلى التحسين الذاتي التكراري الكامل.",
-      "summaryOriginal": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/preserving-human-understanding",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Preserving human understanding in the age of superintelligence",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T12:00:00+00:00"
-    },
-    {
       "id": "963e0a8b6bb814b33648",
       "company": "Amazon",
       "logoText": "AWS",
@@ -658,7 +607,7 @@
       "dateISO": "2026-12-14",
       "category": "policy",
       "importance": 88,
-      "summary": "بعد نجاح المشروع التجريبي السريع من AWS، يمثل نقله إلى مرحلة الإنتاج تحديًا مختلفًا: المزيد من الأشخاص، والمزيد من البيانات، وتوقعات أعلى للأمان والنتائج الفعلية.",
+      "summary": "بعد نجاح المشروع التجريبي السريع من AWS، يصبح نقله إلى مرحلة الإنتاج تحديًا مختلفًا: المزيد من الأشخاص، والمزيد من البيانات، وتوقعات أعلى للأمان والنتائج الفعلية.",
       "summaryOriginal": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure.",
       "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
@@ -721,7 +670,7 @@
       "dateISO": "2026-12-14",
       "category": "tools",
       "importance": 78,
-      "summary": "تتوفر اليوم تحديثات البرنامج 27.3 التي تجعل الذكاء الاصطناعي لسيري أكثر قدرة، مما يسمح له بالمساعدة في مهام أكثر تعقيدًا عبر تطبيقات أبل وتقديم الدعم لمزيد من اللغات",
+      "summary": "تتوفر اليوم تحديثات البرنامج 27.3 التي تجعل الذكاء الاصطناعي لسيري أكثر قدرة، مما يسمح له بالمساعدة في مهام أكثر تعقيدًا عبر تطبيقات Apple وتقديم الدعم لمزيد من اللغات",
       "summaryOriginal": "Available today, the 27.3 software updates make Siri AI even more capable, allowing it to help with more complex tasks across Apple apps and offering support for more languages.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
@@ -751,9 +700,29 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Apple 10 things to try with Siri AI"
+    },
+    {
+      "id": "a6095fcb9070e8f7486a",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "تعرّف على Skydive",
+      "titleOriginal": "Meet Skydive",
+      "dateLabel": "14 ديسمبر 2026",
+      "dateISO": "2026-12-14",
+      "category": "models",
+      "importance": 92,
+      "summary": "يتيح Skydive لـ ChatGPT رؤية جهاز Mac الخاص بك وتشغيله في الوقت الفعلي. أعطه تعليمات مكتوبة أو صوتية ووجّهه أثناء عمله.",
+      "summaryOriginal": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/meet-skydive",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Meet Skydive"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-16T05:14:15.860486+00:00",
-  "lastFastCheckAt": "2026-12-16T16:00:20.995011+00:00"
+  "lastDeepCheckAt": "2026-12-16T16:01:18.429115+00:00"
 }
