@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-16T15:34:49.249709+00:00",
-  "checkedAt": "2026-12-16T15:34:49.249709+00:00",
+  "updatedAt": "2026-12-16T15:39:54.817549+00:00",
+  "checkedAt": "2026-12-16T15:39:54.817549+00:00",
   "newestPublishedAt": "2026-12-16T00:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -112,6 +112,32 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI How Deutsche Telekom turns conversation into connection",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-16T00:00:00+00:00"
+    },
+    {
+      "id": "1859e3c5f38ddc32063d",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "tokenizers v1.0.0: أسرع. صحيح. في كل مكان.",
+      "titleOriginal": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "dateLabel": "16 ديسمبر 2026",
+      "dateISO": "2026-12-16",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/tokenizers-v1-release",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face tokenizers v1.0.0: Faster. Correct. Everywhere.",
       "collector": "github-fast",
       "collectors": [
         "github-fast"
@@ -705,30 +731,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Preserving human understanding in the age of superintelligence"
-    },
-    {
-      "id": "8a6ad65524a920aa0916",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "تحافظ Ollive AI على مراقبة ممثلي خدمة العملاء من خلال واجهة برمجة تطبيقات القرارات (Decisions API) وCodex",
-      "titleOriginal": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "dateLabel": "14 ديسمبر 2026",
-      "dateISO": "2026-12-14",
-      "category": "tools",
-      "importance": 78,
-      "summary": "تعمل Ollive AI على إنشاء طبقة تأمين لمسؤولية الذكاء الاصطناعي باستخدام واجهة برمجة التطبيقات (API) الخاصة بالقرارات للإبلاغ عن الانتهاكات المحتملة واستخدام Codex لاختبار الإصلاحات.",
-      "summaryOriginal": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Ollive AI keeps agents in check with the Decisions API and Codex"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-16T05:14:15.860486+00:00",
-  "lastFastCheckAt": "2026-12-16T15:34:49.249709+00:00"
+  "lastFastCheckAt": "2026-12-16T15:39:54.817549+00:00"
 }
