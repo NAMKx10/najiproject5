@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-16T17:01:11.772482+00:00",
-  "checkedAt": "2026-12-16T17:01:11.772482+00:00",
+  "updatedAt": "2026-12-16T17:06:20.824688+00:00",
+  "checkedAt": "2026-12-16T17:06:20.824688+00:00",
   "newestPublishedAt": "2026-12-16T16:43:51+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -222,6 +222,32 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Anthropic Advancing the Model Hardware Standard with Arm"
+    },
+    {
+      "id": "d63f5eab9b1a67eecb06",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "أمان وسياسات",
+      "title": "مستجد جديد من OpenAI",
+      "titleOriginal": "How Brex is testing Daybreak to speed up security reviews",
+      "dateLabel": "16 ديسمبر 2026",
+      "dateISO": "2026-12-16",
+      "category": "policy",
+      "importance": 88,
+      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
+      "source": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI How Brex is testing Daybreak to speed up security reviews",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-16T00:00:00+00:00"
     },
     {
       "id": "f8345c3538af5d3c97f8",
@@ -725,35 +751,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-14T18:17:32.169000+00:00"
-    },
-    {
-      "id": "aa6d19620d0f96eb1f7d",
-      "company": "Apple",
-      "logoText": "",
-      "type": "مستجد تقني",
-      "title": "10 أشياء يجب تجربتها مع الذكاء الاصطناعي لسيري",
-      "titleOriginal": "10 things to try with Siri AI",
-      "dateLabel": "14 ديسمبر 2026",
-      "dateISO": "2026-12-14",
-      "category": "tools",
-      "importance": 78,
-      "summary": "مع تحديثات البرامج 27.3 المتاحة اليوم، يصبح الذكاء الاصطناعي لسيري أكثر فائدة، مما يجعل إنجاز المهام عبر منتجات أبل أسهل من أي وقت مضى.",
-      "summaryOriginal": "With the 27.3 software updates available today, Siri AI becomes even more helpful, making it easier than ever to get things done across Apple products.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai",
-      "sourceLabel": "Apple Newsroom",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Apple 10 things to try with Siri AI",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T18:16:52.273000+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-16T16:01:18.429115+00:00",
-  "lastFastCheckAt": "2026-12-16T17:01:11.772482+00:00"
+  "lastFastCheckAt": "2026-12-16T17:06:20.824688+00:00"
 }
