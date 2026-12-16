@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-16T19:53:33.584001+00:00",
-  "checkedAt": "2026-12-16T19:53:33.584001+00:00",
-  "newestPublishedAt": "2026-12-16T16:43:51+00:00",
+  "updatedAt": "2026-12-16T19:58:35.220527+00:00",
+  "checkedAt": "2026-12-16T19:58:35.220527+00:00",
+  "newestPublishedAt": "2026-12-16T19:53:32+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "017aeee9bd24df751911",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "أمان وسياسات",
+      "title": "كيف تبني Sevii وكلاء الدفاع السيبراني المستقلين باستخدام Amazon Bedrock",
+      "titleOriginal": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "dateLabel": "16 ديسمبر 2026",
+      "dateISO": "2026-12-16",
+      "category": "policy",
+      "importance": 88,
+      "summary": "قامت Sevii ببناء منصة الدفاع والعلاج الذاتي (ADR) على AWS، باستخدام Amazon Bedrock لتشغيل وكلاء Cyber Warrior المستقلين الذين يقومون بالبحث والتحقيق والعلاج",
+      "summaryOriginal": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when evaluating autonomous remediation.",
+      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-16T19:53:32+00:00"
+    },
     {
       "id": "4392320a1a8e11784c28",
       "company": "Amazon",
@@ -725,35 +751,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-14T18:44:07+00:00"
-    },
-    {
-      "id": "9657c97213ccadd20a4c",
-      "company": "Apple",
-      "logoText": "",
-      "type": "مستجد تقني",
-      "title": "توسّع Apple نطاق ذكاء Siri الاصطناعي ليكون أكثر فائدة مع تحديثات البرامج 27.3",
-      "titleOriginal": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
-      "dateLabel": "14 ديسمبر 2026",
-      "dateISO": "2026-12-14",
-      "category": "tools",
-      "importance": 78,
-      "summary": "تتوفر اليوم تحديثات البرنامج 27.3 التي تجعل الذكاء الاصطناعي لسيري أكثر قدرة، مما يسمح له بالمساعدة في مهام أكثر تعقيدًا عبر تطبيقات Apple وتقديم الدعم لمزيد من اللغات",
-      "summaryOriginal": "Available today, the 27.3 software updates make Siri AI even more capable, allowing it to help with more complex tasks across Apple apps and offering support for more languages.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates",
-      "sourceLabel": "Apple Newsroom",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Apple Apple expands Siri AI to be even more helpful with 27.3 software updates",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T18:17:32.169000+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-16T16:01:18.429115+00:00",
-  "lastFastCheckAt": "2026-12-16T19:53:33.584001+00:00"
+  "lastFastCheckAt": "2026-12-16T19:58:35.220527+00:00"
 }
