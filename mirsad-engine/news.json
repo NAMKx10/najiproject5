@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-16T15:50:02.386665+00:00",
-  "checkedAt": "2026-12-16T15:50:02.386665+00:00",
+  "updatedAt": "2026-12-16T15:55:20.887879+00:00",
+  "checkedAt": "2026-12-16T15:55:20.887879+00:00",
   "newestPublishedAt": "2026-12-16T12:20:44+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -570,6 +570,32 @@
       "searchAliases": "Anthropic Policy"
     },
     {
+      "id": "891c95f19b71fd304942",
+      "company": "NVIDIA",
+      "logoText": "NV",
+      "type": "إطلاق أو تحديث",
+      "title": "في ماذا يجب أن تستثمر الشركات عندما تستمر نماذج الذكاء الاصطناعي في التحسن؟",
+      "titleOriginal": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "dateLabel": "14 ديسمبر 2026",
+      "dateISO": "2026-12-14",
+      "category": "models",
+      "importance": 92,
+      "summary": "ملاحظة المحرر: هذه المقالة جزء من سلسلة مدونات Nemotron Labs، التي تستكشف كيف تساعد أحدث النماذج ومجموعات البيانات وتقنيات التدريب المفتوحة الشركات على بناء",
+      "summaryOriginal": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
+      "sourceLabel": "NVIDIA Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "NVIDIA What Should Companies Invest in When AI Models Keep Getting Better?",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-14T17:00:57+00:00"
+    },
+    {
       "id": "2c43e2bf2e4af7577fd0",
       "company": "OpenAI",
       "logoText": "AI",
@@ -720,30 +746,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Meet Skydive"
-    },
-    {
-      "id": "e9d518691d406d5a3d4c",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "بحث",
-      "title": "هل التأمين هو الحل؟",
-      "titleOriginal": "Is insurance the answer?",
-      "dateLabel": "14 ديسمبر 2026",
-      "dateISO": "2026-12-14",
-      "category": "research",
-      "importance": 86,
-      "summary": "يستكشف دين بول كيف يمكن لشركات التأمين استخدام التقييمات المستقلة لتسعير مخاطر فقدان السيطرة على وكلاء الذكاء الاصطناعي الرائدين داخل مختبرات الأبحاث.",
-      "summaryOriginal": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/is-insurance-the-answer",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Is insurance the answer?"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-16T05:14:15.860486+00:00",
-  "lastFastCheckAt": "2026-12-16T15:50:02.386665+00:00"
+  "lastFastCheckAt": "2026-12-16T15:55:20.887879+00:00"
 }
