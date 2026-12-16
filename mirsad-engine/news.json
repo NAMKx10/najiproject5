@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-16T16:10:25.366632+00:00",
-  "checkedAt": "2026-12-16T16:10:25.366632+00:00",
+  "updatedAt": "2026-12-16T16:15:25.597776+00:00",
+  "checkedAt": "2026-12-16T16:15:25.597776+00:00",
   "newestPublishedAt": "2026-12-16T12:20:44+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -597,6 +597,84 @@
       "searchAliases": "Anthropic Policy"
     },
     {
+      "id": "e34800988728249c55df",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "أمان وسياسات",
+      "title": "من المرحلة التجريبية إلى الإنتاج: ما يلزم لنشر AWS Quick على نطاق المؤسسة",
+      "titleOriginal": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+      "dateLabel": "14 ديسمبر 2026",
+      "dateISO": "2026-12-14",
+      "category": "policy",
+      "importance": 88,
+      "summary": "بعد نجاح المشروع التجريبي السريع من AWS، يصبح الانتقال به إلى مرحلة الإنتاج تحديًا مختلفًا: المزيد من الأشخاص، والمزيد من البيانات، وتوقعات أعلى للأمان والنتائج الفعلية.",
+      "summaryOriginal": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure.",
+      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-14T20:02:11+00:00"
+    },
+    {
+      "id": "409e5201a59642f386ff",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "مستجد تقني",
+      "title": "توفر OpenAI وNORAD المزيد من سحر الأعياد إلى \"NORAD Tracks Santa\"",
+      "titleOriginal": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "dateLabel": "14 ديسمبر 2026",
+      "dateISO": "2026-12-14",
+      "category": "tools",
+      "importance": 78,
+      "summary": "استكشف ثلاثة أنشطة للعطلات من OpenAI وNORAD في ورشة عمل العطلات. قم بتلبيس قزم، أو صمم لعبتك الخاصة، أو أضف لمستك الخاصة على قصة عطلة كلاسيكية.",
+      "summaryOriginal": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/norad-tracks-santa-2026",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-14T20:00:00+00:00"
+    },
+    {
+      "id": "ae7bee34d3389d65a32f",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "ملخص مؤتمر re:Invent 2026: التحكم في تكاليف الذكاء الاصطناعي وإدارة أساطيل الوكلاء باستخدام Amazon Bedrock وAgentCore وStrands",
+      "titleOriginal": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "dateLabel": "14 ديسمبر 2026",
+      "dateISO": "2026-12-14",
+      "category": "models",
+      "importance": 92,
+      "summary": "في مؤتمر re:Invent 2026، كانت الوكلاء في صميم النقاش. تعرّف على الكيفية التي تساعدك بها الإصدارات الجديدة عبر Amazon Bedrock وAmazon Bedrock AgentCore وStrands Agents على التحكم",
+      "summaryOriginal": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run agents.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-14T18:44:07+00:00"
+    },
+    {
       "id": "9657c97213ccadd20a4c",
       "company": "Apple",
       "logoText": "",
@@ -673,87 +751,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-14T18:00:00+00:00"
-    },
-    {
-      "id": "a6095fcb9070e8f7486a",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "تعرّف على Skydive",
-      "titleOriginal": "Meet Skydive",
-      "dateLabel": "14 ديسمبر 2026",
-      "dateISO": "2026-12-14",
-      "category": "models",
-      "importance": 92,
-      "summary": "يتيح Skydive لـ ChatGPT رؤية جهاز Mac الخاص بك وتشغيله في الوقت الفعلي. أعطه تعليمات مكتوبة أو صوتية ووجّهه أثناء عمله.",
-      "summaryOriginal": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/meet-skydive",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Meet Skydive",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T18:00:00+00:00"
-    },
-    {
-      "id": "891c95f19b71fd304942",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "إطلاق أو تحديث",
-      "title": "في ماذا يجب أن تستثمر الشركات عندما تستمر نماذج الذكاء الاصطناعي في التحسن؟",
-      "titleOriginal": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "dateLabel": "14 ديسمبر 2026",
-      "dateISO": "2026-12-14",
-      "category": "models",
-      "importance": 92,
-      "summary": "ملاحظة المحرر: هذه المقالة جزء من سلسلة مدونات Nemotron Labs، التي تستكشف كيف تساعد أحدث النماذج ومجموعات البيانات وتقنيات التدريب المفتوحة الشركات على بناء",
-      "summaryOriginal": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA What Should Companies Invest in When AI Models Keep Getting Better?",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T17:00:57+00:00"
-    },
-    {
-      "id": "2c43e2bf2e4af7577fd0",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "بحث",
-      "title": "الحفاظ على الفهم البشري في عصر الذكاء الفائق",
-      "titleOriginal": "Preserving human understanding in the age of superintelligence",
-      "dateLabel": "14 ديسمبر 2026",
-      "dateISO": "2026-12-14",
-      "category": "research",
-      "importance": 86,
-      "summary": "توضح OpenAI كيف تخطط لإبقاء أبحاث الذكاء الاصطناعي تحت الإشراف البشري ولماذا لن تسعى إلى التحسين الذاتي التكراري الكامل.",
-      "summaryOriginal": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/preserving-human-understanding",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Preserving human understanding in the age of superintelligence",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T12:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-16T16:01:18.429115+00:00",
-  "lastFastCheckAt": "2026-12-16T16:10:25.366632+00:00"
+  "lastFastCheckAt": "2026-12-16T16:15:25.597776+00:00"
 }
