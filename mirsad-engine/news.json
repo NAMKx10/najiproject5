@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-16T23:03:55.474861+00:00",
-  "checkedAt": "2026-12-16T23:03:55.474861+00:00",
+  "updatedAt": "2026-12-16T23:06:28.589936+00:00",
+  "checkedAt": "2026-12-16T23:06:28.589936+00:00",
   "newestPublishedAt": "2026-12-16T20:36:31+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 7,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 4,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed",
+      "kind": "feed-fast",
       "ok": true,
       "items": 10,
       "error": null
@@ -681,48 +681,59 @@
       "searchAliases": "Anthropic Policy"
     },
     {
-      "id": "963e0a8b6bb814b33648",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "أمان وسياسات",
-      "title": "من المرحلة التجريبية إلى الإنتاج: ما يلزم لنشر AWS Quick على نطاق المؤسسة",
-      "titleOriginal": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
-      "dateLabel": "14 ديسمبر 2026",
-      "dateISO": "2026-12-14",
-      "category": "policy",
-      "importance": 88,
-      "summary": "بعد نجاح المشروع التجريبي لبرنامج AWS Quick، يمثل نقله إلى مرحلة الإنتاج تحديًا مختلفًا: المزيد من الأشخاص، والمزيد من البيانات، وتوقعات أعلى للأمان والنتائج الفعلية.",
-      "summaryOriginal": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure.",
-      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon From pilot to production: What it takes to deploy AWS Quick at enterprise scale"
-    },
-    {
-      "id": "409e5201a59642f386ff",
-      "company": "OpenAI",
-      "logoText": "AI",
+      "id": "9657c97213ccadd20a4c",
+      "company": "Apple",
+      "logoText": "",
       "type": "مستجد تقني",
-      "title": "توفر OpenAI وNORAD المزيد من سحر الأعياد إلى \"NORAD Tracks Santa\"",
-      "titleOriginal": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "title": "مستجد جديد من Apple",
+      "titleOriginal": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
       "dateLabel": "14 ديسمبر 2026",
       "dateISO": "2026-12-14",
       "category": "tools",
       "importance": 78,
-      "summary": "استكشف ثلاثة أنشطة للعطلات من OpenAI وNORAD في ورشة عمل العطلات. قم بتلبيس قزم، أو صمم لعبتك الخاصة، أو أضف لمستك الخاصة على قصة عطلة كلاسيكية.",
-      "summaryOriginal": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "summary": "أعلنت Apple عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Available today, the 27.3 software updates make Siri AI even more capable, allowing it to help with more complex tasks across Apple apps and offering support for more languages.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/norad-tracks-santa-2026",
-      "sourceLabel": "OpenAI",
+      "source": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates",
+      "sourceLabel": "Apple Newsroom",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”"
+      "searchAliases": "Apple Apple expands Siri AI to be even more helpful with 27.3 software updates",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-14T18:17:32.169000+00:00"
+    },
+    {
+      "id": "aa6d19620d0f96eb1f7d",
+      "company": "Apple",
+      "logoText": "",
+      "type": "مستجد تقني",
+      "title": "مستجد جديد من Apple",
+      "titleOriginal": "10 things to try with Siri AI",
+      "dateLabel": "14 ديسمبر 2026",
+      "dateISO": "2026-12-14",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Apple عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "With the 27.3 software updates available today, Siri AI becomes even more helpful, making it easier than ever to get things done across Apple products.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai",
+      "sourceLabel": "Apple Newsroom",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Apple 10 things to try with Siri AI",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-14T18:16:52.273000+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-16T23:03:55.474861+00:00"
+  "lastDeepCheckAt": "2026-12-16T23:03:55.474861+00:00",
+  "lastFastCheckAt": "2026-12-16T23:06:28.589936+00:00"
 }
