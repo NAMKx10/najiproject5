@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-17T18:18:02.555674+00:00",
-  "checkedAt": "2026-12-17T18:18:02.555674+00:00",
+  "updatedAt": "2026-12-17T18:23:08.929528+00:00",
+  "checkedAt": "2026-12-17T18:23:08.929528+00:00",
   "newestPublishedAt": "2026-12-17T18:12:48+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -580,6 +580,32 @@
       "publishedAt": "2026-12-15T18:00:00+00:00"
     },
     {
+      "id": "69b0f9e3da4c2433e417",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "مستجد تقني",
+      "title": "فقاعة الحكم",
+      "titleOriginal": "The judgement bubble",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "tools",
+      "importance": 78,
+      "summary": "يستكشف هيمانث أسيرفاثام وإليوت موكسكي سبب ترك تكلفة أخذ المشورة مجالًا للحكم البشري، حتى مع الذكاء الاصطناعي الفائق الذكاء.",
+      "summaryOriginal": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/the-judgement-bubble",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI The judgement bubble",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-15T18:00:00+00:00"
+    },
+    {
       "id": "4ac9e619f9bcba6043c4",
       "company": "Hugging Face",
       "logoText": "HF",
@@ -745,30 +771,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer"
-    },
-    {
-      "id": "cdbdf14565b5acb5242b",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "إطلاق أو تحديث",
-      "title": "نموذج NVIDIA Kumo-Labs للتنبؤ باللغة الجدولية يجلب التعلم السياقي الجدولي إلى النماذج اللغوية الكبيرة (LLMs)",
-      "titleOriginal": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-17T16:37:11.105669+00:00",
-  "lastFastCheckAt": "2026-12-17T18:18:02.555674+00:00"
+  "lastFastCheckAt": "2026-12-17T18:23:08.929528+00:00"
 }
