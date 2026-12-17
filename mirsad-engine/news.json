@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-17T18:25:11.302334+00:00",
-  "checkedAt": "2026-12-17T18:25:11.302334+00:00",
+  "updatedAt": "2026-12-17T18:30:17.378313+00:00",
+  "checkedAt": "2026-12-17T18:30:17.378313+00:00",
   "newestPublishedAt": "2026-12-17T18:12:48+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -554,6 +554,32 @@
       "searchAliases": "Anthropic Advancing the Model Hardware Standard with Arm"
     },
     {
+      "id": "082060d43c1dd3077177",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "مستجد جديد من Amazon",
+      "titleOriginal": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-15T19:22:56+00:00"
+    },
+    {
       "id": "cdbdf14565b5acb5242b",
       "company": "Hugging Face",
       "logoText": "HF",
@@ -755,30 +781,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock"
-    },
-    {
-      "id": "aaa055aea7e8682e0727",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "تقديم دعم للتأثيرات الجديدة مع أدوات Amazon Bedrock Guardrails في إنشاء سياسة Amazon Bedrock AgentCore",
-      "titleOriginal": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "models",
-      "importance": 92,
-      "summary": "تدعم Amazon Bedrock Guardrails الآن أربعة تأثيرات جديدة في سياسة AgentCore: redactInput وredactOutput وsuppressOutput وinterruptOutput. تعرّف على كيفية التعبير عن هذه",
-      "summaryOriginal": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-17T16:37:11.105669+00:00",
-  "lastFastCheckAt": "2026-12-17T18:25:11.302334+00:00"
+  "lastFastCheckAt": "2026-12-17T18:30:17.378313+00:00"
 }
