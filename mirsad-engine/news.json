@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-17T16:26:27.905347+00:00",
-  "checkedAt": "2026-12-17T16:26:27.905347+00:00",
+  "updatedAt": "2026-12-17T16:31:33.718153+00:00",
+  "checkedAt": "2026-12-17T16:31:33.718153+00:00",
   "newestPublishedAt": "2026-12-17T16:07:20+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -211,6 +211,32 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face SmolSwarm: learning to collaborate through self-distillation",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-17T00:00:00+00:00"
+    },
+    {
+      "id": "4e1b58434d6a67319a98",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "رسم خريطة النظام البيئي لتقييم الذكاء الاصطناعي: الخبرة والوصول والانفتاح",
+      "titleOriginal": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "dateLabel": "17 ديسمبر 2026",
+      "dateISO": "2026-12-17",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
       "collector": "github-fast",
       "collectors": [
         "github-fast"
@@ -720,30 +746,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB"
-    },
-    {
-      "id": "a3207aec852ccffbe2d6",
-      "company": "Anthropic",
-      "logoText": "A",
-      "type": "إطلاق أو تحديث",
-      "title": "إحباط عملية توظيف احتيالية",
-      "titleOriginal": "Disrupting a deceptive recruitment operation",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "models",
-      "importance": 92,
-      "summary": "يوضح تقريرنا بالتفصيل كيف تم استخدام كلود في عملية لتوظيف رعايا أجانب بشكل خادع في حرب روسيا ضد أوكرانيا، وكيف استجبنا لذلك.",
-      "summaryOriginal": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "sourceLabel": "Anthropic Newsroom",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Anthropic Disrupting a deceptive recruitment operation"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-17T10:01:21.085770+00:00",
-  "lastFastCheckAt": "2026-12-17T16:26:27.905347+00:00"
+  "lastFastCheckAt": "2026-12-17T16:31:33.718153+00:00"
 }
