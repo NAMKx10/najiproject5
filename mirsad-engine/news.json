@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-17T19:20:44.255124+00:00",
-  "checkedAt": "2026-12-17T19:20:44.255124+00:00",
-  "newestPublishedAt": "2026-12-17T18:31:34+00:00",
+  "updatedAt": "2026-12-17T19:25:57.062437+00:00",
+  "checkedAt": "2026-12-17T19:25:57.062437+00:00",
+  "newestPublishedAt": "2026-12-17T19:24:18+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "0ed3275ac1ff54c1eb1e",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "إضافة التقسيم والإشارة الخالية من النص إلى vLLM لـ Molmo 3",
+      "titleOriginal": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "dateLabel": "17 ديسمبر 2026",
+      "dateISO": "2026-12-17",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-17T19:24:18+00:00"
+    },
     {
       "id": "058039411a76643f54cf",
       "company": "Amazon",
@@ -760,35 +786,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-15T15:47:52+00:00"
-    },
-    {
-      "id": "2c67f8aa6c6ee7846266",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "إطلاق أو تحديث",
-      "title": "بناء نماذج أساسية جدولية قوية ومتكيفة مع المجال",
-      "titleOriginal": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Building Robust and Domain-Adapted Tabular Foundation Models",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T15:13:08+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-17T16:37:11.105669+00:00",
-  "lastFastCheckAt": "2026-12-17T19:20:44.255124+00:00"
+  "lastFastCheckAt": "2026-12-17T19:25:57.062437+00:00"
 }
