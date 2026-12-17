@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-17T20:47:01.618073+00:00",
-  "checkedAt": "2026-12-17T20:47:01.618073+00:00",
+  "updatedAt": "2026-12-17T20:48:29.792023+00:00",
+  "checkedAt": "2026-12-17T20:48:29.792023+00:00",
   "newestPublishedAt": "2026-12-17T19:24:18+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 7,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 4,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
@@ -111,15 +111,31 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-17T19:24:18+00:00"
+      "searchAliases": "Hugging Face Adding segmentation and text-free pointing to vLLM for Molmo 3"
     },
     {
-      "id": "058039411a76643f54cf",
+      "id": "48e9ff5030f684a97d4d",
+      "company": "Cohere",
+      "logoText": "CO",
+      "type": "مستجد تقني",
+      "title": "كيف يعزز الذكاء الاصطناعي الإبداع البشري",
+      "titleOriginal": "How AI Amplifies Human Creativity",
+      "dateLabel": "17 ديسمبر 2026",
+      "dateISO": "2026-12-17",
+      "category": "tools",
+      "importance": 78,
+      "summary": "تعرّف على سبب بقاء التفرد البشري — الفضول والقدرة على التكيف والدهشة — غير قابل للاستبدال في عصر الذكاء الاصطناعي.",
+      "summaryOriginal": "Learn why human uniqueness—curiosity, adaptability, and wonder—remains irreplaceable in the age of artificial intelligence.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://cohere.com/blog/how-ai-amplifies-what-makes-us-unique",
+      "sourceLabel": "Cohere Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Cohere How AI Amplifies Human Creativity"
+    },
+    {
+      "id": "f1b66b2a2f065461cf37",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "إطلاق أو تحديث",
@@ -132,20 +148,15 @@
       "summary": "نقلت GS Caltex وGS Neotek نماذج التعلم الآلي الحالية الخاصة بهما إلى قالب قياسي واحد وأنبوب Jenkins واحد، وأنشأتا وكيلًا على Claude Code وAmazo",
       "summaryOriginal": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2",
+      "source": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-17T18:31:34+00:00"
+      "searchAliases": "Amazon Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2"
     },
     {
-      "id": "d94692ce2cc0a28db163",
+      "id": "5e4604fba29a3364011a",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "مستجد تقني",
@@ -155,20 +166,15 @@
       "dateISO": "2026-12-17",
       "category": "tools",
       "importance": 78,
-      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summary": "تدير فرق العمليات البيانات عبر أنظمة غير متصلة، لذلك تستغرق الإجابة على الأسئلة البسيطة من القيادة أيامًا. تعرّف على كيفية مساعدة AWS Quick لفرق العمليات في تحقيق التشغيل",
       "summaryOriginal": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer. Learn how AWS Quick helps operations teams achieve operational excellence by automating cross-system workflows, delivering scheduled reports, and answering questions from your team's collective knowledge in natural language.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon How operations teams use AWS Quick to achieve operational excellence",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-17T18:12:48+00:00"
+      "searchAliases": "Amazon How operations teams use AWS Quick to achieve operational excellence"
     },
     {
       "id": "46270aa3d7a356ac9b72",
@@ -189,15 +195,10 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-17T17:52:43+00:00"
+      "searchAliases": "Hugging Face Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
     },
     {
-      "id": "98cdb0248880b96c9434",
+      "id": "17ff82eab5b698cdfceb",
       "company": "NVIDIA",
       "logoText": "NV",
       "type": "إطلاق أو تحديث",
@@ -207,20 +208,15 @@
       "dateISO": "2026-12-17",
       "category": "models",
       "importance": 92,
-      "summary": "أعلنت NVIDIA عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summary": "يعني تحويل فكرة المحاكاة إلى تطبيق عملي تجميع الأصول، وربط الفيزياء والعرض، والتحقق من أن المشهد يتصرف كما هو مخطط له. المطور",
       "summaryOriginal": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
+      "source": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
       "sourceLabel": "NVIDIA Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "NVIDIA Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-17T17:00:35+00:00"
+      "searchAliases": "NVIDIA Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
     },
     {
       "id": "ad5413747fc50cdc1c22",
@@ -241,12 +237,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Global post-election report",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-17T17:00:00+00:00"
+      "searchAliases": "OpenAI Global post-election report"
     },
     {
       "id": "715d83d3b0d1d13eb377",
@@ -259,7 +250,7 @@
       "dateISO": "2026-12-17",
       "category": "models",
       "importance": 92,
-      "summary": "عندما تقسم مهمة تدريب متعددة العقد نموذجًا عبر وحدات معالجة الرسومات (GPUs) بالطريقة الخاطئة، فقد تفقد ما يقرب من نصف إنتاجيتها للشبكة. في هذا المنشور الأول من منشورين، ستقوم بإنشاء",
+      "summary": "عندما تقسم مهمة تدريب متعددة العقد نموذجًا عبر وحدات معالجة الرسومات (GPUs) بالطريقة الخاطئة، فقد تفقد ما يقرب من نصف إنتاجيتها للشبكة. في هذه المقالة الأولى من مقالتين، ستقوم بإنشاء",
       "summaryOriginal": "When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network. In this first of two posts, you build a placement-aware workflow for multi-node training on Amazon EKS and SageMaker HyperPod: verify your EFA transport, read the network topology, choose the layout, order ranks, and schedule for placement.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
@@ -301,7 +292,7 @@
       "dateISO": "2026-12-17",
       "category": "models",
       "importance": 92,
-      "summary": "يُعدّ مُحسّن الذكاء الاصطناعي من Amazon SageMaker تجربة وكيلية جديدة في Amazon SageMaker AI. تقوم بوصف مهمتك ومعيار الجودة الخاص بك، ويقترح وكيل الذكاء الاصطناعي خطة، ويختبر",
+      "summary": "يُعدّ مُحسّن الذكاء الاصطناعي من Amazon SageMaker تجربةً جديدةً قائمة على الوكلاء في Amazon SageMaker AI. تقوم بوصف مهمتك ومعيار الجودة، ويقترح وكيل الذكاء الاصطناعي خطة، ويختبر",
       "summaryOriginal": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its fine-tuning, leaderboard, and model hosting features on an intent classification use case.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
@@ -331,6 +322,27 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Cohere Introducing North Code | Cohere"
+    },
+    {
+      "id": "cea1832d94186148efec",
+      "company": "Mistral AI",
+      "logoText": "MI",
+      "type": "إطلاق أو تحديث",
+      "title": "ميسترال 5. نانو وفلاش | ميسترال",
+      "titleOriginal": "Mistral 5. Nano and Flash | Mistral",
+      "dateLabel": "17 ديسمبر 2026",
+      "dateISO": "2026-12-17",
+      "category": "models",
+      "importance": 92,
+      "summary": "أقوى منصة ذكاء اصطناعي للشركات. تخصيص مساعدي الذكاء الاصطناعي والوكلاء المستقلين والذكاء الاصطناعي متعدد الوسائط وضبطها بدقة ونشرها باستخدام نماذج مفتوحة.",
+      "summaryOriginal": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://mistral.ai/news/mistral-5/",
+      "sourceLabel": "Mistral News",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Mistral AI Mistral 5. Nano and Flash | Mistral"
     },
     {
       "id": "03af34166440a205ccf0",
@@ -396,6 +408,27 @@
       "searchAliases": "Hugging Face SmolSwarm: learning to collaborate through self-distillation"
     },
     {
+      "id": "b628f90659f5543457bd",
+      "company": "Anthropic",
+      "logoText": "A",
+      "type": "بحث",
+      "title": "الإعلانات",
+      "titleOriginal": "Announcements",
+      "dateLabel": "17 ديسمبر 2026",
+      "dateISO": "2026-12-17",
+      "category": "research",
+      "importance": 86,
+      "summary": "Anthropic هي شركة للبحث في مجال الذكاء الاصطناعي وسلامته تعمل على إنشاء أنظمة ذكاء اصطناعي موثوقة وقابلة للتفسير وقابلة للتوجيه.",
+      "summaryOriginal": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
+      "source": "https://www.anthropic.com/news/announcements",
+      "sourceLabel": "Anthropic Newsroom",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Anthropic Announcements"
+    },
+    {
       "id": "19a36594dbe0f5dd67f4",
       "company": "Amazon",
       "logoText": "AWS",
@@ -406,7 +439,7 @@
       "dateISO": "2026-12-16",
       "category": "models",
       "importance": 92,
-      "summary": "قم بتوصيل خادم Listen Labs MCP بخادم AWS Quick لإجراء أبحاث العملاء من الهدف إلى النتائج في محادثة واحدة. يتناول هذا المنشور شرح عملية تصميم وإطلاق تطبيق يعمل بالذكاء الاصطناعي",
+      "summary": "قم بتوصيل خادم Listen Labs MCP بـ AWS Quick لإجراء أبحاث العملاء من الهدف إلى النتائج في محادثة واحدة. يتناول هذا المنشور شرح عملية تصميم وإطلاق تطبيق يعمل بالذكاء الاصطناعي",
       "summaryOriginal": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
@@ -415,27 +448,6 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon Build agentic customer research workflows with AWS Quick and Listen Labs"
-    },
-    {
-      "id": "7436f6d3ce0a52ba1a9b",
-      "company": "Cohere",
-      "logoText": "CO",
-      "type": "مستجد تقني",
-      "title": "العثور على فرص لتوفير الوقت في استثناءات سير عمل الذكاء الاصطناعي | Cohere",
-      "titleOriginal": "Finding Time Savings in AI Workflow Exceptions | Cohere",
-      "dateLabel": "16 ديسمبر 2026",
-      "dateISO": "2026-12-16",
-      "category": "tools",
-      "importance": 78,
-      "summary": "حتى مع الذكاء الاصطناعي، لا تزال بعض الحالات بحاجة إلى تدخل بشري. يساعدك التركيز على هذه الاستثناءات على تحديد طرق جديدة لتوفير الوقت لفريقك.",
-      "summaryOriginal": "Even with AI, some cases still need human involvement. Focusing on these exceptions helps you identify new ways to free up time for your team.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://cohere.com/blog/ai-workflow-exceptions",
-      "sourceLabel": "Cohere Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Cohere Finding Time Savings in AI Workflow Exceptions | Cohere"
     },
     {
       "id": "b4a01c8dd8e3a1ba5c33",
@@ -448,7 +460,7 @@
       "dateISO": "2026-12-16",
       "category": "policy",
       "importance": 88,
-      "summary": "قامت Sevii ببناء منصة الدفاع والعلاج الذاتيين (ADR) على AWS، باستخدام Amazon Bedrock لتشغيل وكلاء Cyber Warrior المستقلين الذين يبحثون عن التهديدات الإلكترونية ويحققون فيها ويعالجونها",
+      "summary": "قامت Sevii ببناء منصة دفاع وعلاج ذاتية (ADR) على AWS، باستخدام Amazon Bedrock لتشغيل وكلاء Cyber Warrior المستقلين الذين يقومون بالبحث والتحقيق والعلاج",
       "summaryOriginal": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when evaluating autonomous remediation.",
       "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
@@ -469,7 +481,7 @@
       "dateISO": "2026-12-16",
       "category": "tools",
       "importance": 78,
-      "summary": "يمكن لوكلاء الذكاء الاصطناعي الآن التصرف نيابة عن الشركة، وتزداد قيمتهم مع المسؤولية التي يمكنك منحها لهم بأمان. اتباع قاعدة واحدة لإعادة الحجز لدى شركة طيران من خلال القواعد الأربع",
+      "summary": "يمكن لوكلاء الذكاء الاصطناعي الآن التصرف نيابة عن الشركة، وتزداد قيمتهم مع المسؤولية التي يمكنك منحها لهم بأمان. اتباع قاعدة واحدة لإعادة الحجز لدى شركة طيران من خلال الأربع قواعد",
       "summaryOriginal": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside the agent let you delegate work that's hard to undo.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
@@ -564,27 +576,6 @@
       "searchAliases": "Hugging Face tokenizers v1.0.0: Faster. Correct. Everywhere."
     },
     {
-      "id": "b628f90659f5543457bd",
-      "company": "Anthropic",
-      "logoText": "A",
-      "type": "بحث",
-      "title": "الإعلانات",
-      "titleOriginal": "Announcements",
-      "dateLabel": "16 ديسمبر 2026",
-      "dateISO": "2026-12-16",
-      "category": "research",
-      "importance": 86,
-      "summary": "Anthropic هي شركة للبحث في مجال الذكاء الاصطناعي وسلامته تعمل على إنشاء أنظمة ذكاء اصطناعي موثوقة وقابلة للتفسير وقابلة للتوجيه.",
-      "summaryOriginal": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://www.anthropic.com/news/announcements",
-      "sourceLabel": "Anthropic Newsroom",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Anthropic Announcements"
-    },
-    {
       "id": "832e5970b2824a56c222",
       "company": "Anthropic",
       "logoText": "A",
@@ -606,7 +597,7 @@
       "searchAliases": "Anthropic Advancing the Model Hardware Standard with Arm"
     },
     {
-      "id": "2a5871d6288e57024ba3",
+      "id": "f8345c3538af5d3c97f8",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "مستجد تقني",
@@ -616,23 +607,18 @@
       "dateISO": "2026-12-15",
       "category": "tools",
       "importance": 78,
-      "summary": "أعدت تشيرتشيل داونز منصة Paddock PRO، مساعدها للرهان القائم على الذكاء الاصطناعي الوكيل على Amazon Bedrock، لتناسب حجم سباق كنتاكي ديربي. مع مركز AWS للابتكار في مجال الذكاء الاصطناعي التوليدي، فإن الفريق",
+      "summary": "أعدت شركة تشيرتشيل داونز تطبيق Paddock PRO، مساعد الرهانات بالذكاء الاصطناعي الوكيل على Amazon Bedrock، لاستخدامه على نطاق ديربي كنتاكي. مع مركز AWS للابتكار في مجال الذكاء الاصطناعي التوليدي، فإن الفريق",
       "summaryOriginal": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T20:43:18+00:00"
+      "searchAliases": "Amazon How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock"
     },
     {
-      "id": "b68db208baf965930958",
+      "id": "aaa055aea7e8682e0727",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "إطلاق أو تحديث",
@@ -645,43 +631,12 @@
       "summary": "تدعم Amazon Bedrock Guardrails الآن أربعة تأثيرات جديدة في سياسة AgentCore: redactInput وredactOutput وsuppressOutput وinterruptOutput. تعرّف على كيفية التعبير عن هذه",
       "summaryOriginal": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring",
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T19:38:01+00:00"
-    },
-    {
-      "id": "082060d43c1dd3077177",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "مستجد جديد من Amazon",
-      "titleOriginal": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T19:22:56+00:00"
+      "searchAliases": "Amazon Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring"
     },
     {
       "id": "cdbdf14565b5acb5242b",
@@ -702,38 +657,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T18:00:53+00:00"
-    },
-    {
-      "id": "48a78baafcf21826f189",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "البرمجة الديناميكية للآلة الغريبة",
-      "titleOriginal": "Dynamic Weird Machine Programming",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "models",
-      "importance": 92,
-      "summary": "استخدمت OpenAI تقنية GPT-6 Cyber وبرمجة الآلات الغريبة الديناميكية لتقييم ثغرة أمنية في NGINX HTTP/2. قد تكون بعض الثغرات قابلة للاستغلال بشكل أكثر موثوقية مما كان يُعتقد سابقًا",
-      "summaryOriginal": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/dynamic-weird-machine-programming",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Dynamic Weird Machine Programming",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T18:00:00+00:00"
+      "searchAliases": "Hugging Face NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
     },
     {
       "id": "69b0f9e3da4c2433e417",
@@ -754,12 +678,28 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI The judgement bubble",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T18:00:00+00:00"
+      "searchAliases": "OpenAI The judgement bubble"
+    },
+    {
+      "id": "48a78baafcf21826f189",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "البرمجة الديناميكية للآلة الغريبة",
+      "titleOriginal": "Dynamic Weird Machine Programming",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "models",
+      "importance": 92,
+      "summary": "استخدمت OpenAI GPT-6 Cyber وبرمجة الآلات الغريبة الديناميكية لتقييم ثغرة أمنية في NGINX HTTP/2. قد تكون بعض الثغرات قابلة للاستغلال بشكل أكثر موثوقية مما كان يُعتقد سابقًا",
+      "summaryOriginal": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/dynamic-weird-machine-programming",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Dynamic Weird Machine Programming"
     },
     {
       "id": "4ac9e619f9bcba6043c4",
@@ -780,15 +720,9 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T15:47:52+00:00"
+      "searchAliases": "Hugging Face Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-17T16:37:11.105669+00:00",
-  "lastFastCheckAt": "2026-12-17T20:47:01.618073+00:00"
+  "lastDeepCheckAt": "2026-12-17T20:48:29.792023+00:00"
 }
