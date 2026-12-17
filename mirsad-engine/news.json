@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-17T09:56:24.903975+00:00",
-  "checkedAt": "2026-12-17T09:56:24.903975+00:00",
+  "updatedAt": "2026-12-17T10:01:21.085770+00:00",
+  "checkedAt": "2026-12-17T10:01:21.085770+00:00",
   "newestPublishedAt": "2026-12-17T00:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 7,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 4,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
@@ -111,12 +111,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI PerfectTed is making AI everyone’s advantage",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-17T00:00:00+00:00"
+      "searchAliases": "OpenAI PerfectTed is making AI everyone’s advantage"
     },
     {
       "id": "19a36594dbe0f5dd67f4",
@@ -129,7 +124,7 @@
       "dateISO": "2026-12-16",
       "category": "models",
       "importance": 92,
-      "summary": "قم بتوصيل خادم Listen Labs MCP بـ AWS Quick لإجراء أبحاث العملاء من الهدف إلى النتائج في محادثة واحدة. يتناول هذا المنشور شرح عملية تصميم وإطلاق تطبيق يعمل بالذكاء الاصطناعي",
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
@@ -150,7 +145,7 @@
       "dateISO": "2026-12-16",
       "category": "policy",
       "importance": 88,
-      "summary": "قامت Sevii ببناء منصة الدفاع والعلاج الذاتيين (ADR) على AWS، باستخدام Amazon Bedrock لتشغيل وكلاء Cyber Warrior المستقلين الذين يقومون بالبحث والتحقيق والعلاج",
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when evaluating autonomous remediation.",
       "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
@@ -171,7 +166,7 @@
       "dateISO": "2026-12-16",
       "category": "tools",
       "importance": 78,
-      "summary": "يمكن لوكلاء الذكاء الاصطناعي الآن التصرف نيابة عن الشركة، وتزداد قيمتهم مع المسؤولية التي يمكنك منحها لهم بأمان. اتباع قاعدة واحدة لإعادة الحجز لدى شركة طيران من خلال القواعد الأربع",
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside the agent let you delegate work that's hard to undo.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
@@ -318,7 +313,7 @@
       "dateISO": "2026-12-15",
       "category": "tools",
       "importance": 78,
-      "summary": "أعدت شركة تشيرشيل داونز منصة Paddock PRO، مساعدها للرهان القائم على الذكاء الاصطناعي الوكيل على Amazon Bedrock، لتناسب حجم سباق كنتاكي ديربي. مع مركز AWS للابتكار في مجال الذكاء الاصطناعي التوليدي، فإن الفريق",
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
@@ -339,7 +334,7 @@
       "dateISO": "2026-12-15",
       "category": "models",
       "importance": 92,
-      "summary": "تدعم Amazon Bedrock Guardrails الآن أربعة تأثيرات جديدة في سياسة AgentCore: redactInput وredactOutput وsuppressOutput وinterruptOutput. تعرّف على كيفية التعبير عن هذه",
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
@@ -360,7 +355,7 @@
       "dateISO": "2026-12-15",
       "category": "models",
       "importance": 92,
-      "summary": "تقوم ميزة مراقبة النموذج عبر الإنترنت من Amazon SageMaker AI بتقييم إجابات نموذجك المباشرة مقابل معيار جودة كل بضع دقائق، دون أي تصنيفات للحقيقة الأساسية. نقوم بإعداده من البداية إلى النهاية",
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
@@ -392,27 +387,6 @@
       "searchAliases": "Hugging Face NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
     },
     {
-      "id": "48a78baafcf21826f189",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "البرمجة الديناميكية للآلة الغريبة",
-      "titleOriginal": "Dynamic Weird Machine Programming",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "models",
-      "importance": 92,
-      "summary": "استخدمت OpenAI تقنية GPT-6 Cyber وبرمجة الآلات الغريبة الديناميكية لتقييم ثغرة أمنية في NGINX HTTP/2. قد تكون بعض الثغرات قابلة للاستغلال بشكل أكثر موثوقية مما كان يُعتقد سابقًا",
-      "summaryOriginal": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/dynamic-weird-machine-programming",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Dynamic Weird Machine Programming"
-    },
-    {
       "id": "69b0f9e3da4c2433e417",
       "company": "OpenAI",
       "logoText": "AI",
@@ -434,6 +408,27 @@
       "searchAliases": "OpenAI The judgement bubble"
     },
     {
+      "id": "48a78baafcf21826f189",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "البرمجة الديناميكية للآلة الغريبة",
+      "titleOriginal": "Dynamic Weird Machine Programming",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/dynamic-weird-machine-programming",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Dynamic Weird Machine Programming"
+    },
+    {
       "id": "26bc91259ac780d79b05",
       "company": "Amazon",
       "logoText": "AWS",
@@ -444,7 +439,7 @@
       "dateISO": "2026-12-15",
       "category": "tools",
       "importance": 78,
-      "summary": "تبدأ معظم الفرق بصندوق للأسئلة والأجوبة مرتبط بقاعدة معارف، حتى يتوقف المستخدمون عن طرح الأسئلة ويبدأون في المطالبة باتخاذ إجراء. هذه المقالة هي نظرة صادقة على الانتقال من الأسئلة والأجوبة في قاعدة المعارف",
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "Most teams start with a Q&A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics shift.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
@@ -465,7 +460,7 @@
       "dateISO": "2026-12-15",
       "category": "policy",
       "importance": 88,
-      "summary": "يثير نقل وكيل الذكاء الاصطناعي من النموذج الأولي إلى الإنتاج أسئلة صعبة: أين يتم تشغيل التعليمات البرمجية التي يولدها، وكيفية الحفاظ على حالة الجلسة عبر المكونات، وكيفية الحفاظ على",
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code execution on AWS Fargate, Amazon S3 as a shared data hub, and a layered VPC security design.",
       "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
@@ -486,7 +481,7 @@
       "dateISO": "2026-12-15",
       "category": "tools",
       "importance": 78,
-      "summary": "أنشأت Amazon Finance Technology سير عمل متعدد العوامل مع تدخل بشري على Amazon Bedrock AgentCore لإدارة دورة حياة الحسابات المصرفية للشركات في أمازون.",
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon's corporate bank accounts. This post covers the architecture, the event-driven reconciliation loop that coordinates five specialized agents, and the design decisions that keep Treasury in control of every irreversible action.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
@@ -707,7 +702,7 @@
       "searchAliases": "Anthropic Policy"
     },
     {
-      "id": "e34800988728249c55df",
+      "id": "963e0a8b6bb814b33648",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "أمان وسياسات",
@@ -717,23 +712,17 @@
       "dateISO": "2026-12-14",
       "category": "policy",
       "importance": 88,
-      "summary": "بعد نجاح المشروع التجريبي لـ AWS Quick، يمثل نقله إلى مرحلة الإنتاج تحديًا مختلفًا: المزيد من الأشخاص، والمزيد من البيانات، وتوقعات أعلى للأمان والنتائج الفعلية.",
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
       "summaryOriginal": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure.",
       "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale",
+      "source": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T20:02:11+00:00"
+      "searchAliases": "Amazon From pilot to production: What it takes to deploy AWS Quick at enterprise scale"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-17T03:15:45.917335+00:00",
-  "lastFastCheckAt": "2026-12-17T09:56:24.903975+00:00"
+  "lastDeepCheckAt": "2026-12-17T10:01:21.085770+00:00"
 }
