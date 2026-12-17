@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-17T18:07:57.652114+00:00",
-  "checkedAt": "2026-12-17T18:07:57.652114+00:00",
-  "newestPublishedAt": "2026-12-17T17:52:43+00:00",
+  "updatedAt": "2026-12-17T18:13:09.472917+00:00",
+  "checkedAt": "2026-12-17T18:13:09.472917+00:00",
+  "newestPublishedAt": "2026-12-17T18:12:48+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "d94692ce2cc0a28db163",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "مستجد جديد من Amazon",
+      "titleOriginal": "How operations teams use AWS Quick to achieve operational excellence",
+      "dateLabel": "17 ديسمبر 2026",
+      "dateISO": "2026-12-17",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer. Learn how AWS Quick helps operations teams achieve operational excellence by automating cross-system workflows, delivering scheduled reports, and answering questions from your team's collective knowledge in natural language.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon How operations teams use AWS Quick to achieve operational excellence",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-17T18:12:48+00:00"
+    },
     {
       "id": "46270aa3d7a356ac9b72",
       "company": "Hugging Face",
@@ -528,6 +554,32 @@
       "searchAliases": "Anthropic Advancing the Model Hardware Standard with Arm"
     },
     {
+      "id": "4ac9e619f9bcba6043c4",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "مستجد جديد من Hugging Face",
+      "titleOriginal": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-15T15:47:52+00:00"
+    },
+    {
       "id": "2c67f8aa6c6ee7846266",
       "company": "Hugging Face",
       "logoText": "HF",
@@ -709,51 +761,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI The judgement bubble"
-    },
-    {
-      "id": "48a78baafcf21826f189",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "البرمجة الديناميكية للآلة الغريبة",
-      "titleOriginal": "Dynamic Weird Machine Programming",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "models",
-      "importance": 92,
-      "summary": "استخدمت OpenAI تقنية GPT-6 Cyber وبرمجة الآلات الغريبة الديناميكية لتقييم ثغرة أمنية في NGINX HTTP/2. قد تكون بعض الثغرات قابلة للاستغلال بشكل أكثر موثوقية مما كان يُعتقد سابقًا",
-      "summaryOriginal": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/dynamic-weird-machine-programming",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Dynamic Weird Machine Programming"
-    },
-    {
-      "id": "26bc91259ac780d79b05",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "مستجد تقني",
-      "title": "عندما لا تكون الإجابة كافية: الانتقال من الأسئلة والأجوبة إلى وكلاء الدردشة في AWS Quick",
-      "titleOriginal": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "tools",
-      "importance": 78,
-      "summary": "تبدأ معظم الفرق بصندوق للأسئلة والأجوبة مرتبط بقاعدة معارف، حتى يتوقف المستخدمون عن طرح الأسئلة ويبدأون في المطالبة باتخاذ إجراء. هذه المقالة هي نظرة صادقة على الانتقال من الأسئلة والأجوبة في قاعدة المعارف",
-      "summaryOriginal": "Most teams start with a Q&A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics shift.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-17T16:37:11.105669+00:00",
-  "lastFastCheckAt": "2026-12-17T18:07:57.652114+00:00"
+  "lastFastCheckAt": "2026-12-17T18:13:09.472917+00:00"
 }
