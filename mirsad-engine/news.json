@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-17T17:32:24.962035+00:00",
-  "checkedAt": "2026-12-17T17:32:24.962035+00:00",
+  "updatedAt": "2026-12-17T17:37:26.328648+00:00",
+  "checkedAt": "2026-12-17T17:37:26.328648+00:00",
   "newestPublishedAt": "2026-12-17T17:00:35+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -117,6 +117,32 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-17T17:00:35+00:00"
+    },
+    {
+      "id": "ad5413747fc50cdc1c22",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "التقرير العالمي لما بعد الانتخابات",
+      "titleOriginal": "Global post-election report",
+      "dateLabel": "17 ديسمبر 2026",
+      "dateISO": "2026-12-17",
+      "category": "models",
+      "importance": 92,
+      "summary": "تستعرض OpenAI كيف ساعد ChatGPT الناخبين في العثور على معلومات موثوقة في عام 2026. يتناول التقرير الجهود المبذولة للحد من إساءة استخدام الذكاء الاصطناعي وحماية الأنظمة الانتخابية.",
+      "summaryOriginal": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/global-post-election-report",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Global post-election report",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-17T17:00:00+00:00"
     },
     {
       "id": "715d83d3b0d1d13eb377",
@@ -705,30 +731,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI AI use is accelerating. So is the gap between companies."
-    },
-    {
-      "id": "de505f71a5727fd5f0d7",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "إطلاق أو تحديث",
-      "title": "نقدم لكم Diffusers.js: إنشاء الصور ومقاطع الفيديو والموسيقى محليًا في متصفحكم",
-      "titleOriginal": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/diffusersjs",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Introducing Diffusers.js: local image, video and music generation in your browser"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-17T16:37:11.105669+00:00",
-  "lastFastCheckAt": "2026-12-17T17:32:24.962035+00:00"
+  "lastFastCheckAt": "2026-12-17T17:37:26.328648+00:00"
 }
