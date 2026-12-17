@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-17T16:01:21.809913+00:00",
-  "checkedAt": "2026-12-17T16:01:21.809913+00:00",
-  "newestPublishedAt": "2026-12-17T00:00:00+00:00",
+  "updatedAt": "2026-12-17T16:06:17.685945+00:00",
+  "checkedAt": "2026-12-17T16:06:17.685945+00:00",
+  "newestPublishedAt": "2026-12-17T16:02:12+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "233fb6f96ff8d6a55c83",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "من خط الأساس إلى أفضل نموذج: تخصيص النماذج واستضافتها باستخدام مُحسّن SageMaker AI",
+      "titleOriginal": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+      "dateLabel": "17 ديسمبر 2026",
+      "dateISO": "2026-12-17",
+      "category": "models",
+      "importance": 92,
+      "summary": "يُعدّ مُحسّن الذكاء الاصطناعي من Amazon SageMaker تجربة وكيلة جديدة في Amazon SageMaker AI. تقوم بوصف مهمتك ومعيار الجودة، ويقترح وكيل الذكاء الاصطناعي خطة، ويختبر",
+      "summaryOriginal": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its fine-tuning, leaderboard, and model hosting features on an intent classification use case.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-17T16:02:12+00:00"
+    },
     {
       "id": "03af34166440a205ccf0",
       "company": "OpenAI",
@@ -705,30 +731,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Anthropic Policy principles for embedding independent evaluators in frontier AI companies"
-    },
-    {
-      "id": "abc2eb382b2d046c3fec",
-      "company": "Anthropic",
-      "logoText": "A",
-      "type": "بحث",
-      "title": "السياسات",
-      "titleOriginal": "Policy",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "research",
-      "importance": 86,
-      "summary": "Anthropic هي شركة للبحث في مجال الذكاء الاصطناعي وسلامته تعمل على إنشاء أنظمة ذكاء اصطناعي موثوقة وقابلة للتفسير وقابلة للتوجيه.",
-      "summaryOriginal": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://www.anthropic.com/news/policy",
-      "sourceLabel": "Anthropic Newsroom",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Anthropic Policy"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-17T10:01:21.085770+00:00",
-  "lastFastCheckAt": "2026-12-17T16:01:21.809913+00:00"
+  "lastFastCheckAt": "2026-12-17T16:06:17.685945+00:00"
 }
