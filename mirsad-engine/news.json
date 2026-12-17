@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-17T18:13:09.472917+00:00",
-  "checkedAt": "2026-12-17T18:13:09.472917+00:00",
+  "updatedAt": "2026-12-17T18:18:02.555674+00:00",
+  "checkedAt": "2026-12-17T18:18:02.555674+00:00",
   "newestPublishedAt": "2026-12-17T18:12:48+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -554,6 +554,32 @@
       "searchAliases": "Anthropic Advancing the Model Hardware Standard with Arm"
     },
     {
+      "id": "48a78baafcf21826f189",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "البرمجة الديناميكية للآلة الغريبة",
+      "titleOriginal": "Dynamic Weird Machine Programming",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "models",
+      "importance": 92,
+      "summary": "استخدمت OpenAI تقنية GPT-6 Cyber وبرمجة الآلات الغريبة الديناميكية لتقييم ثغرة أمنية في NGINX HTTP/2. قد تكون بعض الثغرات قابلة للاستغلال بشكل أكثر موثوقية مما كان يُعتقد سابقًا",
+      "summaryOriginal": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/dynamic-weird-machine-programming",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Dynamic Weird Machine Programming",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-15T18:00:00+00:00"
+    },
+    {
       "id": "4ac9e619f9bcba6043c4",
       "company": "Hugging Face",
       "logoText": "HF",
@@ -740,30 +766,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
-    },
-    {
-      "id": "69b0f9e3da4c2433e417",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "فقاعة الحكم",
-      "titleOriginal": "The judgement bubble",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "tools",
-      "importance": 78,
-      "summary": "يستكشف هيمانث أسيرفاثام وإليوت موكسكي سبب ترك تكلفة أخذ النصيحة مجالًا للحكم البشري، حتى مع الذكاء الاصطناعي الفائق.",
-      "summaryOriginal": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/the-judgement-bubble",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI The judgement bubble"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-17T16:37:11.105669+00:00",
-  "lastFastCheckAt": "2026-12-17T18:13:09.472917+00:00"
+  "lastFastCheckAt": "2026-12-17T18:18:02.555674+00:00"
 }
