@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-17T17:57:50.272845+00:00",
-  "checkedAt": "2026-12-17T17:57:50.272845+00:00",
+  "updatedAt": "2026-12-17T18:02:54.535969+00:00",
+  "checkedAt": "2026-12-17T18:02:54.535969+00:00",
   "newestPublishedAt": "2026-12-17T17:52:43+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -528,6 +528,32 @@
       "searchAliases": "Anthropic Advancing the Model Hardware Standard with Arm"
     },
     {
+      "id": "a5b431f4bd321fada920",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "كيف تسمح Meesho للذكاء الاصطناعي بتخليص طلبات السحب منخفضة المخاطر",
+      "titleOriginal": "How Meesho lets AI clear low-risk pull requests",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "models",
+      "importance": 92,
+      "summary": "تم إنشاء نظام مراجعة التعليمات البرمجية في Meesho باستخدام GPT‑6.1 Sol وCodex SDK، وهو يتحقق من الأخطاء المثبتة ويحدد التغييرات عالية المخاطر للمراجعة البشرية.",
+      "summaryOriginal": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI How Meesho lets AI clear low-risk pull requests",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-15T08:00:00+00:00"
+    },
+    {
       "id": "1ac783f54bdbd1c54449",
       "company": "OpenAI",
       "logoText": "AI",
@@ -720,30 +746,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
-    },
-    {
-      "id": "2c67f8aa6c6ee7846266",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "إطلاق أو تحديث",
-      "title": "بناء نماذج أساسية جدولية قوية ومتكيفة مع المجال",
-      "titleOriginal": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Building Robust and Domain-Adapted Tabular Foundation Models"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-17T16:37:11.105669+00:00",
-  "lastFastCheckAt": "2026-12-17T17:57:50.272845+00:00"
+  "lastFastCheckAt": "2026-12-17T18:02:54.535969+00:00"
 }
