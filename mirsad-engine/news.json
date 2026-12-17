@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-17T18:02:54.535969+00:00",
-  "checkedAt": "2026-12-17T18:02:54.535969+00:00",
+  "updatedAt": "2026-12-17T18:07:57.652114+00:00",
+  "checkedAt": "2026-12-17T18:07:57.652114+00:00",
   "newestPublishedAt": "2026-12-17T17:52:43+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -528,6 +528,32 @@
       "searchAliases": "Anthropic Advancing the Model Hardware Standard with Arm"
     },
     {
+      "id": "2c67f8aa6c6ee7846266",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "إطلاق أو تحديث",
+      "title": "بناء نماذج أساسية جدولية قوية ومتكيفة مع المجال",
+      "titleOriginal": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Building Robust and Domain-Adapted Tabular Foundation Models",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-15T15:13:08+00:00"
+    },
+    {
       "id": "a5b431f4bd321fada920",
       "company": "OpenAI",
       "logoText": "AI",
@@ -725,30 +751,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick"
-    },
-    {
-      "id": "4ac9e619f9bcba6043c4",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "يقود آش ذراع روبوت حقيقية من جهاز Jetson سعة 8 جيجابايت، بالمهارات التي تعلمها في المحاكاة",
-      "titleOriginal": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-17T16:37:11.105669+00:00",
-  "lastFastCheckAt": "2026-12-17T18:02:54.535969+00:00"
+  "lastFastCheckAt": "2026-12-17T18:07:57.652114+00:00"
 }
