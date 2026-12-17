@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-17T09:15:57.868941+00:00",
-  "checkedAt": "2026-12-17T09:15:57.868941+00:00",
-  "newestPublishedAt": "2026-12-16T20:36:31+00:00",
+  "updatedAt": "2026-12-17T09:20:53.996565+00:00",
+  "checkedAt": "2026-12-17T09:20:53.996565+00:00",
+  "newestPublishedAt": "2026-12-17T00:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "03af34166440a205ccf0",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "تجعل PerfectTed الذكاء الاصطناعي مفيدًا للجميع",
+      "titleOriginal": "PerfectTed is making AI everyone’s advantage",
+      "dateLabel": "17 ديسمبر 2026",
+      "dateISO": "2026-12-17",
+      "category": "models",
+      "importance": 92,
+      "summary": "اكتشف كيف تستخدم PerfectTed ChatGPT وCodex وواجهة برمجة تطبيقات OpenAI لإطلاق العنان للإبداع وأتمتة سير العمل وتمكين فريقها من توسيع نطاق علامة تجارية عالمية للماتشا.",
+      "summaryOriginal": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/business/customer-stories/perfectted",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI PerfectTed is making AI everyone’s advantage",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-17T00:00:00+00:00"
+    },
     {
       "id": "19a36594dbe0f5dd67f4",
       "company": "Amazon",
@@ -705,35 +731,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-14T20:02:11+00:00"
-    },
-    {
-      "id": "409e5201a59642f386ff",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "توفر OpenAI وNORAD المزيد من سحر الأعياد إلى \"NORAD Tracks Santa\"",
-      "titleOriginal": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "dateLabel": "14 ديسمبر 2026",
-      "dateISO": "2026-12-14",
-      "category": "tools",
-      "importance": 78,
-      "summary": "استكشف ثلاثة أنشطة للأعياد من OpenAI وNORAD في ورشة عمل الأعياد. قم بتلبيس قزم، أو صمم لعبتك الخاصة، أو أضف لمستك الخاصة على قصة عطلة كلاسيكية.",
-      "summaryOriginal": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/norad-tracks-santa-2026",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T20:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-17T03:15:45.917335+00:00",
-  "lastFastCheckAt": "2026-12-17T09:15:57.868941+00:00"
+  "lastFastCheckAt": "2026-12-17T09:20:53.996565+00:00"
 }
