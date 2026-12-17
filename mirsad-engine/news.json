@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-17T22:48:11.435546+00:00",
-  "checkedAt": "2026-12-17T22:48:11.435546+00:00",
-  "newestPublishedAt": "2026-12-17T21:02:54+00:00",
+  "updatedAt": "2026-12-17T22:52:58.451833+00:00",
+  "checkedAt": "2026-12-17T22:52:58.451833+00:00",
+  "newestPublishedAt": "2026-12-17T22:51:03+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "7190156b5fc43f6e3b88",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "إطلاق أو تحديث",
+      "title": "الضبط الدقيق لنموذج NVIDIA Nemotron 3.5 Decision لتسليم النموذج في الوكلاء",
+      "titleOriginal": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "dateLabel": "17 ديسمبر 2026",
+      "dateISO": "2026-12-17",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-17T22:51:03+00:00"
+    },
     {
       "id": "b222abf904dfac44625f",
       "company": "Amazon",
@@ -725,35 +751,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-15T18:00:00+00:00"
-    },
-    {
-      "id": "48a78baafcf21826f189",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "البرمجة الديناميكية للآلة الغريبة",
-      "titleOriginal": "Dynamic Weird Machine Programming",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "models",
-      "importance": 92,
-      "summary": "استخدمت OpenAI GPT-6 Cyber وبرمجة الآلات الغريبة الديناميكية لتقييم ثغرة أمنية في NGINX HTTP/2. قد تكون بعض الثغرات قابلة للاستغلال بشكل أكثر موثوقية مما كان يُعتقد سابقًا",
-      "summaryOriginal": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/dynamic-weird-machine-programming",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Dynamic Weird Machine Programming",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T18:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-17T20:48:29.792023+00:00",
-  "lastFastCheckAt": "2026-12-17T22:48:11.435546+00:00"
+  "lastFastCheckAt": "2026-12-17T22:52:58.451833+00:00"
 }
