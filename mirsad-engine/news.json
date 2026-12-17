@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-17T18:30:17.378313+00:00",
-  "checkedAt": "2026-12-17T18:30:17.378313+00:00",
-  "newestPublishedAt": "2026-12-17T18:12:48+00:00",
+  "updatedAt": "2026-12-17T18:35:14.469791+00:00",
+  "checkedAt": "2026-12-17T18:35:14.469791+00:00",
+  "newestPublishedAt": "2026-12-17T18:31:34+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "058039411a76643f54cf",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "عمليات التعلم الآلي التي يقودها الوكيل في GS Caltex باستخدام Amazon SageMaker AI، الجزء 2",
+      "titleOriginal": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "dateLabel": "17 ديسمبر 2026",
+      "dateISO": "2026-12-17",
+      "category": "models",
+      "importance": 92,
+      "summary": "نقلت GS Caltex وGS Neotek نماذج التعلم الآلي الحالية الخاصة بهما إلى قالب قياسي واحد وأنبوب Jenkins واحد، وأنشأتا وكيلًا على Claude Code وAmazo",
+      "summaryOriginal": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-17T18:31:34+00:00"
+    },
     {
       "id": "d94692ce2cc0a28db163",
       "company": "Amazon",
@@ -554,6 +580,32 @@
       "searchAliases": "Anthropic Advancing the Model Hardware Standard with Arm"
     },
     {
+      "id": "b68db208baf965930958",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "تقديم دعم للتأثيرات الجديدة مع أدوات Amazon Bedrock Guardrails في إنشاء سياسة Amazon Bedrock AgentCore",
+      "titleOriginal": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "models",
+      "importance": 92,
+      "summary": "تدعم Amazon Bedrock Guardrails الآن أربعة تأثيرات جديدة في سياسة AgentCore: redactInput وredactOutput وsuppressOutput وinterruptOutput. تعرّف على كيفية التعبير عن هذه",
+      "summaryOriginal": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-15T19:38:01+00:00"
+    },
+    {
       "id": "082060d43c1dd3077177",
       "company": "Amazon",
       "logoText": "AWS",
@@ -734,56 +786,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-15T08:00:00+00:00"
-    },
-    {
-      "id": "1ac783f54bdbd1c54449",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "أعمال وشراكات",
-      "title": "يتزايد استخدام الذكاء الاصطناعي. وكذلك الفجوة بين الشركات.",
-      "titleOriginal": "AI use is accelerating. So is the gap between companies.",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "business",
-      "importance": 82,
-      "summary": "ازداد استخدام الذكاء الاصطناعي في المؤسسات بأكثر من الضعف في عام 2026، وانتشرت الوكلاء عبر مختلف الصناعات. تعرّف على كيفية عمل الشركات الرائدة مع الذكاء الاصطناعي وكيفية الاستعداد للشركات التي تستخدم الوكلاء في عام 2027.",
-      "summaryOriginal": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
-      "source": "https://openai.com/index/enterprise-ai-in-2027",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI AI use is accelerating. So is the gap between companies.",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T06:00:00+00:00"
-    },
-    {
-      "id": "f8345c3538af5d3c97f8",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "مستجد تقني",
-      "title": "كيف أعدت تشيرشيل داونز منصة Paddock PRO للعمل على نطاق ديربي على Amazon Bedrock",
-      "titleOriginal": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعدت تشيرتشيل داونز منصة Paddock PRO، مساعدها للرهان القائم على الذكاء الاصطناعي الوكيل على Amazon Bedrock، لتناسب حجم سباق كنتاكي ديربي. مع مركز AWS للابتكار في مجال الذكاء الاصطناعي التوليدي، فإن الفريق",
-      "summaryOriginal": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-17T16:37:11.105669+00:00",
-  "lastFastCheckAt": "2026-12-17T18:30:17.378313+00:00"
+  "lastFastCheckAt": "2026-12-17T18:35:14.469791+00:00"
 }
