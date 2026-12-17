@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-17T17:47:46.029438+00:00",
-  "checkedAt": "2026-12-17T17:47:46.029438+00:00",
-  "newestPublishedAt": "2026-12-17T17:00:35+00:00",
+  "updatedAt": "2026-12-17T17:52:50.926645+00:00",
+  "checkedAt": "2026-12-17T17:52:50.926645+00:00",
+  "newestPublishedAt": "2026-12-17T17:52:43+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "46270aa3d7a356ac9b72",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "إطلاق أو تحديث",
+      "title": "Granite Switch 4.1.2: تعزيز النماذج الرائدة باستخدام Granite Switch",
+      "titleOriginal": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "dateLabel": "17 ديسمبر 2026",
+      "dateISO": "2026-12-17",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-17T17:52:43+00:00"
+    },
     {
       "id": "98cdb0248880b96c9434",
       "company": "NVIDIA",
@@ -710,30 +736,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI How Meesho lets AI clear low-risk pull requests"
-    },
-    {
-      "id": "1ac783f54bdbd1c54449",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "أعمال وشراكات",
-      "title": "يتزايد استخدام الذكاء الاصطناعي. وكذلك الفجوة بين الشركات.",
-      "titleOriginal": "AI use is accelerating. So is the gap between companies.",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "business",
-      "importance": 82,
-      "summary": "ازداد استخدام الذكاء الاصطناعي في المؤسسات بأكثر من الضعف في عام 2026، وانتشرت الوكلاء عبر مختلف القطاعات. تعرّف على كيفية عمل الشركات الرائدة مع الذكاء الاصطناعي وكيفية الاستعداد للشركات العاملة بالوكلاء في عام 2027.",
-      "summaryOriginal": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
-      "source": "https://openai.com/index/enterprise-ai-in-2027",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI AI use is accelerating. So is the gap between companies."
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-17T16:37:11.105669+00:00",
-  "lastFastCheckAt": "2026-12-17T17:47:46.029438+00:00"
+  "lastFastCheckAt": "2026-12-17T17:52:50.926645+00:00"
 }
