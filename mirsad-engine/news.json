@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-17T15:25:38.128578+00:00",
-  "checkedAt": "2026-12-17T15:25:38.128578+00:00",
+  "updatedAt": "2026-12-17T15:30:41.400193+00:00",
+  "checkedAt": "2026-12-17T15:30:41.400193+00:00",
   "newestPublishedAt": "2026-12-17T00:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -112,6 +112,32 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI PerfectTed is making AI everyone’s advantage"
+    },
+    {
+      "id": "9c1ee78ade9a2ae91f10",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "SmolSwarm: تعلم التعاون من خلال التقطير الذاتي",
+      "titleOriginal": "SmolSwarm: learning to collaborate through self-distillation",
+      "dateLabel": "17 ديسمبر 2026",
+      "dateISO": "2026-12-17",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/smolswarm",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face SmolSwarm: learning to collaborate through self-distillation",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-17T00:00:00+00:00"
     },
     {
       "id": "19a36594dbe0f5dd67f4",
@@ -700,35 +726,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Anthropic Policy"
-    },
-    {
-      "id": "e34800988728249c55df",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "أمان وسياسات",
-      "title": "من المرحلة التجريبية إلى الإنتاج: ما يلزم لنشر AWS Quick على نطاق المؤسسة",
-      "titleOriginal": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
-      "dateLabel": "14 ديسمبر 2026",
-      "dateISO": "2026-12-14",
-      "category": "policy",
-      "importance": 88,
-      "summary": "بعد نجاح المشروع التجريبي لبرنامج AWS Quick، يمثل نقله إلى مرحلة الإنتاج تحديًا مختلفًا: المزيد من الأشخاص، والمزيد من البيانات، وتوقعات أعلى للأمان والنتائج الفعلية.",
-      "summaryOriginal": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure.",
-      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T20:02:11+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-17T10:01:21.085770+00:00",
-  "lastFastCheckAt": "2026-12-17T15:25:38.128578+00:00"
+  "lastFastCheckAt": "2026-12-17T15:30:41.400193+00:00"
 }
