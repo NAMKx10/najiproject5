@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-17T18:35:14.469791+00:00",
-  "checkedAt": "2026-12-17T18:35:14.469791+00:00",
+  "updatedAt": "2026-12-17T18:40:39.863159+00:00",
+  "checkedAt": "2026-12-17T18:40:39.863159+00:00",
   "newestPublishedAt": "2026-12-17T18:31:34+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -580,6 +580,32 @@
       "searchAliases": "Anthropic Advancing the Model Hardware Standard with Arm"
     },
     {
+      "id": "2a5871d6288e57024ba3",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "كيف أعدت تشيرشيل داونز منصة Paddock PRO للعمل على نطاق ديربي على Amazon Bedrock",
+      "titleOriginal": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعدت تشيرتشيل داونز منصة Paddock PRO، مساعدها للرهان القائم على الذكاء الاصطناعي الوكيل على Amazon Bedrock، لتناسب حجم سباق كنتاكي ديربي. مع مركز AWS للابتكار في مجال الذكاء الاصطناعي التوليدي، فإن الفريق",
+      "summaryOriginal": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-15T20:43:18+00:00"
+    },
+    {
       "id": "b68db208baf965930958",
       "company": "Amazon",
       "logoText": "AWS",
@@ -760,35 +786,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-15T15:13:08+00:00"
-    },
-    {
-      "id": "a5b431f4bd321fada920",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "كيف تسمح Meesho للذكاء الاصطناعي بتخليص طلبات السحب منخفضة المخاطر",
-      "titleOriginal": "How Meesho lets AI clear low-risk pull requests",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "models",
-      "importance": 92,
-      "summary": "تم إنشاء نظام مراجعة التعليمات البرمجية في Meesho باستخدام GPT‑6.1 Sol وCodex SDK، وهو يتحقق من الأخطاء المثبتة ويحدد التغييرات عالية المخاطر للمراجعة البشرية.",
-      "summaryOriginal": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI How Meesho lets AI clear low-risk pull requests",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T08:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-17T16:37:11.105669+00:00",
-  "lastFastCheckAt": "2026-12-17T18:35:14.469791+00:00"
+  "lastFastCheckAt": "2026-12-17T18:40:39.863159+00:00"
 }
