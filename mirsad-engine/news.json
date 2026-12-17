@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-17T03:14:27.689811+00:00",
-  "checkedAt": "2026-12-17T03:14:27.689811+00:00",
+  "updatedAt": "2026-12-17T03:15:45.917335+00:00",
+  "checkedAt": "2026-12-17T03:15:45.917335+00:00",
   "newestPublishedAt": "2026-12-16T20:36:31+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 7,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 4,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
@@ -103,7 +103,7 @@
       "dateISO": "2026-12-16",
       "category": "models",
       "importance": 92,
-      "summary": "قم بتوصيل خادم Listen Labs MCP بـ AWS Quick لإجراء أبحاث العملاء من الهدف إلى النتائج في محادثة واحدة. يتناول هذا المنشور عملية تصميم وإطلاق",
+      "summary": "قم بتوصيل خادم Listen Labs MCP بـ AWS Quick لإجراء أبحاث العملاء من الهدف إلى النتائج في محادثة واحدة. يتناول هذا المنشور شرح عملية تصميم وإطلاق تطبيق يعمل بالذكاء الاصطناعي",
       "summaryOriginal": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
@@ -145,7 +145,7 @@
       "dateISO": "2026-12-16",
       "category": "tools",
       "importance": 78,
-      "summary": "يمكن لوكلاء الذكاء الاصطناعي الآن التصرف نيابة عن الشركة، ويزداد دورهم مع المسؤولية التي يمكنك منحها لهم بأمان. اتباع قاعدة واحدة لإعادة الحجز لدى شركة طيران من خلال القواعد الأربع",
+      "summary": "يمكن لوكلاء الذكاء الاصطناعي الآن التصرف نيابة عن الشركة، وتزداد قيمتهم مع المسؤولية التي يمكنك منحها لهم بأمان. اتباع قاعدة واحدة لإعادة الحجز لدى شركة طيران من خلال القواعد الأربع",
       "summaryOriginal": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside the agent let you delegate work that's hard to undo.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
@@ -292,7 +292,7 @@
       "dateISO": "2026-12-15",
       "category": "tools",
       "importance": 78,
-      "summary": "أعدت شركة تشيرتشيل داونز نظام Paddock PRO، مساعدها للرهان القائم على الذكاء الاصطناعي الوكيل على Amazon Bedrock، لاستخدامه على نطاق ديربي كنتاكي. مع مركز AWS للابتكار في مجال الذكاء الاصطناعي التوليدي، فإن الفريق",
+      "summary": "أعدت شركة تشيرشيل داونز منصة Paddock PRO، مساعدها للرهان القائم على الذكاء الاصطناعي الوكيل على Amazon Bedrock، لتناسب حجم سباق كنتاكي ديربي. مع مركز AWS للابتكار في مجال الذكاء الاصطناعي التوليدي، فإن الفريق",
       "summaryOriginal": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
@@ -376,7 +376,7 @@
       "dateISO": "2026-12-15",
       "category": "models",
       "importance": 92,
-      "summary": "استخدمت OpenAI تقنية GPT-6 Cyber والبرمجة الديناميكية للآلات الغريبة لتقييم ثغرة أمنية في NGINX HTTP/2. قد تكون بعض الثغرات قابلة للاستغلال بشكل أكثر موثوقية مما كان يُعتقد سابقًا",
+      "summary": "استخدمت OpenAI تقنية GPT-6 Cyber وبرمجة الآلات الغريبة الديناميكية لتقييم ثغرة أمنية في NGINX HTTP/2. قد تكون بعض الثغرات قابلة للاستغلال بشكل أكثر موثوقية مما كان يُعتقد سابقًا",
       "summaryOriginal": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://openai.com/index/dynamic-weird-machine-programming",
@@ -418,7 +418,7 @@
       "dateISO": "2026-12-15",
       "category": "tools",
       "importance": 78,
-      "summary": "تبدأ معظم الفرق بصندوق للأسئلة والأجوبة مرتبط بقاعدة معارف، حتى يتوقف المستخدمون عن طرح الأسئلة ويبدأون في المطالبة باتخاذ إجراء. هذه المقالة هي نظرة صادقة على الانتقال من الأسئلة والأجوبة في قاعدة المعرفة",
+      "summary": "تبدأ معظم الفرق بصندوق للأسئلة والأجوبة مرتبط بقاعدة معارف، حتى يتوقف المستخدمون عن طرح الأسئلة ويبدأون في المطالبة باتخاذ إجراء. هذه المقالة هي نظرة صادقة على الانتقال من الأسئلة والأجوبة في قاعدة المعارف",
       "summaryOriginal": "Most teams start with a Q&A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics shift.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
@@ -460,7 +460,7 @@
       "dateISO": "2026-12-15",
       "category": "tools",
       "importance": 78,
-      "summary": "أنشأ قسم تكنولوجيا التمويل في أمازون سير عمل متعدد العوامل مع تدخل بشري على Amazon Bedrock AgentCore لإدارة دورة حياة الحسابات المصرفية للشركات في أمازون.",
+      "summary": "أنشأت Amazon Finance Technology سير عمل متعدد العوامل مع تدخل بشري على Amazon Bedrock AgentCore لإدارة دورة حياة الحسابات المصرفية للشركات في أمازون.",
       "summaryOriginal": "Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon's corporate bank accounts. This post covers the architecture, the event-driven reconciliation loop that coordinates five specialized agents, and the design decisions that keep Treasury in control of every irreversible action.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
@@ -681,7 +681,7 @@
       "searchAliases": "Anthropic Policy"
     },
     {
-      "id": "e34800988728249c55df",
+      "id": "963e0a8b6bb814b33648",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "أمان وسياسات",
@@ -691,20 +691,15 @@
       "dateISO": "2026-12-14",
       "category": "policy",
       "importance": 88,
-      "summary": "بعد نجاح المشروع التجريبي لـ AWS Quick، يمثل نقله إلى مرحلة الإنتاج تحديًا مختلفًا: المزيد من الأشخاص، والمزيد من البيانات، وتوقعات أعلى للأمان والنتائج الفعلية.",
+      "summary": "بعد نجاح المشروع التجريبي السريع من AWS، يصبح الانتقال به إلى مرحلة الإنتاج تحديًا مختلفًا: المزيد من الأشخاص، والمزيد من البيانات، وتوقعات أعلى للأمان والنتائج الفعلية.",
       "summaryOriginal": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure.",
       "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale",
+      "source": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T20:02:11+00:00"
+      "searchAliases": "Amazon From pilot to production: What it takes to deploy AWS Quick at enterprise scale"
     },
     {
       "id": "409e5201a59642f386ff",
@@ -725,15 +720,9 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-14T20:00:00+00:00"
+      "searchAliases": "OpenAI OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-16T23:03:55.474861+00:00",
-  "lastFastCheckAt": "2026-12-17T03:14:27.689811+00:00"
+  "lastDeepCheckAt": "2026-12-17T03:15:45.917335+00:00"
 }
