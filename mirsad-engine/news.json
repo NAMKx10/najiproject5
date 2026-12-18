@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-18T04:59:06.313592+00:00",
-  "checkedAt": "2026-12-18T04:59:06.313592+00:00",
-  "newestPublishedAt": "2026-12-17T22:51:03+00:00",
+  "updatedAt": "2026-12-18T05:03:59.324108+00:00",
+  "checkedAt": "2026-12-18T05:03:59.324108+00:00",
+  "newestPublishedAt": "2026-12-18T05:00:13+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "cab27fdb41b7bbc3d5d4",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "التعرف التلقائي على الكلام باللغة العربية مع NVIDIA Nemotron 3.5 Transcribe: لماذا تُعدّ لغة الأوامر مهمة؟",
+      "titleOriginal": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "dateLabel": "18 ديسمبر 2026",
+      "dateISO": "2026-12-18",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-18T05:00:13+00:00"
+    },
     {
       "id": "7190156b5fc43f6e3b88",
       "company": "Hugging Face",
@@ -715,35 +741,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-15T18:00:00+00:00"
-    },
-    {
-      "id": "4ac9e619f9bcba6043c4",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "يقود آش ذراع روبوت حقيقية من جهاز Jetson سعة 8 جيجابايت، بالمهارات التي تعلمها في المحاكاة",
-      "titleOriginal": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T15:47:52+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-18T00:36:23.873271+00:00",
-  "lastFastCheckAt": "2026-12-18T04:59:06.313592+00:00"
+  "lastFastCheckAt": "2026-12-18T05:03:59.324108+00:00"
 }
