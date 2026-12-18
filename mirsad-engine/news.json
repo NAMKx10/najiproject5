@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-18T18:41:14.157626+00:00",
-  "checkedAt": "2026-12-18T18:41:14.157626+00:00",
-  "newestPublishedAt": "2026-12-18T18:17:12+00:00",
+  "updatedAt": "2026-12-18T18:46:22.998972+00:00",
+  "checkedAt": "2026-12-18T18:46:22.998972+00:00",
+  "newestPublishedAt": "2026-12-18T18:44:55+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "9abd3d60942c053218a9",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "تعيين أهداف عددية في توصيات استدلال الذكاء الاصطناعي في Amazon SageMaker",
+      "titleOriginal": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "dateLabel": "18 ديسمبر 2026",
+      "dateISO": "2026-12-18",
+      "category": "tools",
+      "importance": 78,
+      "summary": "تدعم توصيات استنتاج الذكاء الاصطناعي من Amazon SageMaker الآن أهداف الأداء الرقمية. بدلاً من التحسين في اتجاه مثل أقل تكلفة أو أقل زمن استجابة، يمكنك",
+      "summaryOriginal": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-18T18:44:55+00:00"
+    },
     {
       "id": "e9a409093e312350b618",
       "company": "Amazon",
@@ -705,30 +731,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI How Brex is testing Daybreak to speed up security reviews"
-    },
-    {
-      "id": "1859e3c5f38ddc32063d",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "tokenizers v1.0.0: أسرع. صحيح. في كل مكان.",
-      "titleOriginal": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "dateLabel": "16 ديسمبر 2026",
-      "dateISO": "2026-12-16",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/tokenizers-v1-release",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face tokenizers v1.0.0: Faster. Correct. Everywhere."
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-18T18:08:14.226708+00:00",
-  "lastFastCheckAt": "2026-12-18T18:41:14.157626+00:00"
+  "lastFastCheckAt": "2026-12-18T18:46:22.998972+00:00"
 }
