@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-18T20:03:17.185822+00:00",
-  "checkedAt": "2026-12-18T20:03:17.185822+00:00",
+  "updatedAt": "2026-12-18T20:08:40.113120+00:00",
+  "checkedAt": "2026-12-18T20:08:40.113120+00:00",
   "newestPublishedAt": "2026-12-18T19:10:24+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -169,6 +169,32 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-18T18:17:12+00:00"
+    },
+    {
+      "id": "2e3fd1f75ab663a3c3d3",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "بحث",
+      "title": "مستجد جديد من OpenAI",
+      "titleOriginal": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "dateLabel": "18 ديسمبر 2026",
+      "dateISO": "2026-12-18",
+      "category": "research",
+      "importance": 86,
+      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/human-oversight-of-ai-research",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-18T11:30:00+00:00"
     },
     {
       "id": "0e960209e0245836769a",
@@ -715,30 +741,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Hugging Face Memo Series"
-    },
-    {
-      "id": "1d320f90d0c1934601f9",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "كيف تحول Deutsche Telekom المحادثة إلى اتصال",
-      "titleOriginal": "How Deutsche Telekom turns conversation into connection",
-      "dateLabel": "16 ديسمبر 2026",
-      "dateISO": "2026-12-16",
-      "category": "models",
-      "importance": 92,
-      "summary": "اكتشف كيف تستخدم شركة Deutsche Telekom نماذج OpenAI وCodex لإنشاء ترجمة بالذكاء الاصطناعي في الوقت الفعلي للمكالمات الهاتفية، مما يكسر الحواجز اللغوية ويسرّع الابتكار.",
-      "summaryOriginal": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI How Deutsche Telekom turns conversation into connection"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-18T18:08:14.226708+00:00",
-  "lastFastCheckAt": "2026-12-18T20:03:17.185822+00:00"
+  "lastFastCheckAt": "2026-12-18T20:08:40.113120+00:00"
 }
