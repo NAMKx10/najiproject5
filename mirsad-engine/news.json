@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-18T16:02:54.961826+00:00",
-  "checkedAt": "2026-12-18T16:02:54.961826+00:00",
-  "newestPublishedAt": "2026-12-18T05:00:13+00:00",
+  "updatedAt": "2026-12-18T16:07:53.301950+00:00",
+  "checkedAt": "2026-12-18T16:07:53.301950+00:00",
+  "newestPublishedAt": "2026-12-18T08:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "2773d60c83283b0db4cf",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "نقدم لكم GPT-Live-1.2 مع فيديو ثنائي الاتجاه الكامل",
+      "titleOriginal": "Introducing GPT-Live-1.2 with full-duplex video",
+      "dateLabel": "18 ديسمبر 2026",
+      "dateISO": "2026-12-18",
+      "category": "models",
+      "importance": 92,
+      "summary": "يجلب GPT-Live-1.2 الفيديو ثنائي الاتجاه الكامل إلى ChatGPT وواجهة برمجة تطبيقات OpenAI. يمكنه رؤية ما تشاركه أثناء الاستماع إليك والرد عليك في الوقت الفعلي.",
+      "summaryOriginal": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/introducing-gpt-live-1-2",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Introducing GPT-Live-1.2 with full-duplex video",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-18T08:00:00+00:00"
+    },
     {
       "id": "cab27fdb41b7bbc3d5d4",
       "company": "Hugging Face",
@@ -715,35 +741,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-15T18:00:00+00:00"
-    },
-    {
-      "id": "48a78baafcf21826f189",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "البرمجة الديناميكية للآلة الغريبة",
-      "titleOriginal": "Dynamic Weird Machine Programming",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "models",
-      "importance": 92,
-      "summary": "استخدمت OpenAI GPT-6 Cyber وبرمجة الآلة الغريبة الديناميكية لتقييم ثغرة أمنية في NGINX HTTP/2. قد تكون بعض الثغرات قابلة للاستغلال بشكل أكثر موثوقية مما كان يُعتقد سابقًا",
-      "summaryOriginal": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/dynamic-weird-machine-programming",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Dynamic Weird Machine Programming",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T18:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-18T12:48:09.442371+00:00",
-  "lastFastCheckAt": "2026-12-18T16:02:54.961826+00:00"
+  "lastFastCheckAt": "2026-12-18T16:07:53.301950+00:00"
 }
