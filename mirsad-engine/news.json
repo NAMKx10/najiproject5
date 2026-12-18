@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-18T23:45:51.769000+00:00",
-  "checkedAt": "2026-12-18T23:45:51.769000+00:00",
+  "updatedAt": "2026-12-18T23:50:41.351452+00:00",
+  "checkedAt": "2026-12-18T23:50:41.351452+00:00",
   "newestPublishedAt": "2026-12-18T19:10:24+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -301,6 +301,32 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI From better models to faster inference with Etched",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "46ba3ce75df3d4eb25ad",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "تراجع Qodo التعليمات البرمجية أسرع بمقدار 1.5 مرة مع عدد رموز أقل بنسبة 50%",
+      "titleOriginal": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "dateLabel": "18 ديسمبر 2026",
+      "dateISO": "2026-12-18",
+      "category": "models",
+      "importance": 92,
+      "summary": "يعمل GPT-5.6 على تسريع المراجعات وتقليل استخدام الرموز مقارنةً بـ GPT-5.5، بينما يرفع GPT-6 نسبة اكتشاف الأخطاء التي يتصرف المستخدمون بناءً عليها بنسبة 20%.",
+      "summaryOriginal": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/business/customer-stories/qodo",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Qodo reviews code 1.5x as fast with 50% fewer tokens",
       "collector": "github-fast",
       "collectors": [
         "github-fast"
@@ -705,30 +731,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face Hugging Face Memo Series"
-    },
-    {
-      "id": "1d320f90d0c1934601f9",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "كيف تحول Deutsche Telekom المحادثة إلى تواصل",
-      "titleOriginal": "How Deutsche Telekom turns conversation into connection",
-      "dateLabel": "16 ديسمبر 2026",
-      "dateISO": "2026-12-16",
-      "category": "models",
-      "importance": 92,
-      "summary": "اكتشف كيف تستخدم شركة Deutsche Telekom نماذج OpenAI وCodex لإنشاء ترجمة بالذكاء الاصطناعي في الوقت الفعلي للمكالمات الهاتفية، مما يكسر الحواجز اللغوية ويسرّع الابتكار.",
-      "summaryOriginal": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI How Deutsche Telekom turns conversation into connection"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-18T22:00:06.575335+00:00",
-  "lastFastCheckAt": "2026-12-18T23:45:51.769000+00:00"
+  "lastFastCheckAt": "2026-12-18T23:50:41.351452+00:00"
 }
