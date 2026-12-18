@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-18T00:44:33.658840+00:00",
-  "checkedAt": "2026-12-18T00:44:33.658840+00:00",
+  "updatedAt": "2026-12-18T00:49:57.333493+00:00",
+  "checkedAt": "2026-12-18T00:49:57.333493+00:00",
   "newestPublishedAt": "2026-12-17T22:51:03+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -639,6 +639,32 @@
       "searchAliases": "Anthropic Advancing the Model Hardware Standard with Arm"
     },
     {
+      "id": "2a5871d6288e57024ba3",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "مستجد جديد من Amazon",
+      "titleOriginal": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+      "dateLabel": "15 ديسمبر 2026",
+      "dateISO": "2026-12-15",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-15T20:43:18+00:00"
+    },
+    {
       "id": "48a78baafcf21826f189",
       "company": "OpenAI",
       "logoText": "AI",
@@ -715,35 +741,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-15T15:47:52+00:00"
-    },
-    {
-      "id": "2c67f8aa6c6ee7846266",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "إطلاق أو تحديث",
-      "title": "بناء نماذج أساسية جدولية قوية ومتكيفة مع المجال",
-      "titleOriginal": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Building Robust and Domain-Adapted Tabular Foundation Models",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T15:13:08+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-18T00:36:23.873271+00:00",
-  "lastFastCheckAt": "2026-12-18T00:44:33.658840+00:00"
+  "lastFastCheckAt": "2026-12-18T00:49:57.333493+00:00"
 }
