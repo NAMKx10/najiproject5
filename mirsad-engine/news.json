@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-18T17:19:54.014366+00:00",
-  "checkedAt": "2026-12-18T17:19:54.014366+00:00",
+  "updatedAt": "2026-12-18T17:24:57.956046+00:00",
+  "checkedAt": "2026-12-18T17:24:57.956046+00:00",
   "newestPublishedAt": "2026-12-18T08:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -119,6 +119,32 @@
       "publishedAt": "2026-12-18T08:00:00+00:00"
     },
     {
+      "id": "0e960209e0245836769a",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "كيف أنشأنا واجهة المستخدم الذكية في ChatGPT",
+      "titleOriginal": "How we built Intelligent UI in ChatGPT",
+      "dateLabel": "18 ديسمبر 2026",
+      "dateISO": "2026-12-18",
+      "category": "models",
+      "importance": 92,
+      "summary": "تعرّف على كيفية إنشاء OpenAI لواجهة مستخدم ذكية في ChatGPT باستخدام تنسيق استجابة جديد ومُجمّع من جانب الخادم ووقت تشغيل العميل ومُحوّلات العرض الأصلية للمنصة.",
+      "summaryOriginal": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/how-we-built-intelligent-ui",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI How we built Intelligent UI in ChatGPT",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-18T08:00:00+00:00"
+    },
+    {
       "id": "cab27fdb41b7bbc3d5d4",
       "company": "Hugging Face",
       "logoText": "HF",
@@ -159,6 +185,32 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "id": "cc44bc50fe5a267a0c50",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "التسويق بما يتجاوز إمكاناتك",
+      "titleOriginal": "Market beyond your means",
+      "dateLabel": "18 ديسمبر 2026",
+      "dateISO": "2026-12-18",
+      "category": "models",
+      "importance": 92,
+      "summary": "استخدم ChatGPT للتسويق لتحويل أبحاث العملاء إلى موجزات للحملات ورسائل بريد إلكتروني تتوافق مع العلامة التجارية وإعلانات ومقاطع فيديو باستخدام المكون الإضافي الجديد للتسويق.",
+      "summaryOriginal": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/market-beyond-your-means",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Market beyond your means",
       "collector": "github-fast",
       "collectors": [
         "github-fast"
@@ -689,61 +741,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Anthropic Advancing the Model Hardware Standard with Arm"
-    },
-    {
-      "id": "2a5871d6288e57024ba3",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "مستجد تقني",
-      "title": "كيف أعدت تشيرشيل داونز منصة Paddock PRO لحجم ديربي على Amazon Bedrock",
-      "titleOriginal": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعدت تشيرشيل داونز منصة Paddock PRO، مساعدها للرهان القائم على الذكاء الاصطناعي الوكيل على Amazon Bedrock، لتناسب حجم سباق كنتاكي ديربي. مع مركز AWS للابتكار في مجال الذكاء الاصطناعي التوليدي، فإن الفريق",
-      "summaryOriginal": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T20:43:18+00:00"
-    },
-    {
-      "id": "69b0f9e3da4c2433e417",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "مستجد تقني",
-      "title": "فقاعة الحكم",
-      "titleOriginal": "The judgement bubble",
-      "dateLabel": "15 ديسمبر 2026",
-      "dateISO": "2026-12-15",
-      "category": "tools",
-      "importance": 78,
-      "summary": "يستكشف هيمانث أسيرفاثام وإليوت موكسكي سبب ترك تكلفة أخذ المشورة مجالًا للحكم البشري، حتى مع الذكاء الاصطناعي فائق الذكاء.",
-      "summaryOriginal": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/the-judgement-bubble",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI The judgement bubble",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-15T18:00:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-18T12:48:09.442371+00:00",
-  "lastFastCheckAt": "2026-12-18T17:19:54.014366+00:00"
+  "lastFastCheckAt": "2026-12-18T17:24:57.956046+00:00"
 }
