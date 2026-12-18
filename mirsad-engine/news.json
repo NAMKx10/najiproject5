@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-18T22:24:24.100099+00:00",
-  "checkedAt": "2026-12-18T22:24:24.100099+00:00",
+  "updatedAt": "2026-12-18T22:29:27.967609+00:00",
+  "checkedAt": "2026-12-18T22:29:27.967609+00:00",
   "newestPublishedAt": "2026-12-18T19:10:24+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -280,6 +280,32 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+    },
+    {
+      "id": "c40c46d281c28a26f259",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "من النماذج الأفضل إلى الاستدلال الأسرع مع Etched",
+      "titleOriginal": "From better models to faster inference with Etched",
+      "dateLabel": "18 ديسمبر 2026",
+      "dateISO": "2026-12-18",
+      "category": "models",
+      "importance": 92,
+      "summary": "أدت نماذج OpenAI إلى تسريع الاستدلال على رقاقات Etched. في غضون 28 ساعة، قاموا ببناء وتحسين نواة Kimi-K3 للوصول إلى 97% من سقف أدائها المقدر.",
+      "summaryOriginal": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/faster-inference-with-etched",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI From better models to faster inference with Etched",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-18T00:00:00+00:00"
     },
     {
       "id": "4fa578dd6e8cf75818cd",
@@ -700,30 +726,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI How Deutsche Telekom turns conversation into connection"
-    },
-    {
-      "id": "d63f5eab9b1a67eecb06",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "أمان وسياسات",
-      "title": "كيف تختبر Brex منصة Daybreak لتسريع عمليات مراجعة الأمان",
-      "titleOriginal": "How Brex is testing Daybreak to speed up security reviews",
-      "dateLabel": "16 ديسمبر 2026",
-      "dateISO": "2026-12-16",
-      "category": "policy",
-      "importance": 88,
-      "summary": "تختبر Brex منصة Daybreak في مجال أمان التطبيقات. يشارك رئيس قسم الثقة ما تعلّمه المهندسون حول تحديد أولويات التنبيهات خلال المراجعات المبكرة.",
-      "summaryOriginal": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
-      "source": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI How Brex is testing Daybreak to speed up security reviews"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-18T22:00:06.575335+00:00",
-  "lastFastCheckAt": "2026-12-18T22:24:24.100099+00:00"
+  "lastFastCheckAt": "2026-12-18T22:29:27.967609+00:00"
 }
