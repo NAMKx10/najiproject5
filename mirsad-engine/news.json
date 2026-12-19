@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-19T00:40:11.006986+00:00",
-  "checkedAt": "2026-12-19T00:40:11.006986+00:00",
+  "updatedAt": "2026-12-19T00:45:10.348659+00:00",
+  "checkedAt": "2026-12-19T00:45:10.348659+00:00",
   "newestPublishedAt": "2026-12-18T19:10:24+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -717,33 +717,33 @@
       "searchAliases": "Anthropic Announcements"
     },
     {
-      "id": "adb5f2f2e0a6aa688031",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "سلسلة مذكرات Hugging Face",
-      "titleOriginal": "Hugging Face Memo Series",
+      "id": "20ebfd0fff85db24ad57",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "بناء سير عمل أبحاث العملاء الفاعلة مع AWS Quick وListen Labs",
+      "titleOriginal": "Build agentic customer research workflows with AWS Quick and Listen Labs",
       "dateLabel": "16 ديسمبر 2026",
       "dateISO": "2026-12-16",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "sourceLabel": "Hugging Face Blog",
+      "category": "models",
+      "importance": 92,
+      "summary": "قم بتوصيل خادم Listen Labs MCP بـ AWS Quick لإجراء أبحاث العملاء من الهدف إلى النتائج في محادثة واحدة. يتناول هذا المنشور شرح عملية تصميم وإطلاق",
+      "summaryOriginal": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
+      "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Hugging Face Hugging Face Memo Series",
+      "searchAliases": "Amazon Build agentic customer research workflows with AWS Quick and Listen Labs",
       "collector": "github-fast",
       "collectors": [
         "github-fast"
       ],
-      "publishedAt": "2026-12-16T12:20:44+00:00"
+      "publishedAt": "2026-12-16T20:36:31+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-18T22:00:06.575335+00:00",
-  "lastFastCheckAt": "2026-12-19T00:40:11.006986+00:00"
+  "lastFastCheckAt": "2026-12-19T00:45:10.348659+00:00"
 }
