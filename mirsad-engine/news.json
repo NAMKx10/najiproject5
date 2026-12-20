@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-20T01:10:45.819319+00:00",
-  "checkedAt": "2026-12-20T01:10:45.819319+00:00",
+  "updatedAt": "2026-12-20T01:15:32.018215+00:00",
+  "checkedAt": "2026-12-20T01:15:32.018215+00:00",
   "newestPublishedAt": "2026-12-18T19:10:24+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -23,9 +23,9 @@
     {
       "company": "NVIDIA",
       "kind": "feed-fast",
-      "ok": false,
-      "items": 0,
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://blogs.nvidia.com/feed/"
+      "ok": true,
+      "items": 10,
+      "error": null
     },
     {
       "company": "Amazon",
@@ -725,5 +725,5 @@
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-19T23:34:26.759845+00:00",
-  "lastFastCheckAt": "2026-12-20T01:10:45.819319+00:00"
+  "lastFastCheckAt": "2026-12-20T01:15:32.018215+00:00"
 }
