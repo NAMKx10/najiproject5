@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-21T19:56:00.762846+00:00",
-  "checkedAt": "2026-12-21T19:56:00.762846+00:00",
-  "newestPublishedAt": "2026-12-21T19:48:44+00:00",
+  "updatedAt": "2026-12-21T20:01:05.608303+00:00",
+  "checkedAt": "2026-12-21T20:01:05.608303+00:00",
+  "newestPublishedAt": "2026-12-21T19:58:28+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "f382308dbfe5a330828a",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "نقدم لكم Claude Opus 5.6 وClaude Sonnet 5.6 على AWS",
+      "titleOriginal": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "dateLabel": "21 ديسمبر 2026",
+      "dateISO": "2026-12-21",
+      "category": "models",
+      "importance": 92,
+      "summary": "يتوفر الآن كل من Claude Opus 5.6 وClaude Sonnet 5.6 على Amazon Bedrock ومنصة Claude على AWS. تعرّف على ما هو جديد في كل نموذج، وكيف يعمل النموذجان معًا، وكيف",
+      "summaryOriginal": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-21T19:58:28+00:00"
+    },
     {
       "id": "4931d9d3757307805cca",
       "company": "Amazon",
@@ -735,35 +761,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-17T18:12:48+00:00"
-    },
-    {
-      "id": "46270aa3d7a356ac9b72",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "إطلاق أو تحديث",
-      "title": "Granite Switch 4.1.2: تعزيز النماذج الرائدة باستخدام Granite Switch",
-      "titleOriginal": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "dateLabel": "17 ديسمبر 2026",
-      "dateISO": "2026-12-17",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-17T17:52:43+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-21T18:59:05.393715+00:00",
-  "lastFastCheckAt": "2026-12-21T19:56:00.762846+00:00"
+  "lastFastCheckAt": "2026-12-21T20:01:05.608303+00:00"
 }
