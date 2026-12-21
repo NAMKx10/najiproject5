@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-21T18:09:01.362662+00:00",
-  "checkedAt": "2026-12-21T18:09:01.362662+00:00",
-  "newestPublishedAt": "2026-12-21T17:08:49+00:00",
+  "updatedAt": "2026-12-21T18:14:24.986096+00:00",
+  "checkedAt": "2026-12-21T18:14:24.986096+00:00",
+  "newestPublishedAt": "2026-12-21T18:12:39+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "294617b633cbab600c7b",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "أسرع بما يصل إلى 4.5 مرة LFM3 على أجهزة الكمبيوتر المحمولة والهواتف مع مسودات DFlash2",
+      "titleOriginal": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "dateLabel": "21 ديسمبر 2026",
+      "dateISO": "2026-12-21",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-21T18:12:39+00:00"
+    },
     {
       "id": "370f7043f0f885814e31",
       "company": "Hugging Face",
@@ -720,30 +746,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon From baseline to best model: Customizing and hosting models with SageMaker AI optimizer"
-    },
-    {
-      "id": "c3db0af8368782a7f51a",
-      "company": "Cohere",
-      "logoText": "CO",
-      "type": "إطلاق أو تحديث",
-      "title": "نقدم لكم North Code | Cohere",
-      "titleOriginal": "Introducing North Code | Cohere",
-      "dateLabel": "17 ديسمبر 2026",
-      "dateISO": "2026-12-17",
-      "category": "models",
-      "importance": 92,
-      "summary": "North Code: منصتنا البرمجية المستقلة للذكاء الاصطناعي للشركات. قم ببناء التعليمات البرمجية وصيانتها تحت طبقة حوكمة مركزية وانشرها على البنية التحتية التي تتحكم فيها.",
-      "summaryOriginal": "North Code: our sovereign AI coding platform for enterprises. Build and maintain code under a central governance layer and deploy on infrastructure you control.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://cohere.com/blog/introducing-north-code",
-      "sourceLabel": "Cohere Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Cohere Introducing North Code | Cohere"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-21T08:56:57.539956+00:00",
-  "lastFastCheckAt": "2026-12-21T18:09:01.362662+00:00"
+  "lastFastCheckAt": "2026-12-21T18:14:24.986096+00:00"
 }
