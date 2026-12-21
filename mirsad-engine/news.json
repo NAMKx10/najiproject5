@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-21T21:17:20.910775+00:00",
-  "checkedAt": "2026-12-21T21:17:20.910775+00:00",
-  "newestPublishedAt": "2026-12-21T19:58:28+00:00",
+  "updatedAt": "2026-12-21T21:22:08.761607+00:00",
+  "checkedAt": "2026-12-21T21:22:08.761607+00:00",
+  "newestPublishedAt": "2026-12-21T21:20:55+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "395194572589cad8ec0a",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "معايرة القضاة في النماذج اللغوية الكبيرة مع الخبراء البشريين باستخدام إنشاء مجموعة البيانات في تقييم AgentCore من Amazon Bedrock",
+      "titleOriginal": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "dateLabel": "21 ديسمبر 2026",
+      "dateISO": "2026-12-21",
+      "category": "tools",
+      "importance": 78,
+      "summary": "قم بمواءمة مقيّم نموذج اللغة الكبير (LLM) كقاضٍ مع تقييمات الخبراء البشريين باستخدام إنشاء مجموعة البيانات في Amazon Bedrock AgentCore. إنشاء مجموعة معايرة من الجلسات المخزنة، والتقاط SM",
+      "summaryOriginal": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-21T21:20:55+00:00"
+    },
     {
       "id": "f382308dbfe5a330828a",
       "company": "Amazon",
@@ -735,35 +761,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-17T19:24:18+00:00"
-    },
-    {
-      "id": "058039411a76643f54cf",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "عمليات التعلم الآلي التي يقودها الوكيل في GS Caltex باستخدام Amazon SageMaker AI، الجزء 2",
-      "titleOriginal": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
-      "dateLabel": "17 ديسمبر 2026",
-      "dateISO": "2026-12-17",
-      "category": "models",
-      "importance": 92,
-      "summary": "نقلت GS Caltex وGS Neotek نماذجهما الحالية للتعلم الآلي إلى قالب قياسي واحد وأنبوب Jenkins واحد، وأنشأتا وكيلًا على Claude Code وAmazo",
-      "summaryOriginal": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-17T18:31:34+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-21T18:59:05.393715+00:00",
-  "lastFastCheckAt": "2026-12-21T21:17:20.910775+00:00"
+  "lastFastCheckAt": "2026-12-21T21:22:08.761607+00:00"
 }
