@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-21T17:08:11.772329+00:00",
-  "checkedAt": "2026-12-21T17:08:11.772329+00:00",
-  "newestPublishedAt": "2026-12-21T14:00:00+00:00",
+  "updatedAt": "2026-12-21T17:13:36.937905+00:00",
+  "checkedAt": "2026-12-21T17:13:36.937905+00:00",
+  "newestPublishedAt": "2026-12-21T17:08:49+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "370f7043f0f885814e31",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "مستجد جديد من Hugging Face",
+      "titleOriginal": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "dateLabel": "21 ديسمبر 2026",
+      "dateISO": "2026-12-21",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-21T17:08:49+00:00"
+    },
     {
       "id": "f54fd2516e5950b9cdd7",
       "company": "OpenAI",
@@ -715,30 +741,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Cohere Introducing North Code | Cohere"
-    },
-    {
-      "id": "0ef0630799ce0d9088b1",
-      "company": "Mistral AI",
-      "logoText": "MI",
-      "type": "إطلاق أو تحديث",
-      "title": "ميسترال 5. نانو وفلاش",
-      "titleOriginal": "Mistral 5. Nano and Flash",
-      "dateLabel": "17 ديسمبر 2026",
-      "dateISO": "2026-12-17",
-      "category": "models",
-      "importance": 92,
-      "summary": "أقوى منصة ذكاء اصطناعي للشركات. تخصيص مساعدي الذكاء الاصطناعي والوكلاء المستقلين والذكاء الاصطناعي متعدد الوسائط وضبطها بدقة ونشرها باستخدام نماذج مفتوحة.",
-      "summaryOriginal": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://mistral.ai/news/mistral-5/",
-      "sourceLabel": "Mistral News",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Mistral AI Mistral 5. Nano and Flash"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-21T08:56:57.539956+00:00",
-  "lastFastCheckAt": "2026-12-21T17:08:11.772329+00:00"
+  "lastFastCheckAt": "2026-12-21T17:13:36.937905+00:00"
 }
