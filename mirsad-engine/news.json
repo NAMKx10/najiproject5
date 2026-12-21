@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-21T19:00:13.521045+00:00",
-  "checkedAt": "2026-12-21T19:00:13.521045+00:00",
-  "newestPublishedAt": "2026-12-21T18:57:41+00:00",
+  "updatedAt": "2026-12-21T19:05:18.918410+00:00",
+  "checkedAt": "2026-12-21T19:05:18.918410+00:00",
+  "newestPublishedAt": "2026-12-21T19:01:49+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,58 @@
     }
   ],
   "items": [
+    {
+      "id": "97d6da10a53ede80b64a",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "نقدم لكم EFAv5: ما يقرب من عقد من الهندسة على AWS Nitro",
+      "titleOriginal": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "dateLabel": "21 ديسمبر 2026",
+      "dateISO": "2026-12-21",
+      "category": "models",
+      "importance": 92,
+      "summary": "EFAv5 هو الجيل الخامس من AWS Elastic Fabric Adapter، وهو مبني على نظام AWS Nitro ومتاح على Amazon EC2 P7n UltraServers جنبًا إلى جنب مع Trn3SR وTrn4 وC",
+      "summaryOriginal": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-21T19:01:49+00:00"
+    },
+    {
+      "id": "eb23e26a36f2ad222e14",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "أعمال وشراكات",
+      "title": "ترميز قواعد ربط المستندات التي اكتشفها الذكاء الاصطناعي باستخدام Amazon Bedrock وAmazon Redshift",
+      "titleOriginal": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+      "dateLabel": "21 ديسمبر 2026",
+      "dateISO": "2026-12-21",
+      "category": "business",
+      "importance": 82,
+      "summary": "للدفاع عن كل معاملة مالية أثناء التدقيق، يجب على الشركات ربط المستندات التي لا تشترك في مُعرِّف مشترك. يعرض هذا المنشور نمطًا يستخدم الذكاء الاصطناعي التوليدي أو",
+      "summaryOriginal": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document bundles, then runs them as deterministic SQL in Amazon Redshift, keeping each linkage decision traceable and cheap to repeat at scale.",
+      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-21T19:00:09+00:00"
+    },
     {
       "id": "eb97d79601480154c27d",
       "company": "Amazon",
@@ -684,51 +736,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon How operations teams use AWS Quick to achieve operational excellence"
-    },
-    {
-      "id": "46270aa3d7a356ac9b72",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "إطلاق أو تحديث",
-      "title": "Granite Switch 4.1.2: تعزيز النماذج الرائدة باستخدام Granite Switch",
-      "titleOriginal": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "dateLabel": "17 ديسمبر 2026",
-      "dateISO": "2026-12-17",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
-    },
-    {
-      "id": "17ff82eab5b698cdfceb",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "إطلاق أو تحديث",
-      "title": "مستجد جديد من NVIDIA",
-      "titleOriginal": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "dateLabel": "17 ديسمبر 2026",
-      "dateISO": "2026-12-17",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت NVIDIA عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-21T18:59:05.393715+00:00",
-  "lastFastCheckAt": "2026-12-21T19:00:13.521045+00:00"
+  "lastFastCheckAt": "2026-12-21T19:05:18.918410+00:00"
 }
