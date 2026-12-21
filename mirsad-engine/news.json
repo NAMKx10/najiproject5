@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-21T19:46:00.654425+00:00",
-  "checkedAt": "2026-12-21T19:46:00.654425+00:00",
-  "newestPublishedAt": "2026-12-21T19:01:49+00:00",
+  "updatedAt": "2026-12-21T19:50:45.854574+00:00",
+  "checkedAt": "2026-12-21T19:50:45.854574+00:00",
+  "newestPublishedAt": "2026-12-21T19:48:44+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "4931d9d3757307805cca",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "ترحيل ETL القديم باستخدام SnapLogic وAmazon Bedrock AgentCore",
+      "titleOriginal": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "dateLabel": "21 ديسمبر 2026",
+      "dateISO": "2026-12-21",
+      "category": "tools",
+      "importance": 78,
+      "summary": "طورت SnapLogic أداة SLIM (SnapLogic Intelligent Modernizer)، وهي أداة استخراج وتحويل وتحميل (ETL) مدعومة بالذكاء الاصطناعي وأداة ترحيل الأنظمة القديمة على Amazon Bedrock AgentCore التي تعمل على أتمتة عملية الترحيل الكاملة المكونة من خمس مراحل",
+      "summaryOriginal": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its own agent infrastructure.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-21T19:48:44+00:00"
+    },
     {
       "id": "97d6da10a53ede80b64a",
       "company": "Amazon",
@@ -735,35 +761,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-17T17:52:43+00:00"
-    },
-    {
-      "id": "98cdb0248880b96c9434",
-      "company": "NVIDIA",
-      "logoText": "NV",
-      "type": "إطلاق أو تحديث",
-      "title": "إلى الأومنيفيرس: كيف يحول المطورون الأفكار إلى محاكاة باستخدام وكلاء الذكاء الاصطناعي المتقدمين",
-      "titleOriginal": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "dateLabel": "17 ديسمبر 2026",
-      "dateISO": "2026-12-17",
-      "category": "models",
-      "importance": 92,
-      "summary": "يعني تحويل فكرة المحاكاة إلى تطبيق عملي تجميع الأصول، وربط الفيزياء والعرض، والتحقق من أن المشهد يتصرف على النحو المنشود. المطور",
-      "summaryOriginal": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
-      "sourceLabel": "NVIDIA Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "NVIDIA Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-17T17:00:35+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-21T18:59:05.393715+00:00",
-  "lastFastCheckAt": "2026-12-21T19:46:00.654425+00:00"
+  "lastFastCheckAt": "2026-12-21T19:50:45.854574+00:00"
 }
