@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-21T20:56:55.067859+00:00",
-  "checkedAt": "2026-12-21T20:56:55.067859+00:00",
+  "updatedAt": "2026-12-21T21:02:18.287778+00:00",
+  "checkedAt": "2026-12-21T21:02:18.287778+00:00",
   "newestPublishedAt": "2026-12-21T19:58:28+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -386,6 +386,32 @@
       "searchAliases": "Anthropic Policy"
     },
     {
+      "id": "ea588821d3d5b4b7f9f2",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "مستجد جديد من OpenAI",
+      "titleOriginal": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "dateLabel": "21 ديسمبر 2026",
+      "dateISO": "2026-12-21",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت OpenAI عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-21T00:00:00+00:00"
+    },
+    {
       "id": "8ad02869f033f171eaf3",
       "company": "Amazon",
       "logoText": "AWS",
@@ -735,35 +761,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-17T18:31:34+00:00"
-    },
-    {
-      "id": "d94692ce2cc0a28db163",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "مستجد تقني",
-      "title": "كيف تستخدم فرق العمليات AWS Quick لتحقيق التميز التشغيلي",
-      "titleOriginal": "How operations teams use AWS Quick to achieve operational excellence",
-      "dateLabel": "17 ديسمبر 2026",
-      "dateISO": "2026-12-17",
-      "category": "tools",
-      "importance": 78,
-      "summary": "تدير فرق العمليات البيانات عبر أنظمة غير متصلة، لذلك تستغرق الإجابة على الأسئلة البسيطة من الإدارة أيامًا. تعرّف على الكيفية التي تساعد بها AWS Quick فرق العمليات على تحقيق التشغيل",
-      "summaryOriginal": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer. Learn how AWS Quick helps operations teams achieve operational excellence by automating cross-system workflows, delivering scheduled reports, and answering questions from your team's collective knowledge in natural language.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon How operations teams use AWS Quick to achieve operational excellence",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-17T18:12:48+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-21T18:59:05.393715+00:00",
-  "lastFastCheckAt": "2026-12-21T20:56:55.067859+00:00"
+  "lastFastCheckAt": "2026-12-21T21:02:18.287778+00:00"
 }
