@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-21T19:20:35.776122+00:00",
-  "checkedAt": "2026-12-21T19:20:35.776122+00:00",
+  "updatedAt": "2026-12-21T19:25:30.210452+00:00",
+  "checkedAt": "2026-12-21T19:25:30.210452+00:00",
   "newestPublishedAt": "2026-12-21T19:01:49+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -607,6 +607,32 @@
       "searchAliases": "Anthropic Safeguards"
     },
     {
+      "id": "b222abf904dfac44625f",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "إنشاء لوحات المعلومات وتحسينها من خلال المحادثة في AWS Quick",
+      "titleOriginal": "Build and refine dashboards through conversation in AWS Quick",
+      "dateLabel": "17 ديسمبر 2026",
+      "dateISO": "2026-12-17",
+      "category": "tools",
+      "importance": 78,
+      "summary": "يتيح AWS Quick الآن للمؤلفين إنشاء تحليل كامل متعدد الأوراق وتنقيحه من خلال المحادثة، ثم نشره كلوحة معلومات. تتبع هذه المقالة مراجعة فئة واحدة من",
+      "summaryOriginal": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks that stay with you as the author.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Build and refine dashboards through conversation in AWS Quick",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-17T21:02:54+00:00"
+    },
+    {
       "id": "0ed3275ac1ff54c1eb1e",
       "company": "Hugging Face",
       "logoText": "HF",
@@ -735,35 +761,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-17T17:00:35+00:00"
-    },
-    {
-      "id": "20ae3e8b131698d13ee8",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "أين يتم تقسيم النماذج الكبيرة عبر عقد وحدات معالجة الرسومات، الجزء 2: الاستدلال",
-      "titleOriginal": "Where to split large models across GPU nodes, Part 2: Inference",
-      "dateLabel": "17 ديسمبر 2026",
-      "dateISO": "2026-12-17",
-      "category": "models",
-      "importance": 92,
-      "summary": "يؤدي تقديم نموذج كبير عبر عقد وحدات معالجة الرسومات (GPU) إلى تعريض الشبكة لكل رمز. يحول هذا المنشور الثاني من منشورين سير العمل في الجزء الأول إلى الاستدلال على Amazon EKS وSageMaker Hyp",
-      "summaryOriginal": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it doesn't, go wide on experts with DeepEP on EFA, disaggregate prefill and decode, and keep each replica close.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Where to split large models across GPU nodes, Part 2: Inference",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-17T16:07:06+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-21T18:59:05.393715+00:00",
-  "lastFastCheckAt": "2026-12-21T19:20:35.776122+00:00"
+  "lastFastCheckAt": "2026-12-21T19:25:30.210452+00:00"
 }
