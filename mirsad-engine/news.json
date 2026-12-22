@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-22T01:15:17.883697+00:00",
-  "checkedAt": "2026-12-22T01:15:17.883697+00:00",
+  "updatedAt": "2026-12-22T01:20:22.774762+00:00",
+  "checkedAt": "2026-12-22T01:20:22.774762+00:00",
   "newestPublishedAt": "2026-12-21T21:20:55+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -438,6 +438,32 @@
       "publishedAt": "2026-12-21T00:00:00+00:00"
     },
     {
+      "id": "4364dc8c1b6567d224c9",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "تحصل Hebbia على الإجابة الصحيحة في 40% خطوات أقل مع GPT-6.3",
+      "titleOriginal": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "dateLabel": "21 ديسمبر 2026",
+      "dateISO": "2026-12-21",
+      "category": "models",
+      "importance": 92,
+      "summary": "بفضل GPT-6.3 Astra، تساعد Hebbia فرق الصفقات على قضاء وقت أقل في تجميع الأرقام والمزيد من الوقت في تقييم ما تعنيه.",
+      "summaryOriginal": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-21T00:00:00+00:00"
+    },
+    {
       "id": "8ad02869f033f171eaf3",
       "company": "Amazon",
       "logoText": "AWS",
@@ -735,35 +761,9 @@
         "github-fast"
       ],
       "publishedAt": "2026-12-17T21:02:54+00:00"
-    },
-    {
-      "id": "0ed3275ac1ff54c1eb1e",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "مستجد جديد من Hugging Face",
-      "titleOriginal": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "dateLabel": "17 ديسمبر 2026",
-      "dateISO": "2026-12-17",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-17T19:24:18+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-21T18:59:05.393715+00:00",
-  "lastFastCheckAt": "2026-12-22T01:15:17.883697+00:00"
+  "lastFastCheckAt": "2026-12-22T01:20:22.774762+00:00"
 }
