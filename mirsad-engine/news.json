@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-22T14:46:49.343987+00:00",
-  "checkedAt": "2026-12-22T14:46:49.343987+00:00",
-  "newestPublishedAt": "2026-12-21T21:20:55+00:00",
+  "updatedAt": "2026-12-22T14:51:50.554704+00:00",
+  "checkedAt": "2026-12-22T14:51:50.554704+00:00",
+  "newestPublishedAt": "2026-12-22T00:00:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "550cfc4fd625e4f01161",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "مستجد تقني",
+      "title": "افتتاح مكتب OpenAI في كندا",
+      "titleOriginal": "Opening an OpenAI Office in Canada",
+      "dateLabel": "22 ديسمبر 2026",
+      "dateISO": "2026-12-22",
+      "category": "tools",
+      "importance": 78,
+      "summary": "تفتتح OpenAI مكتبًا في تورنتو وتوظف محليًا. تعرّف على كيفية استخدام الشركات الكندية للذكاء الاصطناعي لإدارة المخزون ومراجعة المستندات المالية.",
+      "summaryOriginal": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Opening an OpenAI Office in Canada",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-22T00:00:00+00:00"
+    },
     {
       "id": "3a87610e245b7e72a3ef",
       "company": "Amazon",
@@ -700,35 +726,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Anthropic Safeguards"
-    },
-    {
-      "id": "0ed3275ac1ff54c1eb1e",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "إضافة التقسيم والإشارة الخالية من النص إلى vLLM لـ Molmo 3",
-      "titleOriginal": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "dateLabel": "17 ديسمبر 2026",
-      "dateISO": "2026-12-17",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-17T19:24:18+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-22T07:58:41.792834+00:00",
-  "lastFastCheckAt": "2026-12-22T14:46:49.343987+00:00"
+  "lastFastCheckAt": "2026-12-22T14:51:50.554704+00:00"
 }
