@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-22T23:13:09.317412+00:00",
-  "checkedAt": "2026-12-22T23:13:09.317412+00:00",
+  "updatedAt": "2026-12-22T23:17:26.742239+00:00",
+  "checkedAt": "2026-12-22T23:17:26.742239+00:00",
   "newestPublishedAt": "2026-12-22T23:03:22+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -717,33 +717,33 @@
       "searchAliases": "Anthropic Piloting a speed limit on AI self-improvement"
     },
     {
-      "id": "0e960209e0245836769a",
+      "id": "2e3fd1f75ab663a3c3d3",
       "company": "OpenAI",
       "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "كيف أنشأنا واجهة المستخدم الذكية في ChatGPT",
-      "titleOriginal": "How we built Intelligent UI in ChatGPT",
+      "type": "بحث",
+      "title": "البقاء على اطلاع: قياس الإشراف البشري على أبحاث الذكاء الاصطناعي التي يتوسط فيها الوكيل",
+      "titleOriginal": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "dateLabel": "18 ديسمبر 2026",
       "dateISO": "2026-12-18",
-      "category": "models",
-      "importance": 92,
-      "summary": "تعرّف على كيفية إنشاء OpenAI لواجهة مستخدم ذكية في ChatGPT باستخدام تنسيق استجابة جديد ومُجمّع من جانب الخادم ووقت تشغيل العميل ومُحوّلات العرض الأصلية للمنصة.",
-      "summaryOriginal": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/how-we-built-intelligent-ui",
+      "category": "research",
+      "importance": 86,
+      "summary": "تقيس OpenAI الرقابة البشرية في أبحاث الذكاء الاصطناعي، وتتبع القرارات التي يتخذها كوديكس عند تصميم التجارب وعدد المرات التي يستطيع فيها الباحثون تحديدها.",
+      "summaryOriginal": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/human-oversight-of-ai-research",
       "sourceLabel": "OpenAI",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI How we built Intelligent UI in ChatGPT",
+      "searchAliases": "OpenAI Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "collector": "github-fast",
       "collectors": [
         "github-fast"
       ],
-      "publishedAt": "2026-12-18T08:00:00+00:00"
+      "publishedAt": "2026-12-18T11:30:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-22T21:29:04.725411+00:00",
-  "lastFastCheckAt": "2026-12-22T23:13:09.317412+00:00"
+  "lastFastCheckAt": "2026-12-22T23:17:26.742239+00:00"
 }
