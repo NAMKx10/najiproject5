@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-22T19:36:53.172844+00:00",
-  "checkedAt": "2026-12-22T19:36:53.172844+00:00",
+  "updatedAt": "2026-12-22T19:41:43.375467+00:00",
+  "checkedAt": "2026-12-22T19:41:43.375467+00:00",
   "newestPublishedAt": "2026-12-22T22:29:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "304fc8f961c454cf6ac0",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "بحث",
+      "title": "بناء سير عمل قائم على الوكلاء للفرق القانونية الداخلية باستخدام AWS Quick وHarvey",
+      "titleOriginal": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "dateLabel": "22 ديسمبر 2026",
+      "dateISO": "2026-12-22",
+      "category": "research",
+      "importance": 86,
+      "summary": "تعرّف على كيفية استخدام الفرق القانونية الداخلية لموصل Harvey Legal AI في AWS Quick للحصول على إجابات مستشهد بها من Harvey Vaults ومصادر المعرفة البحثية، والجمع بينها",
+      "summaryOriginal": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then save the process as a reusable Skill.",
+      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-22T19:38:45+00:00"
+    },
     {
       "id": "135b4e4e2b37e1b44339",
       "company": "OpenAI",
@@ -715,30 +741,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI How we built Intelligent UI in ChatGPT"
-    },
-    {
-      "id": "2773d60c83283b0db4cf",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "نقدم لكم GPT-Live-1.2 مع فيديو ثنائي الاتجاه الكامل",
-      "titleOriginal": "Introducing GPT-Live-1.2 with full-duplex video",
-      "dateLabel": "18 ديسمبر 2026",
-      "dateISO": "2026-12-18",
-      "category": "models",
-      "importance": 92,
-      "summary": "يجلب GPT-Live-1.2 الفيديو ثنائي الاتجاه الكامل إلى ChatGPT وواجهة برمجة تطبيقات OpenAI. يمكنه رؤية ما تشاركه أثناء الاستماع إليك والرد عليك في الوقت الفعلي.",
-      "summaryOriginal": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/introducing-gpt-live-1-2",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Introducing GPT-Live-1.2 with full-duplex video"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-22T15:53:56.157214+00:00",
-  "lastFastCheckAt": "2026-12-22T19:36:53.172844+00:00"
+  "lastFastCheckAt": "2026-12-22T19:41:43.375467+00:00"
 }
