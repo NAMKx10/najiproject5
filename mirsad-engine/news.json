@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-22T22:41:57.495558+00:00",
-  "checkedAt": "2026-12-22T22:41:57.495558+00:00",
-  "newestPublishedAt": "2026-12-22T22:29:00+00:00",
+  "updatedAt": "2026-12-22T22:47:18.964091+00:00",
+  "checkedAt": "2026-12-22T22:47:18.964091+00:00",
+  "newestPublishedAt": "2026-12-22T22:45:37+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "df323c7f47a64fa67d98",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "مستجد جديد من Amazon",
+      "titleOriginal": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "dateLabel": "22 ديسمبر 2026",
+      "dateISO": "2026-12-22",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-22T22:45:37+00:00"
+    },
     {
       "id": "5911494a87acd46a4e0b",
       "company": "Amazon",
@@ -705,30 +731,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI How we built Intelligent UI in ChatGPT"
-    },
-    {
-      "id": "84d9fc047d6df470c549",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "أفضل محولات Qwen4 Harness: محول LoRA واحد للترميز الفعال القائم على الوكلاء على كل مستوى من مستويات الاستدلال",
-      "titleOriginal": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "dateLabel": "18 ديسمبر 2026",
-      "dateISO": "2026-12-18",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-22T21:29:04.725411+00:00",
-  "lastFastCheckAt": "2026-12-22T22:41:57.495558+00:00"
+  "lastFastCheckAt": "2026-12-22T22:47:18.964091+00:00"
 }
