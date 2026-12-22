@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-22T23:22:49.708439+00:00",
-  "checkedAt": "2026-12-22T23:22:49.708439+00:00",
-  "newestPublishedAt": "2026-12-22T23:03:22+00:00",
+  "updatedAt": "2026-12-22T23:27:33.725884+00:00",
+  "checkedAt": "2026-12-22T23:27:33.725884+00:00",
+  "newestPublishedAt": "2026-12-22T23:26:22+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "ecf46cc4782c83369465",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "تغلق Zuora حلقة تحسين الوكيل: تحويل تتبع الإنتاج للتعلم المعزز للوكيل باستخدام Amazon Bedrock AgentCore وAmazon SageMaker AI",
+      "titleOriginal": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "dateLabel": "22 ديسمبر 2026",
+      "dateISO": "2026-12-22",
+      "category": "models",
+      "importance": 92,
+      "summary": "نقلت Zuora وكيلها المناوب لفرز الحوادث من Claude Sonnet 4.5 إلى نموذج Qwen3.6-27B مفتوح الوزن باستخدام آثار الإنتاج فقط. مع تحسين Amazon Bedrock AgentCore",
+      "summaryOriginal": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-22T23:26:22+00:00"
+    },
     {
       "id": "bb6555300b91556b3d52",
       "company": "Amazon",
@@ -715,35 +741,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Anthropic Piloting a speed limit on AI self-improvement"
-    },
-    {
-      "id": "2e3fd1f75ab663a3c3d3",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "بحث",
-      "title": "البقاء على اطلاع: قياس الإشراف البشري على أبحاث الذكاء الاصطناعي التي يتوسط فيها الوكيل",
-      "titleOriginal": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "dateLabel": "18 ديسمبر 2026",
-      "dateISO": "2026-12-18",
-      "category": "research",
-      "importance": 86,
-      "summary": "تقيس OpenAI الرقابة البشرية في أبحاث الذكاء الاصطناعي، وتتبع القرارات التي يتخذها كوديكس عند تصميم التجارب وعدد المرات التي يستطيع فيها الباحثون تحديدها.",
-      "summaryOriginal": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/human-oversight-of-ai-research",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-18T11:30:00+00:00"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-22T21:29:04.725411+00:00",
-  "lastFastCheckAt": "2026-12-22T23:22:49.708439+00:00"
+  "lastFastCheckAt": "2026-12-22T23:27:33.725884+00:00"
 }
