@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-22T19:10:51.122483+00:00",
-  "checkedAt": "2026-12-22T19:10:51.122483+00:00",
+  "updatedAt": "2026-12-22T19:15:52.327778+00:00",
+  "checkedAt": "2026-12-22T19:15:52.327778+00:00",
   "newestPublishedAt": "2026-12-22T22:29:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "135b4e4e2b37e1b44339",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "أصبح ChatGPT الجديد للخدمات المالية أكثر ذكاءً مع GPT-6.3 Astra",
+      "titleOriginal": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "dateLabel": "22 ديسمبر 2026",
+      "dateISO": "2026-12-22",
+      "category": "models",
+      "importance": 92,
+      "summary": "استكشف ChatGPT الجديد للخدمات المالية مع GPT-6.3 Astra: استدلال مالي أقوى، وبحث مالي محسن، وأدوات فحص الشركات، وتحليلات مالية موسعة",
+      "summaryOriginal": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/index/chatgpt-financial-services-updates",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-22T19:00:00+00:00"
+    },
     {
       "id": "b719ab31517e834c7f1e",
       "company": "Amazon",
@@ -705,30 +731,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI How a small wealth firm puts ChatGPT, Codex, and dots to work"
-    },
-    {
-      "id": "84d9fc047d6df470c549",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "أفضل محولات Qwen4 Harness: محول LoRA واحد للترميز الفعال القائم على الوكلاء على كل مستوى من مستويات الاستدلال",
-      "titleOriginal": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "dateLabel": "18 ديسمبر 2026",
-      "dateISO": "2026-12-18",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-22T15:53:56.157214+00:00",
-  "lastFastCheckAt": "2026-12-22T19:10:51.122483+00:00"
+  "lastFastCheckAt": "2026-12-22T19:15:52.327778+00:00"
 }
