@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-22T23:02:19.978831+00:00",
-  "checkedAt": "2026-12-22T23:02:19.978831+00:00",
-  "newestPublishedAt": "2026-12-22T22:45:37+00:00",
+  "updatedAt": "2026-12-22T23:07:21.643794+00:00",
+  "checkedAt": "2026-12-22T23:07:21.643794+00:00",
+  "newestPublishedAt": "2026-12-22T23:03:22+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "bb6555300b91556b3d52",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "أعمال وشراكات",
+      "title": "من الكلمات المفتاحية إلى النية: كيف أنشأت Nice One بحثًا عن المنتجات باللغة العربية مدعومًا بالذكاء الاصطناعي على Amazon Bedrock",
+      "titleOriginal": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "dateLabel": "22 ديسمبر 2026",
+      "dateISO": "2026-12-22",
+      "category": "business",
+      "importance": 82,
+      "summary": "استبدلت Nice One، وهي منصة رائدة للتجارة الإلكترونية في مجال التجميل والعناية الشخصية في المملكة العربية السعودية، البحث عن الكلمات الرئيسية بالبحث الدلالي المدعوم بالذكاء الاصطناعي على Amazon Bedrock وAmazon Open",
+      "summaryOriginal": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
+      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-22T23:03:22+00:00"
+    },
     {
       "id": "df323c7f47a64fa67d98",
       "company": "Amazon",
@@ -710,30 +736,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Staying in the loop: Measuring human oversight of agent-mediated AI research"
-    },
-    {
-      "id": "0e960209e0245836769a",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "كيف أنشأنا واجهة المستخدم الذكية في ChatGPT",
-      "titleOriginal": "How we built Intelligent UI in ChatGPT",
-      "dateLabel": "18 ديسمبر 2026",
-      "dateISO": "2026-12-18",
-      "category": "models",
-      "importance": 92,
-      "summary": "تعرّف على كيفية إنشاء OpenAI لواجهة مستخدم ذكية في ChatGPT باستخدام تنسيق استجابة جديد ومُجمّع من جانب الخادم ووقت تشغيل العميل ومُحوّلات العرض الأصلية للمنصة.",
-      "summaryOriginal": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/how-we-built-intelligent-ui",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI How we built Intelligent UI in ChatGPT"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-22T21:29:04.725411+00:00",
-  "lastFastCheckAt": "2026-12-22T23:02:19.978831+00:00"
+  "lastFastCheckAt": "2026-12-22T23:07:21.643794+00:00"
 }
