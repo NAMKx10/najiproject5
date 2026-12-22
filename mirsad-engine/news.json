@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-22T16:48:49.103069+00:00",
-  "checkedAt": "2026-12-22T16:48:49.103069+00:00",
+  "updatedAt": "2026-12-22T16:53:58.998771+00:00",
+  "checkedAt": "2026-12-22T16:53:58.998771+00:00",
   "newestPublishedAt": "2026-12-22T22:29:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "b719ab31517e834c7f1e",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "تقديم مهارة نقل الأدوات التقييمية إلى AgentCore: النقل التلقائي للأدوات التقييمية المخصصة إلى Amazon Bedrock AgentCore",
+      "titleOriginal": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+      "dateLabel": "22 ديسمبر 2026",
+      "dateISO": "2026-12-22",
+      "category": "models",
+      "importance": 92,
+      "summary": "تقوم مهارة migrating-evaluators-to-agentcore في Agent Toolkit for AWS بترحيل أدوات التقييم المخصصة الحالية الخاصة بك إلى تقييمات Amazon Bedrock AgentCore. يقوم بتعيين كل تقييم",
+      "summaryOriginal": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-22T16:48:34+00:00"
+    },
     {
       "id": "d44dd762b71b1e7c59d1",
       "company": "Cohere",
@@ -700,30 +726,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
-    },
-    {
-      "id": "13723cdec124a22b5e23",
-      "company": "Anthropic",
-      "logoText": "A",
-      "type": "إطلاق أو تحديث",
-      "title": "مستجد جديد من Anthropic",
-      "titleOriginal": "Expanding our safeguards on AI research",
-      "dateLabel": "18 ديسمبر 2026",
-      "dateISO": "2026-12-18",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Anthropic عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "sourceLabel": "Anthropic Newsroom",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Anthropic Expanding our safeguards on AI research"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-22T15:53:56.157214+00:00",
-  "lastFastCheckAt": "2026-12-22T16:48:49.103069+00:00"
+  "lastFastCheckAt": "2026-12-22T16:53:58.998771+00:00"
 }
