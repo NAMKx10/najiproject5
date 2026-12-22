@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-22T19:41:43.375467+00:00",
-  "checkedAt": "2026-12-22T19:41:43.375467+00:00",
+  "updatedAt": "2026-12-22T19:46:46.224143+00:00",
+  "checkedAt": "2026-12-22T19:46:46.224143+00:00",
   "newestPublishedAt": "2026-12-22T22:29:00+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "e0265e56b69fc650e82e",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "أعمال وشراكات",
+      "title": "كيف قامت SAP بتدريب Amazon Nova بعد التدريب الأولي لـ ABAP والتعليمات البرمجية الخاصة بالمؤسسة باستخدام Amazon Nova Forge",
+      "titleOriginal": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "dateLabel": "22 ديسمبر 2026",
+      "dateISO": "2026-12-22",
+      "category": "business",
+      "importance": 82,
+      "summary": "تعمل النماذج اللغوية الكبيرة (LLMs) الخاصة بالبرمجة بشكل جيد مع اللغات الشائعة في البيانات العامة وبشكل سيئ مع اللغات غير الشائعة. يتناول هذا المنشور مشاركة مشتركة بين AWS وSAP التي أجرت تدريبًا لاحقًا على Amazon Nova 2 Lite",
+      "summaryOriginal": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-based evaluation on a live SAP system.",
+      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-22T19:42:53+00:00"
+    },
     {
       "id": "304fc8f961c454cf6ac0",
       "company": "Amazon",
@@ -720,30 +746,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Staying in the loop: Measuring human oversight of agent-mediated AI research"
-    },
-    {
-      "id": "0e960209e0245836769a",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "كيف أنشأنا واجهة المستخدم الذكية في ChatGPT",
-      "titleOriginal": "How we built Intelligent UI in ChatGPT",
-      "dateLabel": "18 ديسمبر 2026",
-      "dateISO": "2026-12-18",
-      "category": "models",
-      "importance": 92,
-      "summary": "تعرّف على كيفية إنشاء OpenAI لواجهة مستخدم ذكية في ChatGPT باستخدام تنسيق استجابة جديد ومُجمّع من جانب الخادم ووقت تشغيل العميل ومُحوّلات العرض الأصلية للمنصة.",
-      "summaryOriginal": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/how-we-built-intelligent-ui",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI How we built Intelligent UI in ChatGPT"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-22T15:53:56.157214+00:00",
-  "lastFastCheckAt": "2026-12-22T19:41:43.375467+00:00"
+  "lastFastCheckAt": "2026-12-22T19:46:46.224143+00:00"
 }
