@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-23T16:21:17.745423+00:00",
-  "checkedAt": "2026-12-23T16:21:17.745423+00:00",
-  "newestPublishedAt": "2026-12-23T11:00:00+00:00",
+  "updatedAt": "2026-12-23T16:26:16.790289+00:00",
+  "checkedAt": "2026-12-23T16:26:16.790289+00:00",
+  "newestPublishedAt": "2026-12-23T16:21:50+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "06427f903204bf924026",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "اجعل لوحات معلوماتك مركزية في AWS Quick من خلال ترحيل ذكاء الأعمال (BI) القائم على العوامل",
+      "titleOriginal": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "dateLabel": "23 ديسمبر 2026",
+      "dateISO": "2026-12-23",
+      "category": "tools",
+      "importance": 78,
+      "summary": "تعيد ميزة ترحيل ذكاء الأعمال في AWS Quick إنشاء لوحة معلومات Tableau أو Power BI موجودة كتحليل AWS Quick Sight من محادثة واحدة في Quick chat. تحميل ملف أو صورة",
+      "summaryOriginal": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Centralize your dashboards in AWS Quick with agentic BI migration",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-23T16:21:50+00:00"
+    },
     {
       "id": "058f4cf0a9b5e5261f86",
       "company": "Cohere",
@@ -700,30 +726,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
-    },
-    {
-      "id": "13723cdec124a22b5e23",
-      "company": "Anthropic",
-      "logoText": "A",
-      "type": "إطلاق أو تحديث",
-      "title": "توسيع نطاق إجراءاتنا الوقائية في مجال أبحاث الذكاء الاصطناعي",
-      "titleOriginal": "Expanding our safeguards on AI research",
-      "dateLabel": "18 ديسمبر 2026",
-      "dateISO": "2026-12-18",
-      "category": "models",
-      "importance": 92,
-      "summary": "يشرح مسؤول التوسع المسؤول لدينا، سام ماكاندليش، سبب قيام أنثروبيك بحظر أبحاث التدريب المسبق على نموذج أوبوس التالي لدينا وإبطاء سرعة تحسن كلود في نماذج اللغة الكبيرة (LLM)",
-      "summaryOriginal": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "sourceLabel": "Anthropic Newsroom",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Anthropic Expanding our safeguards on AI research"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-23T15:48:09.231446+00:00",
-  "lastFastCheckAt": "2026-12-23T16:21:17.745423+00:00"
+  "lastFastCheckAt": "2026-12-23T16:26:16.790289+00:00"
 }
