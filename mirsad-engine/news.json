@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-23T07:51:43.337587+00:00",
-  "checkedAt": "2026-12-23T07:51:43.337587+00:00",
+  "updatedAt": "2026-12-23T07:54:44.913885+00:00",
+  "checkedAt": "2026-12-23T07:54:44.913885+00:00",
   "newestPublishedAt": "2026-12-22T23:26:22+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 7,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 4,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
@@ -124,7 +124,7 @@
       "dateISO": "2026-12-22",
       "category": "business",
       "importance": 82,
-      "summary": "استبدلت Nice One، وهي منصة رائدة للتجارة الإلكترونية في مجال التجميل والعناية الشخصية في المملكة العربية السعودية، البحث عن الكلمات الرئيسية بالبحث الدلالي المدعوم بالذكاء الاصطناعي على Amazon Bedrock وAmazon Open",
+      "summary": "استبدلت Nice One، وهي منصة رائدة للتجارة الإلكترونية في مجال التجميل والعناية الشخصية في المملكة العربية السعودية، البحث باستخدام الكلمات الرئيسية بالبحث الدلالي المدعوم بالذكاء الاصطناعي على Amazon Bedrock وAmazon Open",
       "summaryOriginal": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
       "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
       "source": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
@@ -145,7 +145,7 @@
       "dateISO": "2026-12-22",
       "category": "tools",
       "importance": 78,
-      "summary": "انشر وكيل تحويل النص إلى SQL ذاتي التصحيح على Amazon Bedrock باستخدام Strands Agents SDK. يقوم قالب AWS CloudFormation واحد بتوفير مخزن المتجهات، وذاكرة التخزين المؤقت الدلالية",
+      "summary": "انشر وكيل تحويل النص إلى SQL ذاتي التصحيح على Amazon Bedrock باستخدام Strands Agents SDK. يقوم قالب AWS CloudFormation واحد بتوفير مخزن المتجهات وذاكرة التخزين المؤقت الدلالية",
       "summaryOriginal": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
@@ -187,7 +187,7 @@
       "dateISO": "2026-12-22",
       "category": "policy",
       "importance": 88,
-      "summary": "تحول مهارة writing-agentcore-policy قواعد سياسة اللغة الطبيعية إلى سياسات Dogwood تم التحقق من صحتها لـ Amazon Bedrock AgentCore، داخل وكيل الترميز الخاص بك مباشرةً. هذا",
+      "summary": "تعمل مهارة writing-agentcore-policy على تحويل قواعد السياسة باللغة الطبيعية إلى سياسات Dogwood تم التحقق من صحتها لـ Amazon Bedrock AgentCore، داخل وكيل البرمجة الخاص بك مباشرةً. وهذا",
       "summaryOriginal": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get.",
       "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
@@ -271,7 +271,7 @@
       "dateISO": "2026-12-22",
       "category": "models",
       "importance": 92,
-      "summary": "تقوم مهارة migrating-evaluators-to-agentcore في Agent Toolkit for AWS بترحيل أدوات التقييم المخصصة الحالية لديك إلى تقييمات Amazon Bedrock AgentCore. وهي تقوم بتعيين كل أداة تقييم",
+      "summary": "تقوم مهارة migrating-evaluators-to-agentcore في Agent Toolkit for AWS بترحيل أدوات التقييم المخصصة الحالية الخاصة بك إلى تقييمات Amazon Bedrock AgentCore. يقوم بتعيين كل تقييم",
       "summaryOriginal": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
@@ -376,7 +376,7 @@
       "dateISO": "2026-12-21",
       "category": "models",
       "importance": 92,
-      "summary": "يتوفر الآن كل من Claude Opus 5.6 وClaude Sonnet 5.6 على Amazon Bedrock ومنصة Claude على AWS. تعرّف على ما هو جديد في كل نموذج، وكيف يعمل النموذجان معًا، وكيفية",
+      "summary": "يتوفر الآن كل من Claude Opus 5.6 وClaude Sonnet 5.6 على Amazon Bedrock ومنصة Claude على AWS. تعرّف على ما هو جديد في كل نموذج، وكيف يعمل النموذجان معًا، وكيف",
       "summaryOriginal": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
@@ -397,7 +397,7 @@
       "dateISO": "2026-12-21",
       "category": "tools",
       "importance": 78,
-      "summary": "طورت SnapLogic أداة SLIM (SnapLogic Intelligent Modernizer)، وهي أداة استخراج وتحويل وتحميل (ETL) مدعومة بالذكاء الاصطناعي وأداة ترحيل الأنظمة القديمة على Amazon Bedrock AgentCore التي تعمل على أتمتة عملية الترحيل الكاملة المكونة من خمس مراحل",
+      "summary": "طورت SnapLogic أداة SLIM (SnapLogic Intelligent Modernizer)، وهي أداة ETL تعمل بالذكاء الاصطناعي وأداة ترحيل الأنظمة القديمة على Amazon Bedrock AgentCore التي تعمل على أتمتة عملية الترحيل الكاملة المكونة من خمس مراحل",
       "summaryOriginal": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its own agent infrastructure.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
@@ -460,7 +460,7 @@
       "dateISO": "2026-12-21",
       "category": "models",
       "importance": 92,
-      "summary": "OpenAI Voyager هو برنامج جديد يتيح للشركات والباحثين الوصول إلى القفزات الكبرى التالية في قدرات الذكاء الاصطناعي لحل المشكلات القديمة وتحقيق ما كان مستحيلاً من قبل.",
+      "summary": "OpenAI Voyager هو برنامج جديد يمنح الشركات والباحثين إمكانية الوصول إلى القفزات الكبرى التالية في قدرات الذكاء الاصطناعي لحل المشكلات القديمة وتحقيق ما كان مستحيلاً من قبل.",
       "summaryOriginal": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://openai.com/index/voyager",
@@ -712,7 +712,7 @@
       "dateISO": "2026-12-18",
       "category": "models",
       "importance": 92,
-      "summary": "يشرح مسؤول التوسع المسؤول لدينا، سام ماكاندليش، سبب قيام أنثروبيك بحظر أبحاث التدريب المسبق على نموذجنا التالي Opus وإبطاء سرعة تحسن Claude في نماذج اللغة الكبيرة (LLM)",
+      "summary": "يشرح مسؤول التوسع المسؤول لدينا، سام ماكاندليش، سبب قيام أنثروبيك بحظر أبحاث التدريب المسبق على نموذج أوبوس التالي لدينا وإبطاء سرعة تحسن كلود في النماذج اللغوية الكبيرة",
       "summaryOriginal": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
@@ -724,6 +724,5 @@
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-23T01:46:31.481867+00:00",
-  "lastFastCheckAt": "2026-12-23T07:51:43.337587+00:00"
+  "lastDeepCheckAt": "2026-12-23T07:54:44.913885+00:00"
 }
