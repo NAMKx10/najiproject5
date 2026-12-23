@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-23T21:18:40.722966+00:00",
-  "checkedAt": "2026-12-23T21:18:40.722966+00:00",
+  "updatedAt": "2026-12-23T21:19:58.808102+00:00",
+  "checkedAt": "2026-12-23T21:19:58.808102+00:00",
   "newestPublishedAt": "2026-12-23T16:21:50+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 7,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 4,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
@@ -93,7 +93,7 @@
   ],
   "items": [
     {
-      "id": "06427f903204bf924026",
+      "id": "8775587a70ab10135ef5",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "مستجد تقني",
@@ -103,20 +103,15 @@
       "dateISO": "2026-12-23",
       "category": "tools",
       "importance": 78,
-      "summary": "تعيد ميزة ترحيل ذكاء الأعمال في AWS Quick إنشاء لوحة معلومات Tableau أو Power BI موجودة كتحليل AWS Quick Sight من محادثة واحدة في Quick chat. تحميل ملف أو صورة",
+      "summary": "تعيد ميزة ترحيل ذكاء الأعمال (BI) في AWS Quick إنشاء لوحة معلومات Tableau أو Power BI موجودة كتحليل AWS Quick Sight من محادثة واحدة في Quick chat. تحميل ملف أو صورة",
       "summaryOriginal": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
+      "source": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon Centralize your dashboards in AWS Quick with agentic BI migration",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-23T16:21:50+00:00"
+      "searchAliases": "Amazon Centralize your dashboards in AWS Quick with agentic BI migration"
     },
     {
       "id": "058f4cf0a9b5e5261f86",
@@ -158,12 +153,7 @@
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI Animating worlds",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-23T00:00:00+00:00"
+      "searchAliases": "OpenAI Animating worlds"
     },
     {
       "id": "23726b4e6f41cc1db23e",
@@ -218,7 +208,7 @@
       "dateISO": "2026-12-22",
       "category": "tools",
       "importance": 78,
-      "summary": "انشر وكيل تحويل النص إلى SQL ذاتي التصحيح على Amazon Bedrock باستخدام Strands Agents SDK. يقوم قالب AWS CloudFormation واحد بتوفير مخزن المتجهات، وذاكرة التخزين المؤقت الدلالية",
+      "summary": "انشر وكيل تحويل النص إلى SQL ذاتي التصحيح على Amazon Bedrock باستخدام مجموعة أدوات تطوير البرامج (SDK) الخاصة بوكلاء Strands. يقوم قالب AWS CloudFormation واحد بتوفير مخزن المتجهات وذاكرة التخزين المؤقت الدلالية",
       "summaryOriginal": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
@@ -260,7 +250,7 @@
       "dateISO": "2026-12-22",
       "category": "business",
       "importance": 82,
-      "summary": "تعمل نماذج اللغة الكبيرة (LLMs) الخاصة بالبرمجة بشكل جيد مع اللغات الشائعة في البيانات العامة وبشكل سيئ مع اللغات غير الشائعة. يتناول هذا المنشور مشاركة مشتركة بين AWS وSAP أجرت تدريبًا لاحقًا على Amazon Nova 2 Lite",
+      "summary": "تعمل النماذج اللغوية الكبيرة (LLMs) الخاصة بالترميز بشكل جيد مع اللغات الشائعة في البيانات العامة وبشكل سيئ مع اللغات غير الشائعة. يتناول هذا المنشور مشاركة مشتركة بين AWS وSAP قامت بإجراء تدريب لاحق لـ Amazon Nova 2 Lite",
       "summaryOriginal": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-based evaluation on a live SAP system.",
       "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
       "source": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
@@ -323,7 +313,7 @@
       "dateISO": "2026-12-22",
       "category": "models",
       "importance": 92,
-      "summary": "تقوم مهارة migrating-evaluators-to-agentcore في Agent Toolkit for AWS بترحيل أدوات التقييم المخصصة الحالية الخاصة بك إلى تقييمات Amazon Bedrock AgentCore. وهي تقوم بتعيين كل أداة تقييم",
+      "summary": "تقوم مهارة migrating-evaluators-to-agentcore في Agent Toolkit for AWS بترحيل أدوات التقييم المخصصة الحالية الخاصة بك إلى تقييمات Amazon Bedrock AgentCore. يقوم بتعيين كل تقييم",
       "summaryOriginal": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
@@ -407,7 +397,7 @@
       "dateISO": "2026-12-21",
       "category": "tools",
       "importance": 78,
-      "summary": "قم بمواءمة مقيّم نموذج اللغة الكبير (LLM) كقاضٍ مع تقييمات الخبراء البشريين باستخدام إنشاء مجموعة البيانات في Amazon Bedrock AgentCore. إنشاء مجموعة معايرة من الجلسات المخزنة، والتقاط SM",
+      "summary": "قم بمواءمة مقيّم LLM كقاضٍ مع تقييمات الخبراء البشريين باستخدام إنشاء مجموعة البيانات في Amazon Bedrock AgentCore. إنشاء مجموعة معايرة من الجلسات المخزنة، والتقاط SM",
       "summaryOriginal": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
@@ -437,27 +427,6 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS"
-    },
-    {
-      "id": "c7a718eaea507089c95c",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "مستجد تقني",
-      "title": "ترحيل ETL القديم باستخدام SnapLogic وAmazon Bedrock AgentCore",
-      "titleOriginal": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-      "dateLabel": "21 ديسمبر 2026",
-      "dateISO": "2026-12-21",
-      "category": "tools",
-      "importance": 78,
-      "summary": "طورت SnapLogic أداة SLIM (SnapLogic Intelligent Modernizer)، وهي أداة ETL مدعومة بالذكاء الاصطناعي وأداة ترحيل الأنظمة القديمة على Amazon Bedrock AgentCore التي تعمل على أتمتة عملية الترحيل الكاملة المكونة من خمس مراحل",
-      "summaryOriginal": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its own agent infrastructure.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore"
     },
     {
       "id": "294617b633cbab600c7b",
@@ -512,7 +481,7 @@
       "dateISO": "2026-12-21",
       "category": "models",
       "importance": 92,
-      "summary": "OpenAI Voyager هو برنامج جديد يمنح الشركات والباحثين إمكانية الوصول إلى القفزات الكبرى التالية في قدرات الذكاء الاصطناعي لحل المشكلات طويلة الأمد وتحقيق ما كان مستحيلاً من قبل.",
+      "summary": "OpenAI Voyager هو برنامج جديد يمنح الشركات والباحثين إمكانية الوصول إلى القفزات الكبرى التالية في قدرات الذكاء الاصطناعي لحل المشكلات طويلة الأمد وتحقيق ما كان مستحيلاً من قبل",
       "summaryOriginal": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://openai.com/index/voyager",
@@ -565,27 +534,6 @@
       "searchAliases": "OpenAI The next generation of game development"
     },
     {
-      "id": "4364dc8c1b6567d224c9",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "إطلاق أو تحديث",
-      "title": "تحصل Hebbia على الإجابة الصحيحة في 40% خطوات أقل مع GPT-6.3",
-      "titleOriginal": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "dateLabel": "21 ديسمبر 2026",
-      "dateISO": "2026-12-21",
-      "category": "models",
-      "importance": 92,
-      "summary": "بفضل GPT-6.3 Astra، تساعد Hebbia فرق الصفقات على قضاء وقت أقل في تجميع الأرقام والمزيد من الوقت في تقييم ما تعنيه.",
-      "summaryOriginal": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Hebbia gets the right answer in 40% fewer steps with GPT-6.3"
-    },
-    {
       "id": "ea588821d3d5b4b7f9f2",
       "company": "OpenAI",
       "logoText": "AI",
@@ -605,6 +553,27 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
+    },
+    {
+      "id": "4364dc8c1b6567d224c9",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "إطلاق أو تحديث",
+      "title": "تحصل Hebbia على الإجابة الصحيحة في 40% خطوات أقل مع GPT-6.3",
+      "titleOriginal": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "dateLabel": "21 ديسمبر 2026",
+      "dateISO": "2026-12-21",
+      "category": "models",
+      "importance": 92,
+      "summary": "بفضل GPT-6.3 Astra، تساعد Hebbia فرق الصفقات على قضاء وقت أقل في تجميع الأرقام والمزيد من الوقت في تقييم ما تعنيه.",
+      "summaryOriginal": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Hebbia gets the right answer in 40% fewer steps with GPT-6.3"
     },
     {
       "id": "b628f90659f5543457bd",
@@ -712,28 +681,48 @@
       "searchAliases": "OpenAI Staying in the loop: Measuring human oversight of agent-mediated AI research"
     },
     {
-      "id": "0e960209e0245836769a",
-      "company": "OpenAI",
-      "logoText": "AI",
+      "id": "84d9fc047d6df470c549",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "أفضل محولات Qwen4 Harness: محول LoRA واحد للترميز الفعال القائم على الوكلاء على كل مستوى من مستويات الاستدلال",
+      "titleOriginal": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "dateLabel": "18 ديسمبر 2026",
+      "dateISO": "2026-12-18",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+    },
+    {
+      "id": "13723cdec124a22b5e23",
+      "company": "Anthropic",
+      "logoText": "A",
       "type": "إطلاق أو تحديث",
-      "title": "كيف أنشأنا واجهة المستخدم الذكية في ChatGPT",
-      "titleOriginal": "How we built Intelligent UI in ChatGPT",
+      "title": "توسيع نطاق إجراءاتنا الوقائية في مجال أبحاث الذكاء الاصطناعي",
+      "titleOriginal": "Expanding our safeguards on AI research",
       "dateLabel": "18 ديسمبر 2026",
       "dateISO": "2026-12-18",
       "category": "models",
       "importance": 92,
-      "summary": "تعرّف على كيفية إنشاء OpenAI لواجهة مستخدم ذكية في ChatGPT باستخدام تنسيق استجابة جديد ومُجمّع من جانب الخادم ووقت تشغيل العميل ومُحوّلات العرض الأصلية للمنصة.",
-      "summaryOriginal": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "summary": "يشرح مسؤول التوسع المسؤول لدينا، سام ماكاندليش، سبب قيام أنثروبيك بحظر أبحاث التدريب المسبق على نموذجنا التالي أوبوس وإبطاء سرعة تحسن كلود في نماذج اللغة الكبيرة",
+      "summaryOriginal": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://openai.com/index/how-we-built-intelligent-ui",
-      "sourceLabel": "OpenAI",
+      "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "sourceLabel": "Anthropic Newsroom",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "OpenAI How we built Intelligent UI in ChatGPT"
+      "searchAliases": "Anthropic Expanding our safeguards on AI research"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-23T15:48:09.231446+00:00",
-  "lastFastCheckAt": "2026-12-23T21:18:40.722966+00:00"
+  "lastDeepCheckAt": "2026-12-23T21:19:58.808102+00:00"
 }
