@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-23T17:01:59.227015+00:00",
-  "checkedAt": "2026-12-23T17:01:59.227015+00:00",
+  "updatedAt": "2026-12-23T17:07:15.074364+00:00",
+  "checkedAt": "2026-12-23T17:07:15.074364+00:00",
   "newestPublishedAt": "2026-12-23T16:21:50+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -138,6 +138,32 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Cohere Cohere & Aleph Alpha complete business combination | Cohere"
+    },
+    {
+      "id": "de116b7b25570a3ac1b0",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "مستجد تقني",
+      "title": "إضفاء الحيوية على العوالم",
+      "titleOriginal": "Animating worlds",
+      "dateLabel": "23 ديسمبر 2026",
+      "dateISO": "2026-12-23",
+      "category": "tools",
+      "importance": 78,
+      "summary": "معاينة أعمق لكيفية استخدام الفنانين للذكاء الاصطناعي لإنشاء رسوم متحركة قابلة للتحرير بالكامل وتحسينها.",
+      "summaryOriginal": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/animating-worlds",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI Animating worlds",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-23T00:00:00+00:00"
     },
     {
       "id": "23726b4e6f41cc1db23e",
@@ -705,30 +731,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI How we built Intelligent UI in ChatGPT"
-    },
-    {
-      "id": "84d9fc047d6df470c549",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "أفضل محولات Qwen4 Harness: محول LoRA واحد للترميز الفعال القائم على الوكلاء على كل مستوى من مستويات الاستدلال",
-      "titleOriginal": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "dateLabel": "18 ديسمبر 2026",
-      "dateISO": "2026-12-18",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-23T15:48:09.231446+00:00",
-  "lastFastCheckAt": "2026-12-23T17:01:59.227015+00:00"
+  "lastFastCheckAt": "2026-12-23T17:07:15.074364+00:00"
 }
