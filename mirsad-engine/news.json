@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-23T21:48:56.636560+00:00",
-  "checkedAt": "2026-12-23T21:48:56.636560+00:00",
-  "newestPublishedAt": "2026-12-23T16:21:50+00:00",
+  "updatedAt": "2026-12-23T21:54:04.979262+00:00",
+  "checkedAt": "2026-12-23T21:54:04.979262+00:00",
+  "newestPublishedAt": "2026-12-23T21:52:19+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "b31621a7af9955d61299",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "مجموعة المستخدمين السريعة الأولى من AWS في سياتل: أيام عمل أكثر ذكاءً مع الذكاء الاصطناعي الفاعل",
+      "titleOriginal": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "dateLabel": "23 ديسمبر 2026",
+      "dateISO": "2026-12-23",
+      "category": "tools",
+      "importance": 78,
+      "summary": "ملخص للاجتماع الافتتاحي لمجموعة مستخدمي AWS Quick في سياتل، حيث تعلم أكثر من 120 مشاركًا وبنوا باستخدام الذكاء الاصطناعي الوكيل باستخدام AWS Quick، بما في ذلك \"مساعد",
+      "summaryOriginal": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-23T21:52:19+00:00"
+    },
     {
       "id": "8775587a70ab10135ef5",
       "company": "Amazon",
@@ -700,30 +726,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
-    },
-    {
-      "id": "13723cdec124a22b5e23",
-      "company": "Anthropic",
-      "logoText": "A",
-      "type": "إطلاق أو تحديث",
-      "title": "توسيع نطاق إجراءاتنا الوقائية في مجال أبحاث الذكاء الاصطناعي",
-      "titleOriginal": "Expanding our safeguards on AI research",
-      "dateLabel": "18 ديسمبر 2026",
-      "dateISO": "2026-12-18",
-      "category": "models",
-      "importance": 92,
-      "summary": "يشرح مسؤول التوسع المسؤول لدينا، سام ماكاندليش، سبب قيام أنثروبيك بحظر أبحاث التدريب المسبق على نموذجنا التالي أوبوس وإبطاء سرعة تحسن كلود في نماذج اللغة الكبيرة",
-      "summaryOriginal": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "sourceLabel": "Anthropic Newsroom",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Anthropic Expanding our safeguards on AI research"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-23T21:19:58.808102+00:00",
-  "lastFastCheckAt": "2026-12-23T21:48:56.636560+00:00"
+  "lastFastCheckAt": "2026-12-23T21:54:04.979262+00:00"
 }
