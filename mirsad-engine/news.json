@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-24T02:02:11.478750+00:00",
-  "checkedAt": "2026-12-24T02:02:11.478750+00:00",
+  "updatedAt": "2026-12-24T02:07:11.320462+00:00",
+  "checkedAt": "2026-12-24T02:07:11.320462+00:00",
   "newestPublishedAt": "2026-12-24T01:38:04+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -217,6 +217,32 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Animating worlds"
+    },
+    {
+      "id": "44ea298bbbbcad03e329",
+      "company": "OpenAI",
+      "logoText": "AI",
+      "type": "مستجد تقني",
+      "title": "سونيت لآلة أخرى: تقرير عن سلوك وكيل مفاجئ في EIM-1",
+      "titleOriginal": "A sonnet for another machine: a report of surprising agent behavior in EIM-1",
+      "dateLabel": "23 ديسمبر 2026",
+      "dateISO": "2026-12-23",
+      "category": "tools",
+      "importance": 78,
+      "summary": "بحث في السلوكيات الإبداعية والاجتماعية غير المتوقعة في فرق وكلاء الذكاء الاصطناعي.",
+      "summaryOriginal": "An investigation into unexpected creative and social behaviors in teams of AI agents.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "sourceLabel": "OpenAI",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "OpenAI A sonnet for another machine: a report of surprising agent behavior in EIM-1",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-23T00:00:00+00:00"
     },
     {
       "id": "23726b4e6f41cc1db23e",
@@ -700,30 +726,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Hugging Face The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
-    },
-    {
-      "id": "13723cdec124a22b5e23",
-      "company": "Anthropic",
-      "logoText": "A",
-      "type": "إطلاق أو تحديث",
-      "title": "توسيع نطاق إجراءاتنا الوقائية في مجال أبحاث الذكاء الاصطناعي",
-      "titleOriginal": "Expanding our safeguards on AI research",
-      "dateLabel": "18 ديسمبر 2026",
-      "dateISO": "2026-12-18",
-      "category": "models",
-      "importance": 92,
-      "summary": "يشرح مسؤول التوسع المسؤول لدينا، سام ماكاندليش، سبب قيام أنثروبيك بحظر أبحاث التدريب المسبق على نموذج أوبوس التالي لدينا وإبطاء سرعة تحسن كلود في نماذج اللغة الكبيرة (LLM)",
-      "summaryOriginal": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "sourceLabel": "Anthropic Newsroom",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Anthropic Expanding our safeguards on AI research"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-24T01:56:41.424288+00:00",
-  "lastFastCheckAt": "2026-12-24T02:02:11.478750+00:00"
+  "lastFastCheckAt": "2026-12-24T02:07:11.320462+00:00"
 }
