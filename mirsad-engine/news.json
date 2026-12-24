@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-24T01:36:34.606331+00:00",
-  "checkedAt": "2026-12-24T01:36:34.606331+00:00",
-  "newestPublishedAt": "2026-12-23T23:54:25+00:00",
+  "updatedAt": "2026-12-24T01:41:38.206065+00:00",
+  "checkedAt": "2026-12-24T01:41:38.206065+00:00",
+  "newestPublishedAt": "2026-12-24T01:38:04+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "5a6e68eee2e9dba18a14",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "أضف الضوابط الخارجية إلى وكلاء الذكاء الاصطناعي لديك في Amazon Bedrock AgentCore",
+      "titleOriginal": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "dateLabel": "24 ديسمبر 2026",
+      "dateISO": "2026-12-24",
+      "category": "models",
+      "importance": 92,
+      "summary": "تدعم Amazon Bedrock AgentCore الآن الضوابط الخارجية، بحيث يمكنك تطبيق فحوصات الأمان من مزودي الخدمة الذين تستخدمهم بالفعل على مطالبات الوكيل وردود النموذج والأداة",
+      "summaryOriginal": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-24T01:38:04+00:00"
+    },
     {
       "id": "2c1e6392615cf8030ca2",
       "company": "Amazon",
@@ -710,30 +736,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Anthropic Piloting a speed limit on AI self-improvement"
-    },
-    {
-      "id": "2e3fd1f75ab663a3c3d3",
-      "company": "OpenAI",
-      "logoText": "AI",
-      "type": "بحث",
-      "title": "البقاء على اطلاع: قياس الإشراف البشري على أبحاث الذكاء الاصطناعي بوساطة الوكيل",
-      "titleOriginal": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "dateLabel": "18 ديسمبر 2026",
-      "dateISO": "2026-12-18",
-      "category": "research",
-      "importance": 86,
-      "summary": "تقيس OpenAI الإشراف البشري في أبحاث الذكاء الاصطناعي، وتتبع القرارات التي يتخذها كوديكس عند تصميم التجارب وعدد المرات التي يستطيع فيها الباحثون تحديدها.",
-      "summaryOriginal": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
-      "source": "https://openai.com/index/human-oversight-of-ai-research",
-      "sourceLabel": "OpenAI",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "OpenAI Staying in the loop: Measuring human oversight of agent-mediated AI research"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-23T21:19:58.808102+00:00",
-  "lastFastCheckAt": "2026-12-24T01:36:34.606331+00:00"
+  "lastFastCheckAt": "2026-12-24T01:41:38.206065+00:00"
 }
