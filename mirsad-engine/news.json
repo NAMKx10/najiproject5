@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-23T23:55:19.721151+00:00",
-  "checkedAt": "2026-12-23T23:55:19.721151+00:00",
-  "newestPublishedAt": "2026-12-23T21:52:19+00:00",
+  "updatedAt": "2026-12-24T00:00:24.016894+00:00",
+  "checkedAt": "2026-12-24T00:00:24.016894+00:00",
+  "newestPublishedAt": "2026-12-23T23:54:25+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "2c1e6392615cf8030ca2",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "أعمال وشراكات",
+      "title": "كيف أنشأت Hewlett Packard Enterprise (HPE) الإدارة المالية متعددة السحابات باستخدام AWS Quick",
+      "titleOriginal": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "dateLabel": "23 ديسمبر 2026",
+      "dateISO": "2026-12-23",
+      "category": "business",
+      "importance": 82,
+      "summary": "جعل فريق FinOps التابع لشركة HPE إدارة تكاليف الحوسبة السحابية المتعددة ذاتية الخدمة من خلال إنشاء طبقة دلالية مدعومة بالذكاء الاصطناعي على AWS Quick. يمكن للمهندسين والمديرين التنفيذيين الآن طرح الأسئلة باللغة الطبيعية",
+      "summaryOriginal": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
+      "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-23T23:54:25+00:00"
+    },
     {
       "id": "b31621a7af9955d61299",
       "company": "Amazon",
@@ -705,30 +731,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "OpenAI Staying in the loop: Measuring human oversight of agent-mediated AI research"
-    },
-    {
-      "id": "84d9fc047d6df470c549",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "أفضل محولات Qwen4 Harness: محول LoRA واحد للترميز الفعال القائم على الوكلاء على كل مستوى من مستويات الاستدلال",
-      "titleOriginal": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "dateLabel": "18 ديسمبر 2026",
-      "dateISO": "2026-12-18",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-23T21:19:58.808102+00:00",
-  "lastFastCheckAt": "2026-12-23T23:55:19.721151+00:00"
+  "lastFastCheckAt": "2026-12-24T00:00:24.016894+00:00"
 }
