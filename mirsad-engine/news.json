@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-28T18:03:34.419302+00:00",
-  "checkedAt": "2026-12-28T18:03:34.419302+00:00",
-  "newestPublishedAt": "2026-12-28T17:08:11+00:00",
+  "updatedAt": "2026-12-28T18:08:39.694073+00:00",
+  "checkedAt": "2026-12-28T18:08:39.694073+00:00",
+  "newestPublishedAt": "2026-12-28T18:05:17+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "c9f21433bac0a7804630",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "مستجد جديد من Amazon",
+      "titleOriginal": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "dateLabel": "28 ديسمبر 2026",
+      "dateISO": "2026-12-28",
+      "category": "models",
+      "importance": 92,
+      "summary": "أعلنت Amazon عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-28T18:05:17+00:00"
+    },
     {
       "id": "c3de38bc45a7de839bf4",
       "company": "Amazon",
@@ -710,30 +736,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Anthropic Updating Claude’s constitution"
-    },
-    {
-      "id": "effeabb3cdbf8c45f1a1",
-      "company": "Anthropic",
-      "logoText": "A",
-      "type": "إطلاق أو تحديث",
-      "title": "تجربة قيادة حد السرعة على التحسين الذاتي للذكاء الاصطناعي",
-      "titleOriginal": "Piloting a speed limit on AI self-improvement",
-      "dateLabel": "21 ديسمبر 2026",
-      "dateISO": "2026-12-21",
-      "category": "models",
-      "importance": 92,
-      "summary": "ما تعلمناه من إبعاد نموذج الحدود الجديدة عن أبحاث القدرات لمدة 14 يومًا.",
-      "summaryOriginal": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://www.anthropic.com/news/piloting-a-speed-limit",
-      "sourceLabel": "Anthropic Newsroom",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Anthropic Piloting a speed limit on AI self-improvement"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-28T08:08:06.004639+00:00",
-  "lastFastCheckAt": "2026-12-28T18:03:34.419302+00:00"
+  "lastFastCheckAt": "2026-12-28T18:08:39.694073+00:00"
 }
