@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-28T01:03:11.235343+00:00",
-  "checkedAt": "2026-12-28T01:03:11.235343+00:00",
+  "updatedAt": "2026-12-28T01:06:52.493268+00:00",
+  "checkedAt": "2026-12-28T01:06:52.493268+00:00",
   "newestPublishedAt": "2026-12-24T01:38:04+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 7,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 4,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
@@ -145,7 +145,7 @@
       "dateISO": "2026-12-23",
       "category": "tools",
       "importance": 78,
-      "summary": "ملخص للاجتماع الافتتاحي لمجموعة مستخدمي AWS Quick في سياتل، حيث تعلم أكثر من 120 مشاركًا وبنوا باستخدام الذكاء الاصطناعي الوكيل باستخدام AWS Quick، بما في ذلك \"مساعد",
+      "summary": "ملخص للاجتماع الافتتاحي لمجموعة مستخدمي AWS Quick في سياتل، حيث تعلم أكثر من 120 مشاركًا واستخدموا الذكاء الاصطناعي الوكيل باستخدام AWS Quick، بما في ذلك \"مساعد",
       "summaryOriginal": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
@@ -166,7 +166,7 @@
       "dateISO": "2026-12-23",
       "category": "tools",
       "importance": 78,
-      "summary": "تعيد عملية ترحيل ذكاء الأعمال (BI) في AWS Quick إنشاء لوحة معلومات Tableau أو Power BI موجودة كتحليل AWS Quick Sight من محادثة واحدة في Quick chat. تحميل ملف أو صورة",
+      "summary": "تعيد ميزة ترحيل ذكاء الأعمال (BI) في AWS Quick إنشاء لوحة معلومات Tableau أو Power BI موجودة كتحليل AWS Quick Sight من محادثة واحدة في Quick chat. تحميل ملف أو صورة",
       "summaryOriginal": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
@@ -250,7 +250,7 @@
       "dateISO": "2026-12-22",
       "category": "models",
       "importance": 92,
-      "summary": "نقلت Zuora وكيلها المناوب لفرز الحوادث من Claude Sonnet 4.5 إلى نموذج Qwen3.6-27B مفتوح الوزن باستخدام تتبعات الإنتاج فقط. مع تحسين Amazon Bedrock AgentCore",
+      "summary": "نقلت Zuora وكيلها المناوب لفرز الحوادث من Claude Sonnet 4.5 إلى نموذج Qwen3.6-27B مفتوح الوزن باستخدام آثار الإنتاج فقط. مع تحسين Amazon Bedrock AgentCore",
       "summaryOriginal": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
@@ -292,7 +292,7 @@
       "dateISO": "2026-12-22",
       "category": "tools",
       "importance": 78,
-      "summary": "انشر وكيل تحويل النص إلى SQL ذاتي التصحيح على Amazon Bedrock باستخدام مجموعة أدوات تطوير البرامج (SDK) الخاصة بوكلاء Strands. يقوم قالب AWS CloudFormation واحد بتوفير مخزن المتجهات، وذاكرة التخزين المؤقت الدلالية",
+      "summary": "انشر وكيل تحويل النص إلى SQL ذاتي التصحيح على Amazon Bedrock باستخدام Strands Agents SDK. يقوم قالب AWS CloudFormation واحد بتوفير مخزن المتجهات وذاكرة التخزين المؤقت الدلالية",
       "summaryOriginal": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
@@ -313,7 +313,7 @@
       "dateISO": "2026-12-22",
       "category": "policy",
       "importance": 88,
-      "summary": "تحول مهارة writing-agentcore-policy قواعد سياسة اللغة الطبيعية إلى سياسات Dogwood تم التحقق من صحتها لـ Amazon Bedrock AgentCore، داخل وكيل البرمجة الخاص بك مباشرةً. هذا",
+      "summary": "تعمل مهارة writing-agentcore-policy على تحويل قواعد سياسة اللغة الطبيعية إلى سياسات Dogwood تم التحقق من صحتها لـ Amazon Bedrock AgentCore، داخل وكيل البرمجة الخاص بك مباشرةً. وهذا",
       "summaryOriginal": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get.",
       "why": "قد يؤثر في الأمان أو الخصوصية أو القواعد المنظمة لاستخدام الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
@@ -355,7 +355,7 @@
       "dateISO": "2026-12-22",
       "category": "research",
       "importance": 86,
-      "summary": "تعرّف على كيفية استخدام الفرق القانونية الداخلية لموصل Harvey Legal AI في AWS Quick للحصول على إجابات مستشهدة من Harvey Vaults ومصادر المعرفة البحثية، والجمع بينها",
+      "summary": "تعرّف على كيفية استخدام الفرق القانونية الداخلية لموصل Harvey Legal AI في AWS Quick للحصول على ردود مستشهد بها من Harvey Vaults ومصادر المعرفة البحثية، والجمع بينها",
       "summaryOriginal": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then save the process as a reusable Skill.",
       "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
@@ -712,7 +712,7 @@
       "dateISO": "2026-12-18",
       "category": "models",
       "importance": 92,
-      "summary": "يشرح مسؤول التوسع المسؤول لدينا، سام ماكاندليش، سبب قيام أنثروبيك بحظر أبحاث التدريب المسبق على نموذج أوبوس التالي لدينا وإبطاء سرعة تحسن كلود في نماذج اللغة الكبيرة (LLM)",
+      "summary": "يشرح مسؤول التوسع المسؤول لدينا، سام ماكاندليش، سبب قيام أنثروبيك بحظر أبحاث التدريب المسبق على نموذج أوبوس التالي لدينا وإبطاء سرعة تحسن كلود في مجال النماذج اللغوية الكبيرة (LLM)",
       "summaryOriginal": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
@@ -724,6 +724,5 @@
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-27T21:02:39.272623+00:00",
-  "lastFastCheckAt": "2026-12-28T01:03:11.235343+00:00"
+  "lastDeepCheckAt": "2026-12-28T01:06:52.493268+00:00"
 }
