@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "engine": "mirsad-trends-v1",
   "sourcePolicy": "independent-trend-signals",
-  "updatedAt": "2026-12-28T09:00:34.117309+00:00",
-  "checkedAt": "2026-12-28T09:00:34.117309+00:00",
+  "updatedAt": "2026-12-28T09:01:04.475037+00:00",
+  "checkedAt": "2026-12-28T09:01:04.475037+00:00",
   "sourceHealth": [
     {
       "source": "Google Trends",
@@ -36,7 +36,7 @@
     {
       "source": "GitHub Trending",
       "ok": true,
-      "items": 12,
+      "items": 13,
       "error": null
     },
     {
@@ -68,7 +68,7 @@
       "summary": "إشارة بحث صاعدة على Google Trends في السعودية. حجم الاهتمام المرصود: 5000+.",
       "why": "ارتفاع البحث مؤشر مباشر على اهتمام جماهيري لحظي، لذلك يُستخدم لرصد الموضوعات الصاعدة مبكرًا.",
       "firstSeenAt": "2026-12-28T08:30:51.572978+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 1,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -95,7 +95,7 @@
       "summary": "مشروع صاعد ضمن GitHub Trending. الإشارة الحالية: 1,579 نجمة اليوم.",
       "why": "النجوم اليومية وظهور المشروع في قائمة GitHub Trending يعطيان إشارة على تسارع اهتمام المطورين.",
       "firstSeenAt": "2026-12-26T11:09:28.304409+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 2,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -125,7 +125,7 @@
       "summary": "نقاش تقني نشط على Hacker News. مستوى التفاعل الحالي: 1270 نقطة · 350 تعليق.",
       "why": "النقاط والتعليقات وسرعة التفاعل تعكس نشاط النقاش التقني حول الموضوع.",
       "firstSeenAt": "2026-12-28T03:30:51.827217+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 3,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -151,7 +151,7 @@
       "summary": "إشارة بحث صاعدة على Google Trends في الإمارات. حجم الاهتمام المرصود: 1000+.",
       "why": "ارتفاع البحث مؤشر مباشر على اهتمام جماهيري لحظي، لذلك يُستخدم لرصد الموضوعات الصاعدة مبكرًا.",
       "firstSeenAt": "2026-12-28T08:04:43.434499+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 4,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -178,7 +178,7 @@
       "summary": "مشروع صاعد ضمن GitHub Trending. الإشارة الحالية: 1,913 نجمة اليوم.",
       "why": "النجوم اليومية وظهور المشروع في قائمة GitHub Trending يعطيان إشارة على تسارع اهتمام المطورين.",
       "firstSeenAt": "2026-12-27T10:39:30.975641+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 5,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -208,7 +208,7 @@
       "summary": "نقاش تقني نشط على Hacker News. مستوى التفاعل الحالي: 1431 نقطة · 616 تعليق.",
       "why": "النقاط والتعليقات وسرعة التفاعل تعكس نشاط النقاش التقني حول الموضوع.",
       "firstSeenAt": "2026-12-27T17:55:27.497551+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 6,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -234,7 +234,7 @@
       "summary": "إشارة بحث صاعدة على Google Trends في مصر. حجم الاهتمام المرصود: 5000+.",
       "why": "ارتفاع البحث مؤشر مباشر على اهتمام جماهيري لحظي، لذلك يُستخدم لرصد الموضوعات الصاعدة مبكرًا.",
       "firstSeenAt": "2026-12-28T06:53:17.370129+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 7,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -250,7 +250,7 @@
       "regions": [
         "global"
       ],
-      "sourceRank": 9,
+      "sourceRank": 10,
       "signalValue": 1529,
       "signalLabel": "1,529 نجمة اليوم",
       "strengthScore": 87,
@@ -261,7 +261,7 @@
       "summary": "مشروع صاعد ضمن GitHub Trending. الإشارة الحالية: 1,529 نجمة اليوم.",
       "why": "النجوم اليومية وظهور المشروع في قائمة GitHub Trending يعطيان إشارة على تسارع اهتمام المطورين.",
       "firstSeenAt": "2026-12-27T10:39:30.975641+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 8,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -291,7 +291,7 @@
       "summary": "نقاش تقني نشط على Hacker News. مستوى التفاعل الحالي: 467 نقطة · 250 تعليق.",
       "why": "النقاط والتعليقات وسرعة التفاعل تعكس نشاط النقاش التقني حول الموضوع.",
       "firstSeenAt": "2026-12-28T02:24:39.029754+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 9,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -317,7 +317,7 @@
       "summary": "إشارة بحث صاعدة على Google Trends في الولايات المتحدة. حجم الاهتمام المرصود: 500+.",
       "why": "ارتفاع البحث مؤشر مباشر على اهتمام جماهيري لحظي، لذلك يُستخدم لرصد الموضوعات الصاعدة مبكرًا.",
       "firstSeenAt": "2026-12-28T08:55:55.840862+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 10,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -344,7 +344,7 @@
       "summary": "مشروع صاعد ضمن GitHub Trending. الإشارة الحالية: 770 نجمة اليوم.",
       "why": "النجوم اليومية وظهور المشروع في قائمة GitHub Trending يعطيان إشارة على تسارع اهتمام المطورين.",
       "firstSeenAt": "2026-12-26T12:05:11.261444+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 11,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -362,19 +362,19 @@
         "global"
       ],
       "sourceRank": 1,
-      "signalValue": 330,
-      "signalLabel": "330 نقطة · 82 تعليق",
-      "points": 330,
-      "comments": 82,
+      "signalValue": 331,
+      "signalLabel": "331 نقطة · 83 تعليق",
+      "points": 331,
+      "comments": 83,
       "ageHours": 6.0,
       "strengthScore": 81,
       "title": "الكتابة تؤدي إلى التفكير",
       "translationReady": true,
       "strengthLabel": "قوي",
-      "summary": "نقاش تقني نشط على Hacker News. مستوى التفاعل الحالي: 330 نقطة · 82 تعليق.",
+      "summary": "نقاش تقني نشط على Hacker News. مستوى التفاعل الحالي: 331 نقطة · 83 تعليق.",
       "why": "النقاط والتعليقات وسرعة التفاعل تعكس نشاط النقاش التقني حول الموضوع.",
       "firstSeenAt": "2026-12-28T06:12:47.058828+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 12,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -400,7 +400,7 @@
       "summary": "إشارة بحث صاعدة على Google Trends في السعودية. حجم الاهتمام المرصود: 2000+.",
       "why": "ارتفاع البحث مؤشر مباشر على اهتمام جماهيري لحظي، لذلك يُستخدم لرصد الموضوعات الصاعدة مبكرًا.",
       "firstSeenAt": "2026-12-28T08:10:34.777583+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 13,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -427,7 +427,7 @@
       "summary": "مشروع صاعد ضمن GitHub Trending. الإشارة الحالية: 963 نجمة اليوم.",
       "why": "النجوم اليومية وظهور المشروع في قائمة GitHub Trending يعطيان إشارة على تسارع اهتمام المطورين.",
       "firstSeenAt": "2026-12-27T10:44:52.476469+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 14,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -457,7 +457,7 @@
       "summary": "نقاش تقني نشط على Hacker News. مستوى التفاعل الحالي: 344 نقطة · 286 تعليق.",
       "why": "النقاط والتعليقات وسرعة التفاعل تعكس نشاط النقاش التقني حول الموضوع.",
       "firstSeenAt": "2026-12-28T05:11:59.253509+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 15,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -483,7 +483,7 @@
       "summary": "إشارة بحث صاعدة على Google Trends في الإمارات. حجم الاهتمام المرصود: 1000+.",
       "why": "ارتفاع البحث مؤشر مباشر على اهتمام جماهيري لحظي، لذلك يُستخدم لرصد الموضوعات الصاعدة مبكرًا.",
       "firstSeenAt": "2026-12-28T08:15:34.295676+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 16,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -510,7 +510,7 @@
       "summary": "مشروع صاعد ضمن GitHub Trending. الإشارة الحالية: 675 نجمة اليوم.",
       "why": "النجوم اليومية وظهور المشروع في قائمة GitHub Trending يعطيان إشارة على تسارع اهتمام المطورين.",
       "firstSeenAt": "2026-12-27T10:39:30.975641+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 17,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -540,7 +540,7 @@
       "summary": "نقاش تقني نشط على Hacker News. مستوى التفاعل الحالي: 216 نقطة · 198 تعليق.",
       "why": "النقاط والتعليقات وسرعة التفاعل تعكس نشاط النقاش التقني حول الموضوع.",
       "firstSeenAt": "2026-12-28T08:15:34.295676+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 18,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -566,7 +566,7 @@
       "summary": "إشارة بحث صاعدة على Google Trends في مصر. حجم الاهتمام المرصود: 1000+.",
       "why": "ارتفاع البحث مؤشر مباشر على اهتمام جماهيري لحظي، لذلك يُستخدم لرصد الموضوعات الصاعدة مبكرًا.",
       "firstSeenAt": "2026-12-28T08:04:43.434499+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 19,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -593,7 +593,7 @@
       "summary": "مشروع صاعد ضمن GitHub Trending. الإشارة الحالية: 649 نجمة اليوم.",
       "why": "النجوم اليومية وظهور المشروع في قائمة GitHub Trending يعطيان إشارة على تسارع اهتمام المطورين.",
       "firstSeenAt": "2026-12-26T16:06:37.521370+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 20,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -623,7 +623,7 @@
       "summary": "نقاش تقني نشط على Hacker News. مستوى التفاعل الحالي: 562 نقطة · 101 تعليق.",
       "why": "النقاط والتعليقات وسرعة التفاعل تعكس نشاط النقاش التقني حول الموضوع.",
       "firstSeenAt": "2026-12-27T18:46:13.642432+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 21,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -649,7 +649,7 @@
       "summary": "إشارة بحث صاعدة على Google Trends في الولايات المتحدة. حجم الاهتمام المرصود: 500+.",
       "why": "ارتفاع البحث مؤشر مباشر على اهتمام جماهيري لحظي، لذلك يُستخدم لرصد الموضوعات الصاعدة مبكرًا.",
       "firstSeenAt": "2026-12-28T08:55:55.840862+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 22,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -676,7 +676,7 @@
       "summary": "مشروع صاعد ضمن GitHub Trending. الإشارة الحالية: 504 نجمة اليوم.",
       "why": "النجوم اليومية وظهور المشروع في قائمة GitHub Trending يعطيان إشارة على تسارع اهتمام المطورين.",
       "firstSeenAt": "2026-12-24T11:00:53.174184+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 23,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -706,7 +706,7 @@
       "summary": "نقاش تقني نشط على Hacker News. مستوى التفاعل الحالي: 112 نقطة · 289 تعليق.",
       "why": "النقاط والتعليقات وسرعة التفاعل تعكس نشاط النقاش التقني حول الموضوع.",
       "firstSeenAt": "2026-12-28T07:08:27.263576+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 24,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -734,36 +734,36 @@
       "summary": "إشارة بحث صاعدة على Google Trends في السعودية، الإمارات، مصر. حجم الاهتمام المرصود: 2000+.",
       "why": "ارتفاع البحث مؤشر مباشر على اهتمام جماهيري لحظي، لذلك يُستخدم لرصد الموضوعات الصاعدة مبكرًا.",
       "firstSeenAt": "2026-12-28T09:00:34.117309+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 25,
-      "isNew": true,
+      "isNew": false,
       "rankingMode": "balanced-live-radar"
     },
     {
-      "id": "3bfa65624c8a88b2c947",
-      "titleOriginal": "openai/whisper",
+      "id": "56fe338f9e28a09e9c2e",
+      "titleOriginal": "yushui2022/Moltskin-Browser",
       "sourcePlatform": "github-trending",
       "sourceLabel": "GitHub Trending",
       "trendType": "project",
-      "url": "https://github.com/openai/whisper",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
       "region": "global",
       "regions": [
         "global"
       ],
-      "sourceRank": 8,
-      "signalValue": 204,
-      "signalLabel": "204 نجمة اليوم",
-      "strengthScore": 75,
-      "descriptionOriginal": "Robust Speech Recognition via Large-Scale Weak Supervision",
-      "title": "openai/whisper",
+      "sourceRank": 9,
+      "signalValue": 227,
+      "signalLabel": "227 نجمة اليوم",
+      "strengthScore": 76,
+      "descriptionOriginal": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "title": "yushui2022/Moltskin-Browser",
       "translationReady": false,
       "strengthLabel": "قوي",
-      "summary": "مشروع صاعد ضمن GitHub Trending. الإشارة الحالية: 204 نجمة اليوم.",
+      "summary": "مشروع صاعد ضمن GitHub Trending. الإشارة الحالية: 227 نجمة اليوم.",
       "why": "النجوم اليومية وظهور المشروع في قائمة GitHub Trending يعطيان إشارة على تسارع اهتمام المطورين.",
-      "firstSeenAt": "2026-12-27T12:46:10.758978+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "firstSeenAt": "2026-12-28T09:01:04.475037+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 26,
-      "isNew": false,
+      "isNew": true,
       "rankingMode": "balanced-live-radar"
     },
     {
@@ -791,7 +791,7 @@
       "summary": "نقاش تقني نشط على Hacker News. مستوى التفاعل الحالي: 605 نقطة · 179 تعليق.",
       "why": "النقاط والتعليقات وسرعة التفاعل تعكس نشاط النقاش التقني حول الموضوع.",
       "firstSeenAt": "2026-12-27T18:36:03.449941+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 27,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
@@ -817,36 +817,36 @@
       "summary": "إشارة بحث صاعدة على Google Trends في الإمارات. حجم الاهتمام المرصود: 200+.",
       "why": "ارتفاع البحث مؤشر مباشر على اهتمام جماهيري لحظي، لذلك يُستخدم لرصد الموضوعات الصاعدة مبكرًا.",
       "firstSeenAt": "2026-12-28T08:45:55.551712+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 28,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
     },
     {
-      "id": "bddd0bf6746a8b933156",
-      "titleOriginal": "agegr/pi-web",
+      "id": "3bfa65624c8a88b2c947",
+      "titleOriginal": "openai/whisper",
       "sourcePlatform": "github-trending",
       "sourceLabel": "GitHub Trending",
       "trendType": "project",
-      "url": "https://github.com/agegr/pi-web",
+      "url": "https://github.com/openai/whisper",
       "region": "global",
       "regions": [
         "global"
       ],
-      "sourceRank": 10,
-      "signalValue": 200,
-      "signalLabel": "200 نجمة اليوم",
+      "sourceRank": 8,
+      "signalValue": 204,
+      "signalLabel": "204 نجمة اليوم",
       "strengthScore": 75,
-      "descriptionOriginal": "Web UI for the pi coding agent",
-      "title": "agegr/pi-web",
+      "descriptionOriginal": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "title": "openai/whisper",
       "translationReady": false,
       "strengthLabel": "قوي",
-      "summary": "مشروع صاعد ضمن GitHub Trending. الإشارة الحالية: 200 نجمة اليوم.",
+      "summary": "مشروع صاعد ضمن GitHub Trending. الإشارة الحالية: 204 نجمة اليوم.",
       "why": "النجوم اليومية وظهور المشروع في قائمة GitHub Trending يعطيان إشارة على تسارع اهتمام المطورين.",
-      "firstSeenAt": "2026-12-28T09:00:34.117309+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "firstSeenAt": "2026-12-27T12:46:10.758978+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 29,
-      "isNew": true,
+      "isNew": false,
       "rankingMode": "balanced-live-radar"
     },
     {
@@ -874,7 +874,7 @@
       "summary": "نقاش تقني نشط على Hacker News. مستوى التفاعل الحالي: 402 نقطة · 313 تعليق.",
       "why": "النقاط والتعليقات وسرعة التفاعل تعكس نشاط النقاش التقني حول الموضوع.",
       "firstSeenAt": "2026-12-27T16:29:25.991996+00:00",
-      "collectedAt": "2026-12-28T09:00:34.117309+00:00",
+      "collectedAt": "2026-12-28T09:01:04.475037+00:00",
       "rank": 30,
       "isNew": false,
       "rankingMode": "balanced-live-radar"
