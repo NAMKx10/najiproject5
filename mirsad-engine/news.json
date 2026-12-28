@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-28T17:07:28.069553+00:00",
-  "checkedAt": "2026-12-28T17:07:28.069553+00:00",
-  "newestPublishedAt": "2026-12-28T16:30:45+00:00",
+  "updatedAt": "2026-12-28T17:12:28.820580+00:00",
+  "checkedAt": "2026-12-28T17:12:28.820580+00:00",
+  "newestPublishedAt": "2026-12-28T17:08:11+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "c3de38bc45a7de839bf4",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "نقدم لكم الوكلاء المُدارين من Amazon Bedrock لـ OpenAI (معاينة)",
+      "titleOriginal": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "dateLabel": "28 ديسمبر 2026",
+      "dateISO": "2026-12-28",
+      "category": "models",
+      "importance": 92,
+      "summary": "تعمل Amazon Bedrock Managed Agents for OpenAI (BMA) على تشغيل حلقة وكيل Codex من OpenAI كقدرة مُدارة على Amazon Bedrock، بحيث يمكنك إنشاء وتشغيل وكلاء ذوي حالة وطويلة الأمد",
+      "summaryOriginal": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-28T17:08:11+00:00"
+    },
     {
       "id": "6712532dbad1a63369e7",
       "company": "Amazon",
@@ -705,30 +731,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Anthropic Piloting a speed limit on AI self-improvement"
-    },
-    {
-      "id": "84d9fc047d6df470c549",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "أفضل محولات Qwen4 Harness: محول LoRA واحد للترميز الفعال القائم على الوكلاء في كل مستوى من مستويات الاستدلال",
-      "titleOriginal": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "dateLabel": "18 ديسمبر 2026",
-      "dateISO": "2026-12-18",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-28T08:08:06.004639+00:00",
-  "lastFastCheckAt": "2026-12-28T17:07:28.069553+00:00"
+  "lastFastCheckAt": "2026-12-28T17:12:28.820580+00:00"
 }
