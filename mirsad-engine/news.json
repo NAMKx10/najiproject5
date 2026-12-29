@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-29T16:50:18.228438+00:00",
-  "checkedAt": "2026-12-29T16:50:18.228438+00:00",
-  "newestPublishedAt": "2026-12-28T18:05:17+00:00",
+  "updatedAt": "2026-12-29T16:55:22.101653+00:00",
+  "checkedAt": "2026-12-29T16:55:22.101653+00:00",
+  "newestPublishedAt": "2026-12-29T16:52:04+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,58 @@
     }
   ],
   "items": [
+    {
+      "id": "fba06ba12d3d03f7bcfe",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "طبقة إعادة الاستخدام: ما الذي يتراكم عندما يغادر مهندسو الذكاء الاصطناعي الغرفة",
+      "titleOriginal": "Reuse Layer: What compounds when AI engineers leave the room",
+      "dateLabel": "29 ديسمبر 2026",
+      "dateISO": "2026-12-29",
+      "category": "tools",
+      "importance": 78,
+      "summary": "عندما يغادر مهندسو الذكاء الاصطناعي المنتشرون في الخطوط الأمامية، فإن المطالبات ومسارات العمل والمراجعات التي قاموا بضبطها تغادر معهم. يعرض هذا المنشور بنية طبقة إعادة الاستخدام، وهي حكومية",
+      "summaryOriginal": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse what already exists.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Reuse Layer: What compounds when AI engineers leave the room",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-29T16:52:04+00:00"
+    },
+    {
+      "id": "f716f7fdeacf5e1c6829",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "لا يوجد إنسان، ولا متصفح، ولا مشكلة: الوصول إلى النموذج المنظم مع Amazon Bedrock AgentCore",
+      "titleOriginal": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "dateLabel": "29 ديسمبر 2026",
+      "dateISO": "2026-12-29",
+      "category": "models",
+      "importance": 92,
+      "summary": "تعمل وكلاء الترميز بشكل متزايد دون مراقبة، ودون وجود أي شخص لإكمال تسجيل الدخول إلى المتصفح. يوضح هذا المنشور كيفية منح كل وكيل مفتاحه الخاص قصير الأجل والقابل للإلغاء",
+      "summaryOriginal": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-29T16:50:05+00:00"
+    },
     {
       "id": "f2c1e3d7caa860e98a34",
       "company": "Amazon",
@@ -679,51 +731,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Anthropic Piloting a speed limit on AI self-improvement"
-    },
-    {
-      "id": "84d9fc047d6df470c549",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "أفضل محولات Qwen4 Harness: محول LoRA واحد للترميز الفعال القائم على الوكلاء على كل مستوى من مستويات الاستدلال",
-      "titleOriginal": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "dateLabel": "18 ديسمبر 2026",
-      "dateISO": "2026-12-18",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
-    },
-    {
-      "id": "13723cdec124a22b5e23",
-      "company": "Anthropic",
-      "logoText": "A",
-      "type": "إطلاق أو تحديث",
-      "title": "توسيع نطاق إجراءاتنا الوقائية في مجال أبحاث الذكاء الاصطناعي",
-      "titleOriginal": "Expanding our safeguards on AI research",
-      "dateLabel": "18 ديسمبر 2026",
-      "dateISO": "2026-12-18",
-      "category": "models",
-      "importance": 92,
-      "summary": "يشرح مسؤول التوسع المسؤول لدينا، سام ماكاندليش، سبب قيام أنثروبيك بحظر أبحاث التدريب المسبق على نموذج أوبوس التالي لدينا وإبطاء سرعة تحسن كلود في مجال النماذج اللغوية الكبيرة (LLM)",
-      "summaryOriginal": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "sourceLabel": "Anthropic Newsroom",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Anthropic Expanding our safeguards on AI research"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-29T10:02:35.935772+00:00",
-  "lastFastCheckAt": "2026-12-29T16:50:18.228438+00:00"
+  "lastFastCheckAt": "2026-12-29T16:55:22.101653+00:00"
 }
