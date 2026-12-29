@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-29T07:47:45.861306+00:00",
-  "checkedAt": "2026-12-29T07:47:45.861306+00:00",
+  "updatedAt": "2026-12-29T07:52:45.825920+00:00",
+  "checkedAt": "2026-12-29T07:52:45.825920+00:00",
   "newestPublishedAt": "2026-12-28T18:05:17+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -44,9 +44,9 @@
     {
       "company": "Hugging Face",
       "kind": "feed-fast",
-      "ok": true,
-      "items": 10,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "0 entries"
     },
     {
       "company": "Google",
@@ -725,5 +725,5 @@
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-29T02:25:03.600526+00:00",
-  "lastFastCheckAt": "2026-12-29T07:47:45.861306+00:00"
+  "lastFastCheckAt": "2026-12-29T07:52:45.825920+00:00"
 }
