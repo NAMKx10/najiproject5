@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-30T18:40:49.596860+00:00",
-  "checkedAt": "2026-12-30T18:40:49.596860+00:00",
+  "updatedAt": "2026-12-30T18:43:15.113196+00:00",
+  "checkedAt": "2026-12-30T18:43:15.113196+00:00",
   "newestPublishedAt": "2026-12-30T16:32:47+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 7,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 4,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
@@ -93,7 +93,7 @@
   ],
   "items": [
     {
-      "id": "0c01ee84a58c43249f5f",
+      "id": "7a7f0c81f7c746bea429",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "إطلاق أو تحديث",
@@ -106,20 +106,15 @@
       "summary": "تعرّف على كيفية استخدام Dropbox لخدمة AWS Quick لأتمتة الاستعداد لإطلاق المنتجات. تحل منصة تنسيق محتوى الاستعداد للإطلاق (LRCOP) محل عملية يدوية تستغرق 40 ساعة من",
       "summaryOriginal": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick",
+      "source": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon Dropbox transforms product launch process with AWS Quick",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-30T16:32:47+00:00"
+      "searchAliases": "Amazon Dropbox transforms product launch process with AWS Quick"
     },
     {
-      "id": "69dd58b272a03117a68a",
+      "id": "67b31c58c0f81d0f3fa9",
       "company": "Amazon",
       "logoText": "AWS",
       "type": "مستجد تقني",
@@ -129,20 +124,15 @@
       "dateISO": "2026-12-30",
       "category": "tools",
       "importance": 78,
-      "summary": "ملخص أول لقاء لمجموعة مستخدمي AWS Quick في الهند ومنطقة آسيا والمحيط الهادئ، والذي عُقد في بنغالور في 13 أكتوبر 2026. تسعة وتسعون مشاركًا، معظمهم يرون الذكاء الاصطناعي الوكيل لأول مرة",
+      "summary": "ملخص أول لقاء لمجموعة مستخدمي AWS Quick في الهند ومنطقة آسيا والمحيط الهادئ، والذي عُقد في بنغالور في 13 أكتوبر 2026. تسعة وتسعون مشاركًا، معظمهم يرون الذكاء الاصطناعي الوكيل لأول مرة.",
       "summaryOriginal": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and how to start with the free web version and the self-paced workshop.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru",
+      "source": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
       "sourceLabel": "AWS Machine Learning Blog",
       "badge": "موثق من المصدر الرسمي",
       "verified": true,
       "isNew": false,
-      "searchAliases": "Amazon From first sign-in to working app: AWS Quick User Group – Bengaluru",
-      "collector": "github-fast",
-      "collectors": [
-        "github-fast"
-      ],
-      "publishedAt": "2026-12-30T16:30:52+00:00"
+      "searchAliases": "Amazon From first sign-in to working app: AWS Quick User Group – Bengaluru"
     },
     {
       "id": "a65375ad9e5439a04710",
@@ -155,7 +145,7 @@
       "dateISO": "2026-12-29",
       "category": "tools",
       "importance": 78,
-      "summary": "عندما يغادر مهندسو الذكاء الاصطناعي المنتشرون في الخطوط الأمامية، فإن المطالبات ومسارات العمل والمراجعات التي ضبطوها تغادر معهم. يعرض هذا المنشور بنية طبقة إعادة الاستخدام، وهي حكومية",
+      "summary": "عندما يغادر مهندسو الذكاء الاصطناعي المنتشرون في الخطوط الأمامية، فإن المطالبات ومسارات العمل والمراجعات التي قاموا بضبطها تغادر معهم. يعرض هذا المنشور بنية طبقة إعادة الاستخدام، وهي",
       "summaryOriginal": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse what already exists.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
@@ -176,7 +166,7 @@
       "dateISO": "2026-12-29",
       "category": "models",
       "importance": 92,
-      "summary": "تعمل وكلاء الترميز بشكل متزايد دون مراقبة، ودون وجود أي شخص لإكمال تسجيل الدخول إلى المتصفح. يوضح هذا المنشور كيفية منح كل وكيل آليته الخاصة قصيرة الأجل والقابلة للإلغاء",
+      "summary": "تعمل وكلاء الترميز بشكل متزايد دون مراقبة، ودون وجود أي شخص لإكمال تسجيل الدخول إلى المتصفح. يوضح هذا المنشور كيفية منح كل وكيل مفتاحه الخاص قصير الأجل والقابل للإلغاء",
       "summaryOriginal": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
@@ -218,7 +208,7 @@
       "dateISO": "2026-12-28",
       "category": "models",
       "importance": 92,
-      "summary": "تعمل Amazon Bedrock Managed Agents for OpenAI (BMA) على تشغيل حلقة وكيل Codex من OpenAI كقدرة مُدارة على Amazon Bedrock، بحيث يمكنك إنشاء وتشغيل",
+      "summary": "تعمل الوكلاء المُدارون من Amazon Bedrock لـ OpenAI (BMA) على تشغيل حلقة وكيل Codex من OpenAI كقدرة مُدارة على Amazon Bedrock، بحيث يمكنك إنشاء وتشغيل وكلاء ذوي حالة وطويلة الأمد",
       "summaryOriginal": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
@@ -239,7 +229,7 @@
       "dateISO": "2026-12-28",
       "category": "models",
       "importance": 92,
-      "summary": "تتبع النماذج التأسيسية على Amazon Bedrock دورة حياة نشطة وقديمة ومنتهية الصلاحية منشورة، ومع ذلك، تتعامل العديد من الفرق معها على أنها دائمة وتتسابق عندما يتم الإعلان عن أنها قديمة.",
+      "summary": "تتبع النماذج التأسيسية على Amazon Bedrock دورة حياة نشطة وقديمة ومنتهية الصلاحية منشورة، ومع ذلك، تتعامل العديد من الفرق معها على أنها دائمة وتتدافع عندما يتم الإعلان عن أنها قديمة",
       "summaryOriginal": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
@@ -281,7 +271,7 @@
       "dateISO": "2026-12-23",
       "category": "business",
       "importance": 82,
-      "summary": "جعل فريق FinOps التابع لشركة HPE إدارة تكاليف الحوسبة السحابية المتعددة ذاتية الخدمة من خلال إنشاء طبقة دلالية مدعومة بالذكاء الاصطناعي على AWS Quick. يمكن للمهندسين والمديرين التنفيذيين الآن طرح الأسئلة باللغة الطبيعية",
+      "summary": "جعل فريق FinOps في HPE إدارة تكاليف الحوسبة السحابية المتعددة ذاتية الخدمة من خلال إنشاء طبقة دلالية مدعومة بالذكاء الاصطناعي على AWS Quick. يمكن للمهندسين والمديرين التنفيذيين الآن طرح الأسئلة باللغة الطبيعية",
       "summaryOriginal": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
       "why": "يعكس توسع استخدام الذكاء الاصطناعي في الشركات والخدمات العملية.",
       "source": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
@@ -302,7 +292,7 @@
       "dateISO": "2026-12-23",
       "category": "tools",
       "importance": 78,
-      "summary": "ملخص للاجتماع الافتتاحي لمجموعة مستخدمي AWS Quick في سياتل، حيث تعلم أكثر من 120 مشاركًا وبنوا باستخدام الذكاء الاصطناعي الوكيل باستخدام AWS Quick، بما في ذلك \"مساعد\" شخصي",
+      "summary": "ملخص للاجتماع الافتتاحي لمجموعة مستخدمي AWS Quick في سياتل، حيث تعلم أكثر من 120 مشاركًا واستخدموا الذكاء الاصطناعي الوكيل باستخدام AWS Quick، بما في ذلك \"مساعد",
       "summaryOriginal": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
@@ -311,27 +301,6 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI"
-    },
-    {
-      "id": "8775587a70ab10135ef5",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "مستجد تقني",
-      "title": "اجعل لوحات معلوماتك مركزية في AWS Quick من خلال ترحيل ذكاء الأعمال (BI) القائم على العوامل",
-      "titleOriginal": "Centralize your dashboards in AWS Quick with agentic BI migration",
-      "dateLabel": "23 ديسمبر 2026",
-      "dateISO": "2026-12-23",
-      "category": "tools",
-      "importance": 78,
-      "summary": "تعيد ميزة ترحيل ذكاء الأعمال (BI) في AWS Quick إنشاء لوحة معلومات Tableau أو Power BI موجودة كتحليل AWS Quick Sight من محادثة واحدة في Quick chat. تحميل ملف أو صورة",
-      "summaryOriginal": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Centralize your dashboards in AWS Quick with agentic BI migration"
     },
     {
       "id": "058f4cf0a9b5e5261f86",
@@ -397,27 +366,6 @@
       "searchAliases": "OpenAI A Sonnet for Another Machine"
     },
     {
-      "id": "23726b4e6f41cc1db23e",
-      "company": "Amazon",
-      "logoText": "AWS",
-      "type": "إطلاق أو تحديث",
-      "title": "تغلق Zuora حلقة تحسين الوكيل: تحويل تتبع الإنتاج للتعلم المعزز للوكيل باستخدام Amazon Bedrock AgentCore وAmazon SageMaker AI",
-      "titleOriginal": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
-      "dateLabel": "22 ديسمبر 2026",
-      "dateISO": "2026-12-22",
-      "category": "models",
-      "importance": 92,
-      "summary": "نقلت Zuora وكيلها المناوب لفرز الحوادث من Claude Sonnet 4.5 إلى نموذج Qwen3.6-27B مفتوح الوزن باستخدام آثار الإنتاج فقط. مع تحسين Amazon Bedrock AgentCore",
-      "summaryOriginal": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
-      "sourceLabel": "AWS Machine Learning Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Amazon Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI"
-    },
-    {
       "id": "135b4e4e2b37e1b44339",
       "company": "OpenAI",
       "logoText": "AI",
@@ -428,7 +376,7 @@
       "dateISO": "2026-12-22",
       "category": "models",
       "importance": 92,
-      "summary": "استكشف ChatGPT الجديد للخدمات المالية مع GPT-6.3 Astra: استدلال مالي أقوى، وبحث مالي محسن، وأدوات فحص الشركات، وقدرات مالية موسعة",
+      "summary": "استكشف ChatGPT الجديد للخدمات المالية مع GPT-6.3 Astra: استدلال مالي أقوى، وبحث مالي محسن، وأدوات فحص الشركات، وتحليلات مالية موسعة",
       "summaryOriginal": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -731,9 +679,50 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Anthropic Piloting a speed limit on AI self-improvement"
+    },
+    {
+      "id": "84d9fc047d6df470c549",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "أفضل محولات Qwen4 Harness: محول LoRA واحد للترميز الفعال القائم على الوكلاء على كل مستوى من مستويات الاستدلال",
+      "titleOriginal": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "dateLabel": "18 ديسمبر 2026",
+      "dateISO": "2026-12-18",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+    },
+    {
+      "id": "13723cdec124a22b5e23",
+      "company": "Anthropic",
+      "logoText": "A",
+      "type": "إطلاق أو تحديث",
+      "title": "توسيع نطاق إجراءاتنا الوقائية في مجال أبحاث الذكاء الاصطناعي",
+      "titleOriginal": "Expanding our safeguards on AI research",
+      "dateLabel": "18 ديسمبر 2026",
+      "dateISO": "2026-12-18",
+      "category": "models",
+      "importance": 92,
+      "summary": "يشرح مسؤول التوسع المسؤول لدينا، سام ماكاندليش، سبب قيام أنثروبيك بحظر أبحاث التدريب المسبق على نموذج أوبوس التالي لدينا وإبطاء سرعة تحسن كلود في النماذج اللغوية الكبيرة",
+      "summaryOriginal": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "sourceLabel": "Anthropic Newsroom",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Anthropic Expanding our safeguards on AI research"
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-30T11:19:41.966283+00:00",
-  "lastFastCheckAt": "2026-12-30T18:40:49.596860+00:00"
+  "lastDeepCheckAt": "2026-12-30T18:43:15.113196+00:00"
 }
