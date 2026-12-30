@@ -1,49 +1,49 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-30T03:43:53.810757+00:00",
-  "checkedAt": "2026-12-30T03:43:53.810757+00:00",
+  "updatedAt": "2026-12-30T03:44:51.948720+00:00",
+  "checkedAt": "2026-12-30T03:44:51.948720+00:00",
   "newestPublishedAt": "2026-12-29T16:52:04+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
     {
       "company": "OpenAI",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Microsoft",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 7,
       "error": null
     },
     {
       "company": "NVIDIA",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Amazon",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
     },
     {
       "company": "Apple",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 4,
       "error": null
     },
     {
       "company": "Hugging Face",
-      "kind": "feed-fast",
+      "kind": "feed",
       "ok": true,
       "items": 10,
       "error": null
@@ -103,7 +103,7 @@
       "dateISO": "2026-12-29",
       "category": "tools",
       "importance": 78,
-      "summary": "عندما يغادر مهندسو الذكاء الاصطناعي المنتشرون في الخطوط الأمامية، فإن المطالبات ومسارات العمل والمراجعات التي ضبطوها تغادر معهم. يعرض هذا المنشور بنية طبقة إعادة الاستخدام، وهي حكومية",
+      "summary": "عندما يغادر مهندسو الذكاء الاصطناعي المنتشرون في الخطوط الأمامية، فإن المطالبات ومسارات العمل والمراجعات التي قاموا بضبطها تغادر معهم. يعرض هذا المنشور بنية طبقة إعادة الاستخدام، وهي حكومية",
       "summaryOriginal": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse what already exists.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
@@ -124,7 +124,7 @@
       "dateISO": "2026-12-29",
       "category": "models",
       "importance": 92,
-      "summary": "تعمل وكلاء الترميز بشكل متزايد دون مراقبة، دون وجود أي شخص لإكمال تسجيل الدخول إلى المتصفح. يوضح هذا المنشور كيفية منح كل وكيل مفتاحه الخاص قصير الأجل والقابل للإلغاء",
+      "summary": "تعمل وكلاء الترميز بشكل متزايد دون مراقبة، ودون وجود أي شخص لإكمال تسجيل الدخول إلى المتصفح. يوضح هذا المنشور كيفية منح كل وكيل مفتاحه الخاص قصير الأجل والقابل للإلغاء",
       "summaryOriginal": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
@@ -166,7 +166,7 @@
       "dateISO": "2026-12-28",
       "category": "models",
       "importance": 92,
-      "summary": "تعمل عوامل Amazon Bedrock Managed Agents for OpenAI (BMA) على تشغيل حلقة عامل Codex من OpenAI كقدرة مُدارة على Amazon Bedrock، بحيث يمكنك إنشاء وتشغيل عوامل ذات حالة وطويلة الأمد",
+      "summary": "تعمل الوكلاء المُدارون من Amazon Bedrock لـ OpenAI (BMA) على تشغيل حلقة وكيل Codex من OpenAI كقدرة مُدارة على Amazon Bedrock، بحيث يمكنك إنشاء وتشغيل وكلاء ذوي حالة وطويلة الأمد",
       "summaryOriginal": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
@@ -208,7 +208,7 @@
       "dateISO": "2026-12-24",
       "category": "models",
       "importance": 92,
-      "summary": "تدعم Amazon Bedrock AgentCore الآن الضوابط الخارجية، بحيث يمكنك تطبيق فحوصات الأمان من مزودي الخدمة الذين تستخدمهم بالفعل على مطالبات الوكيل وردود النموذج والأداة",
+      "summary": "تدعم Amazon Bedrock AgentCore الآن الضوابط الخارجية، بحيث يمكنك تطبيق فحوصات الأمان من مقدمي الخدمات الذين تستخدمهم بالفعل على مطالبات الوكيل وردود النموذج والأداة",
       "summaryOriginal": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
@@ -271,7 +271,7 @@
       "dateISO": "2026-12-23",
       "category": "tools",
       "importance": 78,
-      "summary": "تعمل عملية ترحيل ذكاء الأعمال (BI) في AWS Quick على إعادة إنشاء لوحة معلومات Tableau أو Power BI موجودة كتحليل AWS Quick Sight من محادثة واحدة في Quick chat. تحميل ملف أو صورة",
+      "summary": "تعيد ميزة ترحيل ذكاء الأعمال (BI) في AWS Quick إنشاء لوحة معلومات Tableau أو Power BI موجودة كتحليل AWS Quick Sight من محادثة واحدة في Quick chat. تحميل ملف أو صورة",
       "summaryOriginal": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
       "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
       "source": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
@@ -376,7 +376,7 @@
       "dateISO": "2026-12-22",
       "category": "models",
       "importance": 92,
-      "summary": "استكشف ChatGPT الجديد للخدمات المالية مع GPT-6.3 Astra: استدلال مالي أقوى، وبحث مالي محسّن، وأدوات فحص الشركات، وتحليلات مالية موسعة",
+      "summary": "استكشف ChatGPT الجديد للخدمات المالية مع GPT-6.3 Astra: استدلال مالي أقوى، وبحث مالي محسن، وأدوات فحص الشركات، وتحليلات مالية موسعة",
       "summaryOriginal": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
       "source": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -724,6 +724,5 @@
     }
   ],
   "collectorMode": "github-fast+deep",
-  "lastDeepCheckAt": "2026-12-29T23:40:26.585789+00:00",
-  "lastFastCheckAt": "2026-12-30T03:43:53.810757+00:00"
+  "lastDeepCheckAt": "2026-12-30T03:44:51.948720+00:00"
 }
