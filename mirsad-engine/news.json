@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-30T16:29:21.281912+00:00",
-  "checkedAt": "2026-12-30T16:29:21.281912+00:00",
-  "newestPublishedAt": "2026-12-29T16:52:04+00:00",
+  "updatedAt": "2026-12-30T16:34:14.447749+00:00",
+  "checkedAt": "2026-12-30T16:34:14.447749+00:00",
+  "newestPublishedAt": "2026-12-30T16:32:47+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,58 @@
     }
   ],
   "items": [
+    {
+      "id": "0c01ee84a58c43249f5f",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "إطلاق أو تحديث",
+      "title": "Dropbox تحول عملية إطلاق المنتجات مع AWS Quick",
+      "titleOriginal": "Dropbox transforms product launch process with AWS Quick",
+      "dateLabel": "30 ديسمبر 2026",
+      "dateISO": "2026-12-30",
+      "category": "models",
+      "importance": 92,
+      "summary": "تعرّف على كيفية استخدام Dropbox لخدمة AWS Quick لأتمتة الاستعداد لإطلاق المنتجات. تحل منصة تنسيق محتوى الاستعداد للإطلاق (LRCOP) محل عملية يدوية تستغرق 40 ساعة من",
+      "summaryOriginal": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
+      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Dropbox transforms product launch process with AWS Quick",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-30T16:32:47+00:00"
+    },
+    {
+      "id": "69dd58b272a03117a68a",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "من تسجيل الدخول الأول إلى التطبيق العامل: مجموعة المستخدمين السريعة من AWS – بنغالورو",
+      "titleOriginal": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+      "dateLabel": "30 ديسمبر 2026",
+      "dateISO": "2026-12-30",
+      "category": "tools",
+      "importance": 78,
+      "summary": "ملخص أول لقاء لمجموعة مستخدمي AWS Quick في الهند ومنطقة آسيا والمحيط الهادئ، والذي عُقد في بنغالور في 13 أكتوبر 2026. تسعة وتسعون مشاركًا، معظمهم يرون الذكاء الاصطناعي الوكيل لأول مرة",
+      "summaryOriginal": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and how to start with the free web version and the self-paced workshop.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon From first sign-in to working app: AWS Quick User Group – Bengaluru",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-30T16:30:52+00:00"
+    },
     {
       "id": "a65375ad9e5439a04710",
       "company": "Amazon",
@@ -679,51 +731,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Anthropic Piloting a speed limit on AI self-improvement"
-    },
-    {
-      "id": "84d9fc047d6df470c549",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "مستجد جديد من Hugging Face",
-      "titleOriginal": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "dateLabel": "18 ديسمبر 2026",
-      "dateISO": "2026-12-18",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
-    },
-    {
-      "id": "13723cdec124a22b5e23",
-      "company": "Anthropic",
-      "logoText": "A",
-      "type": "إطلاق أو تحديث",
-      "title": "مستجد جديد من Anthropic",
-      "titleOriginal": "Expanding our safeguards on AI research",
-      "dateLabel": "18 ديسمبر 2026",
-      "dateISO": "2026-12-18",
-      "category": "models",
-      "importance": 92,
-      "summary": "يشرح مسؤول التوسع المسؤول لدينا، سام ماكاندليش، سبب قيام أنثروبيك بحظر أبحاث التدريب المسبق على نموذج أوبوس التالي لدينا وإبطاء سرعة تحسن كلود في النماذج اللغوية الكبيرة",
-      "summaryOriginal": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "sourceLabel": "Anthropic Newsroom",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Anthropic Expanding our safeguards on AI research"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-30T11:19:41.966283+00:00",
-  "lastFastCheckAt": "2026-12-30T16:29:21.281912+00:00"
+  "lastFastCheckAt": "2026-12-30T16:34:14.447749+00:00"
 }
