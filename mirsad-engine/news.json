@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-30T23:30:15.678031+00:00",
-  "checkedAt": "2026-12-30T23:30:15.678031+00:00",
-  "newestPublishedAt": "2026-12-30T19:26:23+00:00",
+  "updatedAt": "2026-12-30T23:35:21.048596+00:00",
+  "checkedAt": "2026-12-30T23:35:21.048596+00:00",
+  "newestPublishedAt": "2026-12-30T23:30:18+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "5876154a6c59771811f2",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "بحث",
+      "title": "تتوفر الآن توصيات الاستدلال للذكاء الاصطناعي التوليدي المحسّن من Amazon SageMaker على مجموعات Amazon SageMaker HyperPod الخاصة بك",
+      "titleOriginal": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "dateLabel": "30 ديسمبر 2026",
+      "dateISO": "2026-12-30",
+      "category": "research",
+      "importance": 86,
+      "summary": "تعمل توصيات استدلال الذكاء الاصطناعي من Amazon SageMaker الآن على مجموعات Amazon SageMaker HyperPod الخاصة بك. تقوم مهمة التوصية بقياس أداء تكوينات الخدمة المرشحة على",
+      "summaryOriginal": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
+      "why": "يوضح اتجاهًا بحثيًا أو نتيجة قد تؤثر في تطور تقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-30T23:30:18+00:00"
+    },
     {
       "id": "6e64aef008a880812144",
       "company": "Amazon",
@@ -705,30 +731,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Anthropic Piloting a speed limit on AI self-improvement"
-    },
-    {
-      "id": "84d9fc047d6df470c549",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "أفضل محولات Qwen4 Harness: محول LoRA واحد للترميز الفعال القائم على الوكلاء على كل مستوى من مستويات الاستدلال",
-      "titleOriginal": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "dateLabel": "18 ديسمبر 2026",
-      "dateISO": "2026-12-18",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-30T18:43:15.113196+00:00",
-  "lastFastCheckAt": "2026-12-30T23:30:15.678031+00:00"
+  "lastFastCheckAt": "2026-12-30T23:35:21.048596+00:00"
 }
