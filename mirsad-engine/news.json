@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-31T15:37:53.885715+00:00",
-  "checkedAt": "2026-12-31T15:37:53.885715+00:00",
-  "newestPublishedAt": "2026-12-30T23:30:18+00:00",
+  "updatedAt": "2026-12-31T15:43:03.077161+00:00",
+  "checkedAt": "2026-12-31T15:43:03.077161+00:00",
+  "newestPublishedAt": "2026-12-31T15:38:20+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,58 @@
     }
   ],
   "items": [
+    {
+      "id": "696784f17b6e4514dca2",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "عمليات الذكاء الاصطناعي لحساب سامسونج: حالات الاستخدام العملي وتوسيع الاستقلالية باستخدام Amazon Bedrock AgentCore",
+      "titleOriginal": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+      "dateLabel": "31 ديسمبر 2026",
+      "dateISO": "2026-12-31",
+      "category": "tools",
+      "importance": 78,
+      "summary": "يدير فريق هندسة الموثوقية في الخدمة (SRE) التابع لحساب سامسونج نظام عمليات الذكاء الاصطناعي متعدد الوكلاء على Amazon Bedrock AgentCore للمساعدة في تشغيل خدمة يستخدمها حوالي 2.1 مليار شخص. في هذه المقالة الثانية، اطّلع على",
+      "summaryOriginal": "Samsung Account's SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to help operate a service used by about 2.1 billion people. In this second post, see how the system is used day to day, how the team's work has shifted toward agentic engineering, and how they're preparing for greater operational autonomy.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-31T15:38:20+00:00"
+    },
+    {
+      "id": "46b84ae5788d3903a25e",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "Samsung Account AIOps: رحلة أتمتة العمليات متعددة الوكلاء مع Amazon Bedrock AgentCore",
+      "titleOriginal": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+      "dateLabel": "31 ديسمبر 2026",
+      "dateISO": "2026-12-31",
+      "category": "tools",
+      "importance": 78,
+      "summary": "قام فريق Samsung Account SRE ببناء نظام AIOps قائم على الوكلاء على Amazon Bedrock AgentCore لتشغيل خدمة يستخدمها 2.1 مليار شخص. يتناول الجزء الأول بنية الوكلاء المتعددين",
+      "summaryOriginal": "The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people. Part 1 covers the multiagent architecture and the foundations for dependable operations: managed runtime, observability, evaluation, and guardrails, with humans in control of higher-risk changes.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-31T15:38:00+00:00"
+    },
     {
       "id": "4f3b295b0e7292ce3227",
       "company": "Amazon",
@@ -679,51 +731,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Anthropic Piloting a speed limit on AI self-improvement"
-    },
-    {
-      "id": "84d9fc047d6df470c549",
-      "company": "Hugging Face",
-      "logoText": "HF",
-      "type": "مستجد تقني",
-      "title": "مستجد جديد من Hugging Face",
-      "titleOriginal": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "dateLabel": "18 ديسمبر 2026",
-      "dateISO": "2026-12-18",
-      "category": "tools",
-      "importance": 78,
-      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "",
-      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
-      "source": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "sourceLabel": "Hugging Face Blog",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Hugging Face The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
-    },
-    {
-      "id": "13723cdec124a22b5e23",
-      "company": "Anthropic",
-      "logoText": "A",
-      "type": "إطلاق أو تحديث",
-      "title": "مستجد جديد من Anthropic",
-      "titleOriginal": "Expanding our safeguards on AI research",
-      "dateLabel": "18 ديسمبر 2026",
-      "dateISO": "2026-12-18",
-      "category": "models",
-      "importance": 92,
-      "summary": "يشرح مسؤول التوسع المسؤول لدينا، سام ماكاندليش، سبب قيام أنثروبيك بحظر أبحاث التدريب المسبق على نموذج أوبوس التالي لدينا وإبطاء سرعة تحسن كلود في مجال النماذج اللغوية الكبيرة (LLM)",
-      "summaryOriginal": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "sourceLabel": "Anthropic Newsroom",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Anthropic Expanding our safeguards on AI research"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-31T14:55:04.626798+00:00",
-  "lastFastCheckAt": "2026-12-31T15:37:53.885715+00:00"
+  "lastFastCheckAt": "2026-12-31T15:43:03.077161+00:00"
 }
