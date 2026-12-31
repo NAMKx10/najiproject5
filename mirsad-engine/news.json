@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-31T19:03:05.138061+00:00",
-  "checkedAt": "2026-12-31T19:03:05.138061+00:00",
+  "updatedAt": "2026-12-31T19:08:12.490076+00:00",
+  "checkedAt": "2026-12-31T19:08:12.490076+00:00",
   "newestPublishedAt": "2026-12-31T17:56:15+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
@@ -253,6 +253,32 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Amazon From first sign-in to working app: AWS Quick User Group – Bengaluru"
+    },
+    {
+      "id": "9a696bb5727082d52843",
+      "company": "Hugging Face",
+      "logoText": "HF",
+      "type": "مستجد تقني",
+      "title": "اكتشاف الموارد الوكيلية 1.0 وبانيان: ربط الوكلاء بالبيانات المفتوحة في العالم",
+      "titleOriginal": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "dateLabel": "30 ديسمبر 2026",
+      "dateISO": "2026-12-30",
+      "category": "tools",
+      "importance": 78,
+      "summary": "أعلنت Hugging Face عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
+      "summaryOriginal": "",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://huggingface.co/blog/agentic-resource-discovery",
+      "sourceLabel": "Hugging Face Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Hugging Face Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-30T00:00:00+00:00"
     },
     {
       "id": "a65375ad9e5439a04710",
@@ -715,30 +741,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Anthropic Policy"
-    },
-    {
-      "id": "4306bc9194ca74da3bf1",
-      "company": "Anthropic",
-      "logoText": "A",
-      "type": "إطلاق أو تحديث",
-      "title": "مستجد جديد من Anthropic",
-      "titleOriginal": "Updating Claude’s constitution",
-      "dateLabel": "21 ديسمبر 2026",
-      "dateISO": "2026-12-21",
-      "category": "models",
-      "importance": 92,
-      "summary": "أعلنت Anthropic عن مستجد جديد مرتبط بالذكاء الاصطناعي. يمكن فتح المصدر الرسمي للاطلاع على التفاصيل الكاملة.",
-      "summaryOriginal": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://www.anthropic.com/news/updating-claudes-constitution",
-      "sourceLabel": "Anthropic Newsroom",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Anthropic Updating Claude’s constitution"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-31T14:55:04.626798+00:00",
-  "lastFastCheckAt": "2026-12-31T19:03:05.138061+00:00"
+  "lastFastCheckAt": "2026-12-31T19:08:12.490076+00:00"
 }
