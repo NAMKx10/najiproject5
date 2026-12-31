@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "updatedAt": "2026-12-31T17:54:38.235888+00:00",
-  "checkedAt": "2026-12-31T17:54:38.235888+00:00",
-  "newestPublishedAt": "2026-12-31T15:38:20+00:00",
+  "updatedAt": "2026-12-31T17:59:47.648979+00:00",
+  "checkedAt": "2026-12-31T17:59:47.648979+00:00",
+  "newestPublishedAt": "2026-12-31T17:56:15+00:00",
   "sourcePolicy": "official-only",
   "engine": "mirsad-github-v2",
   "sourceHealth": [
@@ -92,6 +92,32 @@
     }
   ],
   "items": [
+    {
+      "id": "ff438f7c028f08772548",
+      "company": "Amazon",
+      "logoText": "AWS",
+      "type": "مستجد تقني",
+      "title": "تقليل تكاليف تخزين الكتل باستخدام وحدات التخزين التكيفية من Amazon EBS وAWS Transform",
+      "titleOriginal": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "dateLabel": "31 ديسمبر 2026",
+      "dateISO": "2026-12-31",
+      "category": "tools",
+      "importance": 78,
+      "summary": "تقوم وحدات التخزين التكيفية من Amazon EBS (gp3a وio2a) بفوترة التخزين على البيانات التي تخزنها، وليس السعة التي تقوم بتوفيرها، بحيث يمكن لوحدات التخزين التي تم ترحيلها الاحتفاظ بأحجامها المحلية دون",
+      "summaryOriginal": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes.",
+      "why": "مستجد رسمي قد يكون مفيدًا لفهم اتجاهات منتجات وتقنيات الذكاء الاصطناعي.",
+      "source": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform",
+      "sourceLabel": "AWS Machine Learning Blog",
+      "badge": "موثق من المصدر الرسمي",
+      "verified": true,
+      "isNew": false,
+      "searchAliases": "Amazon Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "collector": "github-fast",
+      "collectors": [
+        "github-fast"
+      ],
+      "publishedAt": "2026-12-31T17:56:15+00:00"
+    },
     {
       "id": "696784f17b6e4514dca2",
       "company": "Amazon",
@@ -710,30 +736,9 @@
       "verified": true,
       "isNew": false,
       "searchAliases": "Anthropic Updating Claude’s constitution"
-    },
-    {
-      "id": "effeabb3cdbf8c45f1a1",
-      "company": "Anthropic",
-      "logoText": "A",
-      "type": "إطلاق أو تحديث",
-      "title": "تجربة قيادة حد السرعة على التحسين الذاتي للذكاء الاصطناعي",
-      "titleOriginal": "Piloting a speed limit on AI self-improvement",
-      "dateLabel": "21 ديسمبر 2026",
-      "dateISO": "2026-12-21",
-      "category": "models",
-      "importance": 92,
-      "summary": "ما تعلمناه من إبعاد نموذج الحدود الجديدة عن أبحاث القدرات لمدة 14 يومًا.",
-      "summaryOriginal": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
-      "why": "قد يغيّر قدرات الأدوات أو طريقة استخدامها، لذلك يستحق المتابعة من المصدر الرسمي.",
-      "source": "https://www.anthropic.com/news/piloting-a-speed-limit",
-      "sourceLabel": "Anthropic Newsroom",
-      "badge": "موثق من المصدر الرسمي",
-      "verified": true,
-      "isNew": false,
-      "searchAliases": "Anthropic Piloting a speed limit on AI self-improvement"
     }
   ],
   "collectorMode": "github-fast+deep",
   "lastDeepCheckAt": "2026-12-31T14:55:04.626798+00:00",
-  "lastFastCheckAt": "2026-12-31T17:54:38.235888+00:00"
+  "lastFastCheckAt": "2026-12-31T17:59:47.648979+00:00"
 }
